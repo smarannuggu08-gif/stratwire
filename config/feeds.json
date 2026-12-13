@@ -1,0 +1,49 @@
+{
+  "_help": "Each feed: id (short, unique), name (shown on the site), url (RSS/Atom link), type (official | wire | news | analysis | opinion), defence (true if the whole feed is about defence, so every item is kept), region (optional hint: india | pakafg | ukraine | china | mideast), aggregator (true for Google News searches: the real publisher is read from each item), enabled (false to switch it off). Run `npm run test-feeds` after editing.",
+  "feeds": [
+    { "id": "thehindu", "name": "The Hindu", "url": "https://www.thehindu.com/news/national/feeder/default.rss", "type": "news", "defence": false, "region": "india", "enabled": true },
+    { "id": "indianexpress", "name": "The Indian Express", "url": "https://indianexpress.com/section/india/feed/", "type": "news", "defence": false, "region": "india", "enabled": true },
+    { "id": "theprint", "name": "ThePrint", "url": "https://theprint.in/category/defence/feed/", "type": "news", "defence": true, "region": "india", "enabled": true },
+    { "id": "idrw", "name": "IDRW", "url": "https://idrw.org/feed/", "type": "news", "defence": true, "region": "india", "enabled": true },
+    { "id": "livefist", "name": "Livefist", "url": "https://www.livefistdefence.com/feed/", "type": "news", "defence": true, "region": "india", "enabled": true },
+    { "id": "etdefence", "name": "Economic Times", "url": "https://economictimes.indiatimes.com/news/defence/rssfeeds/46687796.cms", "type": "news", "defence": true, "region": "india", "enabled": true },
+    { "id": "hindustantimes", "name": "Hindustan Times", "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml", "type": "news", "defence": false, "region": "india", "enabled": true },
+    { "id": "ndtv", "name": "NDTV", "url": "https://feeds.feedburner.com/ndtvnews-india-news", "type": "news", "defence": false, "region": "india", "enabled": true },
+    { "id": "toi", "name": "Times of India", "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms", "type": "news", "defence": false, "region": "india", "enabled": true },
+    { "id": "idsa", "name": "MP-IDSA", "url": "https://www.idsa.in/feed", "type": "analysis", "defence": false, "region": "india", "enabled": true },
+    { "id": "gn-pib", "name": "PIB", "url": "https://news.google.com/rss/search?q=site:pib.gov.in+(defence+OR+army+OR+navy+OR+%22air+force%22+OR+DRDO)+when:3d&hl=en-IN&gl=IN&ceid=IN:en", "type": "official", "defence": false, "region": "india", "aggregator": true, "enabled": true },
+    { "id": "gn-india", "name": "Google News: India defence", "url": "https://news.google.com/rss/search?q=%22Indian+Army%22+OR+%22Indian+Navy%22+OR+%22Indian+Air+Force%22+OR+DRDO+OR+%22defence+ministry%22+when:2d&hl=en-IN&gl=IN&ceid=IN:en", "type": "news", "defence": true, "region": "india", "aggregator": true, "enabled": true },
+    { "id": "gn-startups", "name": "Google News: defence startups", "url": "https://news.google.com/rss/search?q=(%22defence+startup%22+OR+%22defense+startup%22+OR+iDEX+OR+%22drone+startup%22+OR+%22defence+tech%22)+India+when:7d&hl=en-IN&gl=IN&ceid=IN:en", "type": "news", "defence": true, "region": "india", "aggregator": true, "enabled": true },
+
+    { "id": "dawn", "name": "Dawn", "url": "https://www.dawn.com/feeds/home", "type": "news", "defence": false, "region": "pakafg", "enabled": true },
+    { "id": "tribunepk", "name": "The Express Tribune", "url": "https://tribune.com.pk/feed/home", "type": "news", "defence": false, "region": "pakafg", "enabled": true },
+    { "id": "amutv", "name": "Amu TV", "url": "https://amu.tv/feed/", "type": "news", "defence": false, "region": "pakafg", "enabled": true },
+    { "id": "gn-pakistan", "name": "Google News: Pakistan military", "url": "https://news.google.com/rss/search?q=Pakistan+(army+OR+navy+OR+%22air+force%22+OR+military+OR+ISPR)+when:2d&hl=en-IN&gl=IN&ceid=IN:en", "type": "news", "defence": true, "region": "pakafg", "aggregator": true, "enabled": true },
+    { "id": "gn-afghanistan", "name": "Google News: Afghanistan security", "url": "https://news.google.com/rss/search?q=Afghanistan+Taliban+(security+OR+border+OR+attack+OR+military)+when:2d&hl=en-IN&gl=IN&ceid=IN:en", "type": "news", "defence": true, "region": "pakafg", "aggregator": true, "enabled": true },
+
+    { "id": "gn-ukraine", "name": "Google News: Russia-Ukraine war", "url": "https://news.google.com/rss/search?q=Ukraine+(war+OR+front+OR+drone+OR+missile+OR+offensive)+when:1d&hl=en-US&gl=US&ceid=US:en", "type": "news", "defence": true, "region": "ukraine", "aggregator": true, "enabled": true },
+    { "id": "gn-isw", "name": "ISW", "url": "https://news.google.com/rss/search?q=%22Russian+Offensive+Campaign+Assessment%22+when:3d&hl=en-US&gl=US&ceid=US:en", "type": "analysis", "defence": true, "region": "ukraine", "aggregator": true, "enabled": true },
+    { "id": "gn-china", "name": "Google News: PLA", "url": "https://news.google.com/rss/search?q=PLA+OR+%22People%27s+Liberation+Army%22+OR+%22Chinese+navy%22+when:2d&hl=en-IN&gl=IN&ceid=IN:en", "type": "news", "defence": true, "region": "china", "aggregator": true, "enabled": true },
+    { "id": "gn-mideast", "name": "Google News: Middle East conflict", "url": "https://news.google.com/rss/search?q=(Houthi+OR+Gaza+OR+Iran+OR+Hezbollah+OR+%22Red+Sea%22)+(military+OR+strike+OR+missile)+when:1d&hl=en-US&gl=US&ceid=US:en", "type": "news", "defence": true, "region": "mideast", "aggregator": true, "enabled": true },
+    { "id": "gn-reuters", "name": "Reuters", "url": "https://news.google.com/rss/search?q=site:reuters.com+(defence+OR+military+OR+army+OR+navy)+when:2d&hl=en-IN&gl=IN&ceid=IN:en", "type": "wire", "defence": false, "aggregator": true, "enabled": true },
+    { "id": "gn-budgets", "name": "Google News: defence budgets", "url": "https://news.google.com/rss/search?q=%22defence+budget%22+OR+%22defense+budget%22+OR+%22military+spending%22+when:3d&hl=en-IN&gl=IN&ceid=IN:en", "type": "news", "defence": true, "aggregator": true, "enabled": true },
+
+    { "id": "bbcworld", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "type": "news", "defence": false, "enabled": true },
+    { "id": "bbcasia", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml", "type": "news", "defence": false, "enabled": true },
+    { "id": "aljazeera", "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "type": "news", "defence": false, "enabled": true },
+    { "id": "guardianworld", "name": "The Guardian", "url": "https://www.theguardian.com/world/rss", "type": "news", "defence": false, "enabled": true },
+    { "id": "dw", "name": "DW", "url": "https://rss.dw.com/rdf/rss-en-world", "type": "news", "defence": false, "enabled": true },
+    { "id": "scmp", "name": "South China Morning Post", "url": "https://www.scmp.com/rss/4/feed", "type": "news", "defence": false, "region": "china", "enabled": true },
+    { "id": "defensenews", "name": "Defense News", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", "type": "news", "defence": true, "enabled": true },
+    { "id": "breakingdefense", "name": "Breaking Defense", "url": "https://breakingdefense.com/feed/", "type": "news", "defence": true, "enabled": true },
+    { "id": "twz", "name": "The War Zone", "url": "https://www.twz.com/feed", "type": "news", "defence": true, "enabled": true },
+    { "id": "defenseone", "name": "Defense One", "url": "https://www.defenseone.com/rss/all/", "type": "news", "defence": true, "enabled": true },
+    { "id": "navalnews", "name": "Naval News", "url": "https://www.navalnews.com/feed/", "type": "news", "defence": true, "enabled": true },
+    { "id": "thediplomat", "name": "The Diplomat", "url": "https://thediplomat.com/feed/", "type": "analysis", "defence": false, "enabled": true },
+
+    { "id": "pib", "name": "PIB", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "type": "official", "defence": false, "region": "india", "enabled": false, "_note": "Refuses automated readers (HTTP 403); covered by gn-pib." },
+    { "id": "isw", "name": "ISW", "url": "https://understandingwar.org/feed/", "type": "analysis", "defence": true, "enabled": false, "_note": "HTTP 403; covered by gn-isw." },
+    { "id": "warontherocks", "name": "War on the Rocks", "url": "https://warontherocks.com/feed/", "type": "analysis", "defence": true, "enabled": false, "_note": "HTTP 403." },
+    { "id": "kyivindependent", "name": "The Kyiv Independent", "url": "https://kyivindependent.com/rss/", "type": "news", "defence": false, "enabled": false, "_note": "No public feed found; covered by gn-ukraine." }
+  ]
+}

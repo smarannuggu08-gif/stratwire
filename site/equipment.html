@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipment · StratWire</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111214'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' font-weight='700' fill='%23F0B45A' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .glance { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid var(--text); border-bottom: 1px solid var(--rule); margin: 6px 0 30px; }
+  .glance > div { padding: 14px 16px; border-right: 1px solid var(--rule-soft); }
+  .glance > div:last-child { border-right: 0; }
+  .glance .v { font-family: var(--serif); font-size: 30px; font-weight: 600; line-height: 1.1; }
+  @media (max-width: 700px) { .glance { grid-template-columns: repeat(2, 1fr); } }
+  .spec th { width: 36%; color: var(--muted); font-weight: 500; }
+  .timeline { list-style: none; margin: 10px 0 0; padding: 0; border-left: 2px solid var(--rule); }
+  .timeline li { position: relative; padding: 0 0 16px 20px; }
+  .timeline li::before { content: ''; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  .timeline .y { font-family: var(--mono); font-size: 13px; color: var(--accent); }
+  .eq-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-top: 12px; }
+  .eq-list a { display: block; padding: 14px 16px; border: 1px solid var(--rule-soft); border-radius: 4px; background: var(--panel); }
+  .eq-list a:hover { border-color: var(--accent); }
+  .eq-list b { display: block; font-family: var(--serif); font-size: 20px; color: var(--text); }
+  .eq-list span { font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="top"></div>
+  <main id="main"><div class="loading">Loading…</div></main>
+  <div id="foot"></div>
+</div>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/equipment.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industry & startups · StratWire</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111214'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' font-weight='700' fill='%23F0B45A' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .radar-new { border: 1px solid var(--green); border-radius: 4px; padding: 16px 18px; margin: 6px 0 30px; background: var(--panel); }
+  .radar-new .item { padding: 10px 0; border-bottom: 1px solid var(--rule-soft); }
+  .radar-new .item:last-child { border-bottom: 0; }
+  .co { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 14px 0; border-bottom: 1px solid var(--rule-soft); }
+  .co h3 { font-size: 20px; }
+  .co .d { color: var(--body); font-size: 14px; }
+  .co .last { font-size: 13px; color: var(--muted); grid-column: 1 / -1; }
+  .co .last a { color: var(--body); border-bottom: 1px solid var(--rule); }
+  .bar-cell { width: 40%; }
+  .bar-cell div { height: 8px; background: var(--accent); }
+  tr.hl td { color: var(--accent); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="top"></div>
+  <main id="main">
+    <div class="page-head">
+      <div class="kicker">Industry & startups</div>
+      <h1>Defence industry</h1>
+      <p>A startup radar that spots new defence companies in the news automatically, plus the latest deals and what countries spend.</p>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="grid-main">
+      <div>
+        <div class="section-title"><h2>New on the radar</h2><span class="label">Found automatically</span></div>
+        <div class="radar-new" id="new"></div>
+
+        <div class="section-title"><h2>Company directory</h2><span class="label" id="dir-count"></span></div>
+        <div class="filters" style="border:0" id="cats"></div>
+        <div id="dir"></div>
+
+        <div class="section-title" style="margin-top:32px"><h2>Deals, contracts and industry news</h2><span class="label">7 days</span></div>
+        <div id="deals"></div>
+        <button class="btn more" id="more" type="button" hidden>Show more</button>
+      </div>
+      <aside class="sidebar">
+        <section class="card"><div class="section-title"><h2>How the radar works</h2></div>
+          <p>Every hour, stories about startups, funding, contracts and orders are scanned for company names (for example "drone startup <i>X</i>" or "<i>X</i> Aerospace raises…").</p>
+          <p>Names not already in the directory appear under <b>New on the radar</b>, marked unverified, with the story that mentioned them. Companies we've checked are listed in the directory with a short description.</p>
+          <p class="note">Automatic name-spotting makes mistakes. Treat new entries as leads, not facts.</p></section>
+        <section class="card"><div class="section-title"><h2>Defence spending</h2><span class="label" id="bud-year"></span></div>
+          <table class="data-table" id="budgets"></table>
+          <p class="note" id="bud-source"></p>
+          <div id="bud-notes"></div></section>
+      </aside>
+    </div>
+  </main>
+  <div id="foot"></div>
+</div>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/industry.js"></script>
+</body>
+</html>

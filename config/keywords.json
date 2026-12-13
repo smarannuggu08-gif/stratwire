@@ -1,0 +1,41 @@
+{
+  "_help": "Rules that decide which stories are kept and how they are tagged. Terms are matched as whole words, case-insensitive. Edit freely; changes apply on the next hourly run.",
+
+  "defence": {
+    "strong": ["army", "navy", "naval", "air force", "military", "militaries", "defence", "defense", "missile", "missiles", "drone", "drones", "UAV", "fighter jet", "fighter jets", "warship", "warships", "submarine", "submarines", "frigate", "destroyer", "aircraft carrier", "artillery", "ammunition", "troops", "soldier", "soldiers", "jawan", "jawans", "LoC", "LAC", "ceasefire", "airstrike", "airstrikes", "air strike", "militant", "militants", "insurgent", "insurgents", "terrorist", "terrorists", "DRDO", "HAL", "BEL", "BrahMos", "Tejas", "Rafale", "Sukhoi", "S-400", "ballistic", "hypersonic", "air defence", "air defense", "Pentagon", "NATO", "PLA", "IDF", "Hamas", "Hezbollah", "Houthi", "Houthis", "Taliban", "ISPR", "IAF", "Coast Guard", "CDS", "Chief of Defence Staff", "Rajnath Singh", "defence minister", "defense secretary", "iDEX", "weapons", "weapon", "munitions", "warhead", "warheads", "nuclear-capable", "combat", "infiltration", "counter-terror", "counter-terrorism", "encounter", "BSF", "CRPF", "ITBP", "Assam Rifles", "Agniveer", "paramilitary", "shelling", "bombardment", "invasion", "offensive", "front line", "frontline", "military exercise", "war games", "tank", "tanks", "howitzer", "rifle", "rifles", "radar", "sonar", "torpedo", "corvette", "aircraft carrier", "fighter", "bomber", "stealth", "Kalibr", "Iskander", "Patriot", "HIMARS", "F-16", "F-35", "J-20", "J-35", "JF-17", "J-10C"],
+    "weak": ["war", "strike", "strikes", "border", "security forces", "attack", "attacks", "killed", "exercise", "drill", "drills", "nuclear", "satellite", "ISRO", "sanctions", "arms", "procurement", "contract", "deal", "budget", "conflict", "clash", "clashes", "intelligence", "espionage", "Quad", "maritime", "patrol", "escalation"],
+    "exclude": ["cricket", "IPL", "T20", "ODI", "Bollywood", "box office", "film review", "movie review", "recipe", "horoscope", "Sensex", "Nifty", "stock market", "trade war", "price war", "gold price", "celebrity", "wedding", "fashion", "football", "tennis", "Olympic", "Olympics", "World Cup", "election result", "exit poll"]
+  },
+
+  "regions": {
+    "india": { "label": "India", "terms": ["India", "Indian", "New Delhi", "Delhi", "IAF", "DRDO", "HAL", "BEL", "Rajnath Singh", "Ladakh", "Arunachal", "Jammu", "Kashmir", "Manipur", "Andaman", "BrahMos", "Tejas", "Agni", "INS", "Indian Army", "Indian Navy", "Indian Air Force", "Modi", "Mazagon", "Cochin Shipyard", "Garden Reach", "iDEX", "BSF", "CRPF", "ITBP", "Agniveer", "Galwan", "Doklam", "Lok Sabha", "Rajya Sabha"] },
+    "pakafg": { "label": "Pakistan & Afghanistan", "terms": ["Pakistan", "Pakistani", "Islamabad", "Rawalpindi", "ISPR", "Balochistan", "Baloch", "Khyber", "Pakhtunkhwa", "Karachi", "Lahore", "Asim Munir", "TTP", "Afghanistan", "Afghan", "Taliban", "Kabul", "Kandahar", "Torkham", "Chaman", "Durand Line", "PoK", "Gwadar"] },
+    "ukraine": { "label": "Russia–Ukraine", "terms": ["Ukraine", "Ukrainian", "Ukrainians", "Kyiv", "Kiev", "Russia", "Russian", "Russians", "Moscow", "Kremlin", "Putin", "Zelensky", "Zelenskyy", "Donbas", "Donetsk", "Luhansk", "Crimea", "Kharkiv", "Zaporizhzhia", "Kherson", "Pokrovsk", "Odesa", "Black Sea", "Kursk"] },
+    "china": { "label": "China & Indo-Pacific", "terms": ["China", "Chinese", "Beijing", "PLA", "Xi Jinping", "Taiwan", "Taiwanese", "Taipei", "South China Sea", "East China Sea", "Philippines", "Philippine", "Japan", "Japanese", "Korea", "Korean", "Pyongyang", "Seoul", "Indo-Pacific", "Quad", "AUKUS", "Australia", "Sri Lanka", "Maldives", "Bangladesh", "Myanmar", "Nepal", "Bhutan", "Indian Ocean", "Tibet"] },
+    "mideast": { "label": "Middle East", "terms": ["Israel", "Israeli", "Gaza", "Hamas", "Hezbollah", "Lebanon", "Lebanese", "Iran", "Iranian", "Tehran", "Houthi", "Houthis", "Yemen", "Red Sea", "Syria", "Syrian", "Iraq", "Iraqi", "Saudi", "Qatar", "UAE", "IDF", "West Bank", "Netanyahu", "Bab el-Mandeb", "Gulf"] }
+  },
+
+  "topics": {
+    "army": { "label": "Army", "terms": ["army", "troops", "soldier", "soldiers", "infantry", "tank", "tanks", "artillery", "howitzer", "regiment", "brigade", "corps", "jawan", "jawans", "Agniveer", "rifle", "rifles", "LoC", "LAC"] },
+    "navy": { "label": "Navy", "terms": ["navy", "naval", "warship", "warships", "submarine", "submarines", "frigate", "destroyer", "corvette", "aircraft carrier", "INS", "maritime", "Coast Guard", "fleet", "shipyard"] },
+    "airforce": { "label": "Air Force", "terms": ["air force", "IAF", "fighter jet", "fighter jets", "fighter", "fighters", "aircraft", "jet", "jets", "Rafale", "Tejas", "Sukhoi", "F-16", "F-35", "J-20", "J-35", "JF-17", "squadron", "airbase", "air base", "helicopter", "helicopters", "AMCA"] },
+    "procurement": { "label": "Procurement", "terms": ["procurement", "acquisition", "Defence Acquisition Council", "DAC", "contract", "contracts", "order", "deal", "deals", "tender", "RFP", "purchase", "inducted", "induction", "commissioned", "commissioning", "delivery", "deliveries", "Make in India", "Aatmanirbhar", "indigenous", "indigenisation"] },
+    "missiles": { "label": "Space & missiles", "terms": ["missile", "missiles", "ballistic", "hypersonic", "BrahMos", "Agni", "Prithvi", "Akash", "satellite", "ISRO", "space", "launch", "test-fired", "test fired", "flight test", "warhead", "nuclear", "ICBM", "SLBM", "cruise missile"] },
+    "policy": { "label": "Policy & diplomacy", "terms": ["minister", "ministry", "policy", "talks", "summit", "agreement", "treaty", "diplomatic", "diplomacy", "visit", "bilateral", "dialogue", "Quad", "NATO", "UN", "sanctions", "parliament", "doctrine", "strategy"] },
+    "industry": { "label": "Industry & startups", "terms": ["startup", "start-up", "startups", "company", "firm", "manufacturer", "raises", "funding", "investment", "IPO", "shares", "iDEX", "MSME", "private sector", "HAL", "BEL", "Bharat Forge", "L&T", "Tata Advanced Systems", "Adani Defence", "exports", "export"] },
+    "budgets": { "label": "Budgets", "terms": ["budget", "budgets", "spending", "defence outlay", "allocation", "billion", "trillion", "GDP", "expenditure", "SIPRI"] },
+    "conflict": { "label": "Conflict & security", "terms": ["attack", "attacks", "strike", "strikes", "airstrike", "killed", "clash", "clashes", "ceasefire", "shelling", "offensive", "militant", "militants", "terror", "terrorist", "encounter", "infiltration", "war", "drone attack", "bombing", "hostage", "insurgency"] }
+  },
+
+  "sourceTypes": {
+    "wire": ["Reuters", "PTI", "Press Trust of India", "ANI", "IANS", "AP", "Associated Press", "AP News", "AFP", "Agence France-Presse", "UNI", "Bloomberg"],
+    "official": ["PIB", "Press Information Bureau", "Ministry of Defence", "PIB India", "ISPR", "Department of Defense", "U.S. Department of Defense", "DRDO", "Indian Army", "Indian Navy", "Indian Air Force", "NATO", "Ministry of External Affairs"],
+    "analysis": ["Institute for the Study of War", "ISW", "ORF", "Observer Research Foundation", "MP-IDSA", "CSIS", "RAND", "Carnegie", "Brookings", "IISS", "RUSI", "War on the Rocks", "Lowy Institute", "Stimson Center", "Atlantic Council", "Chatham House", "SIPRI", "Takshashila", "The Diplomat"],
+    "opinionUrl": ["/opinion/", "/opinions/", "/blogs/", "/columns/", "/column/", "/editorial", "/op-ed", "/oped/", "/views/", "/commentary/"],
+    "opinionTitle": ["Opinion:", "OPINION |", "Op-ed:", "Editorial:", "Column:", "View:", "| Opinion"],
+    "analysisUrl": ["/analysis/", "/explained/", "/explainer/", "/research/"],
+    "analysisTitle": ["Analysis:", "Explained:", "Explainer:", "ANALYSIS"]
+  },
+
+  "trending": ["BrahMos", "Tejas", "Rafale", "AMCA", "Hangor", "Arihant", "INS Vikrant", "Agni", "S-400", "LAC", "LoC", "Ladakh", "Arunachal", "Kashmir", "Balochistan", "Torkham", "Taliban", "TTP", "Pokrovsk", "Kursk", "Crimea", "Black Sea", "Houthis", "Red Sea", "Gaza", "Hezbollah", "Iran", "Taiwan", "South China Sea", "J-20", "J-35", "Fujian", "Su-57", "F-35", "F-16", "Project-75I", "Scorpène", "DRDO", "HAL", "iDEX", "Quad", "AUKUS", "NATO", "Patriot", "HIMARS", "drone", "hypersonic", "ceasefire", "MRFA", "Operation Sindoor", "Zorawar", "Pinaka", "Akash", "ISRO", "Indian Ocean"]
+}

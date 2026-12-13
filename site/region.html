@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Region · StratWire</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111214'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' font-weight='700' fill='%23F0B45A' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div id="top"></div>
+  <main id="main">
+    <div class="page-head">
+      <div class="kicker" id="kicker">Region</div>
+      <h1 id="title">Region</h1>
+      <p id="blurb"></p>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="grid-main">
+      <div>
+        <div class="tabs" role="tablist" aria-label="Topics" id="tabs"></div>
+        <div class="filters" style="border-bottom:0;padding-bottom:0">
+          <label class="sr-only" for="q">Search this region</label>
+          <input id="q" type="search" placeholder="Search this region…">
+          <label class="sr-only" for="type">Source type</label>
+          <select id="type"><option value="">All source types</option></select>
+        </div>
+        <div class="result-line"><span id="count" aria-live="polite"></span></div>
+        <div id="feed"><div class="loading">Loading…</div></div>
+        <button class="btn more" id="more" type="button" hidden>Show more stories</button>
+      </div>
+      <aside class="sidebar">
+        <section class="card"><div class="section-title"><h2>Coverage</h2><span class="label">30 days</span></div><div class="spark" id="spark"></div><div class="spark-axis"><span id="ax-start"></span><span>today</span></div><p class="note">Stories per day tagged with this region.</p></section>
+        <section class="card" id="pipe-card" hidden><div class="section-title"><h2 id="pipe-title">Pipeline</h2></div><div id="pipe"></div><a class="link" id="pipe-link" href="compare.html">Compare arsenals →</a></section>
+        <section class="card"><div class="section-title"><h2>Top sources</h2><span class="label">30 days</span></div><div id="sources"></div></section>
+        <section class="card"><div class="section-title"><h2>Other theatres</h2></div><div id="related"></div></section>
+      </aside>
+    </div>
+  </main>
+  <div id="foot"></div>
+</div>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/region.js"></script>
+</body>
+</html>

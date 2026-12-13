@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare arsenals · StratWire</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111214'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' font-weight='700' fill='%23F0B45A' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .pick { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px; margin-bottom: 8px; }
+  .pick label { flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; }
+  .pick select { height: 46px; background: var(--panel); border: 1px solid var(--rule); border-radius: 4px; padding: 0 10px; font-family: var(--serif); font-size: 22px; font-weight: 600; }
+  .vs { font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--muted); padding-bottom: 8px; }
+  .cmp { width: 100%; min-width: 680px; border-top: 2px solid var(--text); }
+  .cmp th, .cmp td { padding: 6px 12px; border-bottom: 1px solid var(--rule-soft); }
+  .cmp thead th { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; color: var(--muted); font-weight: 500; text-align: left; border-bottom: 1px solid var(--rule); }
+  .cmp tr.on > * { background: var(--accent-bg); }
+  .cat-btn { width: 100%; min-height: 44px; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 0; background: none; border: 0; text-align: left; cursor: pointer; }
+  .cat-btn b, .cat-plain b { display: block; font-size: 15px; }
+  .cat-btn small, .cat-plain small { display: block; font-size: 12px; color: var(--muted); font-weight: 400; }
+  .cat-btn .cue { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  tr.on .cat-btn .cue { color: var(--accent); }
+  .num { font-family: var(--mono); font-size: 15px; }
+  .num.win { font-weight: 700; }
+  .coming { font-size: 11px; color: var(--green); }
+  .duel { display: flex; align-items: center; gap: 3px; }
+  .duel .half { flex: 1; height: 8px; background: var(--panel-2); display: flex; }
+  .duel .half.l { justify-content: flex-end; }
+  .duel .mid { width: 1px; height: 16px; background: var(--muted); }
+  .sides { display: flex; flex-wrap: wrap; gap: 28px; }
+  .side { flex: 1 1 440px; min-width: 0; }
+  .side-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding-bottom: 8px; border-bottom: 2px solid; }
+  .side-head h3 { font-size: 24px; font-weight: 700; }
+  .unit { display: flex; gap: 14px; padding: 11px 0; border-bottom: 1px solid var(--rule-soft); }
+  .unit.pipe { border-bottom: 1px dashed var(--rule); }
+  .unit .q { flex: 0 0 90px; font-family: var(--mono); font-size: 18px; font-weight: 700; }
+  .unit.pipe .q { font-size: 15px; color: var(--green); }
+  .unit .nm { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+  .unit .nm > :first-child { font-size: 16px; font-weight: 600; }
+  .unit .nm a { border-bottom: 1px solid var(--muted); }
+  .unit .tag { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; color: var(--muted); }
+  .unit .info { font-size: 14px; color: var(--body); }
+  .terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-bottom: 22px; }
+  .terms div { border: 1px solid var(--rule-soft); border-radius: 4px; padding: 10px 12px; background: var(--panel); font-size: 13px; color: var(--body); }
+  .terms b { display: block; font-family: var(--mono); font-size: 13px; color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="top"></div>
+  <main id="main">
+    <div class="page-head">
+      <div class="kicker">Order of battle</div>
+      <h1>Compare arsenals</h1>
+      <p>Pick any two of 16 major militaries, then click a category to see every class in service and what is on order or being built.</p>
+    </div>
+    <div class="filters" style="border:0;padding-top:0" id="presets" aria-label="Quick comparisons"></div>
+    <div class="pick">
+      <label><span class="label" style="color:var(--accent)">Country A</span><select id="a"></select></label>
+      <span class="vs">versus</span>
+      <label><span class="label" style="color:var(--blue)">Country B</span><select id="b"></select></label>
+    </div>
+    <p class="note" id="sources" style="margin:0 0 26px"></p>
+    <div style="overflow-x:auto;margin-bottom:34px"><table class="cmp" id="table"></table></div>
+    <section aria-label="Category details" style="border-top:2px solid var(--text);padding-top:18px">
+      <div class="filters" style="border:0;padding-top:0" id="chips"></div>
+      <h2 id="detail-title" style="font-size:32px;margin:0 0 6px"></h2>
+      <p id="explain" style="margin:0 0 20px;color:var(--body);max-width:820px"></p>
+      <div class="terms" id="terms" hidden></div>
+      <div class="sides" id="sides"></div>
+    </section>
+  </main>
+  <div id="foot"></div>
+</div>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/compare.js"></script>
+</body>
+</html>

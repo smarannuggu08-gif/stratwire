@@ -1,0 +1,339 @@
+{
+  "_help": "Order-of-battle data for the Compare page. inService[category] = [name, count, tag, description, equipmentPageId?]. pipeline[category] = [name, quantity, status, description]. Counts are approximate and change often: check against the IISS Military Balance and SIPRI before relying on them, and update 'asOf' when you do.",
+  "asOf": "2025",
+  "sources": "Approximate figures compiled from public sources: SIPRI Military Expenditure Database (2024 spending), SIPRI Yearbook 2025 (nuclear estimates), IISS Military Balance, official announcements and news reports. Not verified line by line.",
+  "categories": [
+    { "id": "air", "label": "Combat aircraft", "unit": "main types", "explain": "4th-gen: 1970s–90s designs such as the F-16 and MiG-29. 4.5-gen: modern radars and missiles, such as the Rafale and Su-30MKI. 5th-gen: stealth designs such as the F-35 and J-20." },
+    { "id": "tanks", "label": "Main battle tanks", "unit": "active", "explain": "Most modern tanks carry 120–125 mm guns. Lighter tanks suit mountains such as Ladakh and Tibet; heavier ones carry more armour." },
+    { "id": "carriers", "label": "Aircraft carriers", "unit": "in service", "explain": "CATOBAR carriers use catapults, so they launch heavier, fully loaded jets. STOBAR carriers use a ski-jump. STOVL ships carry jets like the F-35B that land vertically. Nuclear carriers never need refuelling." },
+    { "id": "subs", "label": "Submarines", "unit": "all types", "explain": "What the type codes mean:", "terms": [["SSBN", "Nuclear-powered, carries nuclear ballistic missiles."], ["SSGN", "Nuclear-powered, carries many cruise missiles."], ["SSN", "Nuclear-powered attack sub; unlimited range, stays down for months."], ["SSK", "Diesel-electric attack sub; quiet, but must snorkel to recharge."], ["AIP", "Air-independent propulsion: keeps a diesel sub submerged for 2–3 weeks."]] },
+    { "id": "destroyers", "label": "Destroyers", "unit": "in service", "explain": "Large warships for fleet air defence and long-range strike. VLS means vertical launch cells: more cells, more missiles. Some navies call ships of this size frigates." },
+    { "id": "frigates", "label": "Frigates", "unit": "in service", "explain": "Smaller escorts, built mainly for anti-submarine warfare, patrol and convoy protection." },
+    { "id": "nuclear", "label": "Nuclear warheads", "unit": "estimated stockpile", "explain": "Estimated total stockpiles (SIPRI Yearbook 2025), with the delivery systems for each leg: land, sea and air." }
+  ],
+  "countries": {
+    "us": { "name": "United States", "budget": 997, "personnel": 1316, "nukes": 5177,
+      "inService": {
+        "air": [["F-35A/B/C Lightning II", 630, "5TH-GEN STEALTH", "Stealth multirole jet for the Air Force, Navy and Marines.", "f-35"], ["F-16C/D", 800, "4TH-GEN", "Lightweight multirole fighter; backbone of the Air National Guard."], ["F/A-18E/F Super Hornet", 500, "CARRIER-BASED", "Main Navy carrier fighter alongside the F-35C."], ["F-15C/E/EX", 400, "4TH-GEN", "Heavy fighter and strike jet; the F-15EX is the new-build version."], ["F-22 Raptor", 180, "5TH-GEN STEALTH", "Air-superiority stealth fighter; production ended in 2011."], ["B-52, B-1B, B-2 bombers", 140, "BOMBER", "Long-range bombers."]],
+        "tanks": [["M1 Abrams (M1A1, M1A2 SEPv3)", 2600, "120 MM · ~66–73 T", "Gas-turbine tank; SEPv3 adds better armour, sensors and power."]],
+        "carriers": [["Gerald R. Ford class", 1, "NUCLEAR · CATOBAR", "Commissioned 2017. ~100,000 t, electromagnetic catapults."], ["Nimitz class", 10, "NUCLEAR · CATOBAR", "Commissioned 1975–2009. ~100,000 t, steam catapults, 60+ aircraft."]],
+        "subs": [["Ohio class", 14, "SSBN", "Up to 20 Trident II nuclear missiles each."], ["Ohio class (converted)", 4, "SSGN", "Up to 154 Tomahawk cruise missiles each."], ["Virginia class", 24, "SSN", "Newest attack submarine; Block V adds a missile module."], ["Los Angeles class", 24, "SSN", "Cold War attack submarines, being retired."], ["Seawolf class", 3, "SSN", "Extremely quiet; only three built."]],
+        "destroyers": [["Arleigh Burke class", 74, "~9,000 T · 90–96 VLS", "Aegis air-defence destroyer."], ["Zumwalt class", 3, "~15,000 T · STEALTH", "Being refitted to carry hypersonic missiles."]],
+        "frigates": [],
+        "nuclear": [["Minuteman III ICBM", null, "LAND", "Silo-based missiles."], ["Trident II D5", null, "SEA", "Carried by Ohio-class SSBNs."], ["B-52 and B-2", null, "AIR", "Carry nuclear bombs and cruise missiles."]]
+      },
+      "pipeline": {
+        "air": [["F-47 (NGAD)", "—", "IN DEVELOPMENT", "6th-gen air-dominance fighter; Boeing contract awarded March 2025."], ["B-21 Raider", "100+", "IN PRODUCTION", "Stealth bomber replacing the B-1 and B-2."]],
+        "tanks": [["M1E3 Abrams", "—", "IN DEVELOPMENT", "Lighter, redesigned Abrams."]],
+        "carriers": [["John F. Kennedy (CVN-79)", "1", "UNDER CONSTRUCTION", "Second Ford-class carrier, delivery expected around 2027."], ["Enterprise (CVN-80), Doris Miller (CVN-81)", "2", "UNDER CONSTRUCTION", "More Ford-class carriers for the 2030s."]],
+        "subs": [["Columbia class", "12", "UNDER CONSTRUCTION", "Replaces the Ohio-class SSBNs; first boat due around 2028."], ["Virginia Block V / VI", "—", "IN PRODUCTION", "About two attack submarines a year."]],
+        "destroyers": [["Arleigh Burke Flight III", "—", "IN PRODUCTION", "With the SPY-6 radar."], ["DDG(X)", "—", "PLANNED", "Next-generation large destroyer."]],
+        "frigates": [["Constellation class", "2", "UNDER CONSTRUCTION", "Programme cut back; first ships still being built."]],
+        "nuclear": [["Sentinel ICBM", "—", "IN DEVELOPMENT", "Replaces Minuteman III."], ["LRSO cruise missile", "—", "IN DEVELOPMENT", "For the B-21 and B-52."]]
+      }
+    },
+    "cn": { "name": "China", "budget": 314, "personnel": 2035, "nukes": 600,
+      "inService": {
+        "air": [["J-10A/B/C", 550, "4TH-GEN", "Single-engine multirole fighter; J-10C has an AESA radar."], ["J-16", 300, "4.5-GEN", "Two-seat strike fighter from the Flanker family."], ["J-11 / Su-27 / Su-30", 350, "4TH-GEN", "Flanker family, licence-built and imported."], ["J-20", 250, "5TH-GEN STEALTH", "Twin-engine stealth fighter; production rising fast.", "j-20"], ["JH-7", 200, "STRIKE", "Fighter-bomber for maritime strike."], ["H-6 bombers", 200, "BOMBER", "The H-6N can carry an air-launched ballistic missile."]],
+        "tanks": [["Type 99 / 99A", 1200, "125 MM · ~55 T", "Most advanced tank in service."], ["Type 96 / 96A", 2500, "125 MM · ~43 T", "The most numerous tank."], ["Type 15", 500, "105 MM · LIGHT", "Light tank for high-altitude areas such as Tibet."], ["Older Type 59 / 79 / 88", 500, "LEGACY", "Being phased out."]],
+        "carriers": [["Liaoning (Type 001)", 1, "CONVENTIONAL · STOBAR", "Ex-Soviet hull, commissioned 2012. ~60,000 t, ski-jump."], ["Shandong (Type 002)", 1, "CONVENTIONAL · STOBAR", "First carrier built in China, commissioned 2019."], ["Fujian (Type 003)", 1, "CONVENTIONAL · CATOBAR", "Commissioned 2025. ~80,000 t, electromagnetic catapults.", "fujian"]],
+        "subs": [["Type 094 Jin", 6, "SSBN", "Carries JL-2 / JL-3 nuclear missiles."], ["Type 093 Shang", 6, "SSN", "Nuclear attack submarine; 093B can fire cruise missiles."], ["Type 039A/B/C Yuan", 22, "SSK + AIP", "Air-independent propulsion; stays submerged for weeks."], ["Type 039 Song", 12, "SSK", "Older domestic diesel-electric boat."], ["Kilo class", 12, "SSK", "Bought from Russia; Klub anti-ship missiles."]],
+        "destroyers": [["Type 055 Renhai", 8, "~13,000 T · 112 VLS", "One of the largest destroyers in the world."], ["Type 052D Luyang III", 25, "~7,500 T · 64 VLS", "Main air-defence destroyer."], ["Type 052C Luyang II", 6, "~7,000 T · 48 VLS", "China's first Aegis-style destroyer."], ["Sovremenny class", 4, "~8,000 T", "Bought from Russia."], ["Older classes", 5, "LEGACY", "Type 051 and 052 variants."]],
+        "frigates": [["Type 054A Jiangkai II", 30, "~4,000 T · 32 VLS", "Workhorse frigate."], ["Type 054B", 2, "~5,000+ T", "New, larger frigate from 2025."]],
+        "nuclear": [["DF-41 / DF-31 ICBMs", null, "LAND", "Road-mobile launchers and new silo fields."], ["JL-3", null, "SEA", "On Type 094 submarines."], ["H-6N", null, "AIR", "Air-launched ballistic missile."]]
+      },
+      "pipeline": {
+        "air": [["J-35 / J-35A", "—", "ENTERING SERVICE", "5th-gen stealth fighter for carriers and the air force."], ["J-36 and a second 6th-gen design", "—", "PROTOTYPES", "Tailless designs first seen flying in December 2024."], ["H-20", "—", "IN DEVELOPMENT", "Stealth bomber."]],
+        "tanks": [["Type 100", "—", "UNVEILED", "New-generation tank shown at the September 2025 parade."]],
+        "carriers": [["Type 004", "1", "REPORTED", "Reportedly under construction; expected to be China's first nuclear-powered carrier."], ["Type 076 Sichuan", "1", "SEA TRIALS", "Amphibious assault ship with a catapult for drones and jets."]],
+        "subs": [["Type 096", "—", "IN DEVELOPMENT", "Next-generation SSBN."], ["Type 095", "—", "IN DEVELOPMENT", "Next-generation, quieter SSN."], ["Type 039C Yuan", "—", "IN PRODUCTION", "Latest AIP diesel-electric boats."]],
+        "destroyers": [["Type 055 and 052D", "—", "IN PRODUCTION", "Several launched every year."]],
+        "frigates": [["Type 054B", "—", "IN PRODUCTION", "More of the new larger frigate."]],
+        "nuclear": [["Stockpile growth", "~1,000", "PROJECTED 2030", "US estimate of the arsenal by 2030."]]
+      }
+    },
+    "ru": { "name": "Russia", "budget": 149, "personnel": 1134, "nukes": 5459,
+      "inService": {
+        "air": [["Su-34", 120, "STRIKE", "Workhorse fighter-bomber in Ukraine; heavy losses."], ["Su-35S", 110, "4.5-GEN", "Main air-superiority fighter."], ["Su-30SM / SM2", 120, "4.5-GEN", "Multirole fighter for the air force and navy."], ["MiG-31", 120, "INTERCEPTOR", "Some carry Kinzhal missiles."], ["Su-25", 150, "GROUND ATTACK", "Close air support."], ["Su-57", 25, "5TH-GEN", "Small numbers in service."], ["Tu-95, Tu-160, Tu-22M3", 120, "BOMBER", "Used for cruise-missile strikes."]],
+        "tanks": [["T-72B3 / B3M", 1000, "125 MM · ~46 T", "Most numerous; upgraded sights."], ["T-80BV / BVM", 500, "125 MM · GAS TURBINE", "Fast, fuel-hungry tank."], ["T-90A / T-90M", 500, "125 MM · ~48 T", "T-90M is the newest in production."]],
+        "carriers": [["Admiral Kuznetsov", 1, "CONVENTIONAL · STOBAR", "Commissioned 1991. ~58,000 t; out of action in a long refit."]],
+        "subs": [["Borei / Borei-A", 8, "SSBN", "Bulava missiles."], ["Delta IV", 5, "SSBN", "Older SSBNs, being retired."], ["Yasen / Yasen-M", 5, "SSGN", "Kalibr and Onyx missiles."], ["Oscar II", 4, "SSGN", "Large cruise-missile submarines."], ["Akula", 6, "SSN", "Cold War attack submarines."], ["Kilo / Improved Kilo", 22, "SSK", "Fire Kalibr missiles from the Black Sea."], ["Lada", 2, "SSK", "New-generation diesel-electric boat."]],
+        "destroyers": [["Udaloy class", 7, "~7,500 T", "Anti-submarine destroyers."], ["Sovremenny class", 1, "~8,000 T", "Most of the class retired."]],
+        "frigates": [["Admiral Gorshkov class", 3, "~5,400 T", "Can fire Tsirkon hypersonic missiles."], ["Admiral Grigorovich class", 3, "~4,000 T", "Armed with Kalibr."], ["Neustrashimy class", 2, "~4,400 T", "Baltic Fleet."]],
+        "nuclear": [["RS-24 Yars", null, "LAND", "Road-mobile and silo-based ICBMs."], ["Bulava", null, "SEA", "On Borei submarines."], ["Tu-95MS, Tu-160", null, "AIR", "Nuclear cruise missiles."]]
+      },
+      "pipeline": {
+        "air": [["Su-57", "—", "IN PRODUCTION", "Production slowly increasing."], ["Su-35S, Su-34", "—", "IN PRODUCTION", "Replacing war losses."]],
+        "tanks": [["T-90M", "—", "IN PRODUCTION", "Main new-build tank."], ["T-72 / T-80 from storage", "—", "REFURBISHING", "Old tanks upgraded and returned to service."]],
+        "carriers": [],
+        "subs": [["Borei-A", "—", "UNDER CONSTRUCTION", "More ballistic-missile boats."], ["Yasen-M", "—", "UNDER CONSTRUCTION", "More multi-role nuclear subs."], ["Khabarovsk", "1", "LAUNCHED 2025", "Carrier for the Poseidon nuclear torpedo."]],
+        "destroyers": [],
+        "frigates": [["Admiral Gorshkov class", "—", "UNDER CONSTRUCTION", "Further ships."]],
+        "nuclear": [["RS-28 Sarmat", "—", "TESTING", "Heavy ICBM."], ["Poseidon", "—", "TESTING", "Nuclear-armed underwater drone."]]
+      }
+    },
+    "in": { "name": "India", "budget": 86.1, "personnel": 1475, "nukes": 180,
+      "inService": {
+        "air": [["Su-30MKI", 260, "4.5-GEN", "Backbone of the IAF, licence-built by HAL.", "su-30mki"], ["Rafale", 36, "4.5-GEN", "Bought from France in 2016.", "rafale"], ["Tejas Mk1 / Mk1A", 40, "4.5-GEN · INDIGENOUS", "HAL light combat aircraft.", "tejas"], ["Jaguar", 110, "STRIKE", "Deep-strike jet, being upgraded."], ["Mirage 2000", 49, "4TH-GEN", "Used in the 2019 Balakot strike."], ["MiG-29 / MiG-29K", 100, "4TH-GEN", "IAF MiG-29UPG plus Navy carrier fighters."]],
+        "tanks": [["T-72 Ajeya", 2400, "125 MM · ~41 T", "Most numerous; to be replaced."], ["T-90S Bhishma", 1200, "125 MM · ~46 T", "Main front-line tank, built at Avadi."], ["Arjun Mk1", 120, "120 MM · ~58 T", "Indigenous DRDO tank."]],
+        "carriers": [["INS Vikramaditya", 1, "CONVENTIONAL · STOBAR", "Ex-Soviet Admiral Gorshkov, commissioned 2013. ~45,000 t, MiG-29K.", "ins-vikramaditya"], ["INS Vikrant", 1, "CONVENTIONAL · STOBAR · INDIGENOUS", "India's first home-built carrier, commissioned 2022. ~45,000 t.", "ins-vikrant"]],
+        "subs": [["Arihant class", 2, "SSBN", "INS Arihant (2016) and INS Arighaat (2024); K-4 / K-15 missiles.", "arihant-class"], ["Kalvari class (Scorpène)", 6, "SSK", "French design built in Mumbai; last boat joined in 2025.", "kalvari-class"], ["Sindhughosh class (Kilo)", 7, "SSK", "Russian-built, ageing."], ["Shishumar class (Type 209)", 4, "SSK", "German design, ageing."]],
+        "destroyers": [["Visakhapatnam class (P-15B)", 4, "~7,400 T · BRAHMOS, BARAK-8", "Commissioned 2021–25."], ["Kolkata class (P-15A)", 3, "~7,400 T", "Commissioned 2014–16."], ["Delhi class", 3, "~6,200 T", "Upgraded with BrahMos."], ["Rajput class", 2, "~4,900 T", "Soviet-built, retiring."]],
+        "frigates": [["Nilgiri class (P-17A)", 3, "~6,700 T", "Newest stealth frigates, from 2025."], ["Talwar class", 8, "~4,000 T", "Tushil and Tamal joined in 2024–25."], ["Shivalik class (P-17)", 3, "~6,200 T", "First Indian-built stealth frigates."], ["Brahmaputra class", 3, "~3,850 T", "Older indigenous frigates."]],
+        "nuclear": [["Agni series", null, "LAND", "Agni-V tested with multiple warheads in 2024."], ["K-4 / K-15", null, "SEA", "On Arihant-class submarines."], ["Rafale, Mirage 2000", null, "AIR", "Aircraft assigned to nuclear strike."]]
+      },
+      "pipeline": {
+        "air": [["MRFA, 114 jets", "114", "PLANNED", "Multi-role fighter buy; reports point to a government-to-government Rafale deal."], ["Tejas Mk1A", "180", "ON ORDER", "83 ordered in 2021 and 97 more in 2025."], ["Rafale M", "26", "ON ORDER", "Carrier jets for INS Vikrant, signed April 2025."], ["AMCA", "—", "IN DEVELOPMENT", "Indigenous 5th-gen stealth fighter."], ["Tejas Mk2", "—", "IN DEVELOPMENT", "Larger, more capable Tejas."]],
+        "tanks": [["Arjun Mk1A", "118", "ON ORDER", "Improved Arjun."], ["Zorawar light tank", "354", "IN TRIALS", "For Ladakh and other high-altitude areas."], ["FRCV", "~1,770", "PLANNED", "Future Ready Combat Vehicle to replace the T-72."]],
+        "carriers": [["IAC-2", "1", "PROPOSED", "A second indigenous carrier."]],
+        "subs": [["INS Aridhaman (S4)", "1", "SEA TRIALS", "Third Arihant-class SSBN."], ["S4* and S5 class", "2+", "BEING BUILT", "Fourth Arihant-class boat and a larger next-generation SSBN."], ["Indigenous SSN", "2 (6 planned)", "APPROVED 2024", "First nuclear attack submarines, built in Visakhapatnam."], ["Project-75I", "6", "CONTRACT TALKS", "AIP submarines with TKMS (Germany) and Mazagon Dock."], ["More Scorpène", "3", "CONTRACT TALKS", "Three more Kalvari-class boats."]],
+        "destroyers": [["Project 18", "—", "PLANNED", "Large ~13,000 t next-generation destroyers."]],
+        "frigates": [["Nilgiri class (P-17A)", "4", "UNDER CONSTRUCTION", "Remaining ships of seven."], ["Project 17B", "7", "PLANNED", "Next frigate class."]],
+        "nuclear": [["Agni-V MIRV, Agni-Prime", "—", "INDUCTING", "Multiple-warhead and canister missiles."], ["K-5 / K-6", "—", "IN DEVELOPMENT", "Longer-range submarine missiles."]]
+      }
+    },
+    "pk": { "name": "Pakistan", "budget": 10.2, "personnel": 660, "nukes": 170,
+      "inService": {
+        "air": [["JF-17 Thunder", 150, "4TH-GEN", "Built with China; Block III has an AESA radar."], ["F-16A/B/C/D", 75, "4TH-GEN", "US-made; use limited by end-use rules."], ["J-10CE", 25, "4.5-GEN", "Delivered from China since 2022."], ["Mirage III / 5", 150, "LEGACY", "Being replaced by the JF-17."]],
+        "tanks": [["Al-Khalid / Al-Khalid-I", 600, "125 MM · ~48 T", "Co-developed with China."], ["T-80UD", 300, "125 MM", "Bought from Ukraine in the 1990s."], ["VT-4 (Haider)", 200, "125 MM · ~52 T", "Newest tank, from China."], ["Al-Zarrar", 500, "125 MM", "Upgraded Type 59."], ["Type 85-IIAP / Type 69", 900, "LEGACY", "Older Chinese designs."]],
+        "carriers": [],
+        "subs": [["Agosta 90B (Khalid class)", 3, "SSK + AIP", "French design with MESMA air-independent propulsion."], ["Agosta 70 (Hashmat class)", 2, "SSK", "Older French boats."]],
+        "destroyers": [],
+        "frigates": [["Tughril class (Type 054A/P)", 4, "~4,000 T", "Chinese-built, delivered 2021–23."], ["Zulfiquar class (F-22P)", 4, "~3,000 T", "Chinese design."], ["Babur class (MILGEM)", 2, "~3,000 T", "Turkish design."]],
+        "nuclear": [["Shaheen-III, Ghauri", null, "LAND", "Ballistic missiles."], ["Babur-3", null, "SEA", "Submarine-launched cruise missile (tested)."], ["Ra'ad", null, "AIR", "Air-launched cruise missile."]]
+      },
+      "pipeline": {
+        "air": [["J-35 (reported)", "Up to 40", "REPORTED", "Reports in 2025 of Chinese 5th-gen stealth fighters for Pakistan; not confirmed."], ["JF-17 Block III", "—", "IN PRODUCTION", "With AESA radar and PL-15 missiles."]],
+        "tanks": [["VT-4 (Haider)", "—", "LOCAL PRODUCTION", "Being built at Heavy Industries Taxila."]],
+        "carriers": [],
+        "subs": [["Hangor class", "8", "BEING BUILT", "Chinese-designed AIP boats: four built in China, four in Karachi; first launched in 2024.", "hangor-class"]],
+        "destroyers": [],
+        "frigates": [["Babur class (MILGEM)", "2", "UNDER CONSTRUCTION", "Last two of four, built in Karachi."], ["Jinnah class", "—", "PLANNED", "Indigenous frigate design."]],
+        "nuclear": [["Ababeel", "—", "TESTING", "Multiple-warhead ballistic missile."]]
+      }
+    },
+    "ua": { "name": "Ukraine", "budget": 64.7, "personnel": 900, "nukes": 0,
+      "inService": {
+        "air": [["MiG-29", 40, "4TH-GEN", "Some adapted for Western weapons."], ["Su-27", 20, "4TH-GEN", "Air-superiority fighter."], ["Su-24 / Su-25", 25, "STRIKE", "Su-24s carry Storm Shadow missiles."], ["F-16 (donated)", 20, "4TH-GEN", "From European partners since 2024."], ["Mirage 2000 (donated)", 5, "4TH-GEN", "From France since 2025."]],
+        "tanks": [["T-64BV / BM", 500, "125 MM", "Most numerous Ukrainian tank."], ["T-72 variants", 250, "125 MM", "Including captured Russian tanks."], ["Leopard 1 / 2 (donated)", 150, "105–120 MM", "From European partners."], ["Abrams, Challenger 2 (donated)", 50, "120 MM", "From the US and UK."]],
+        "carriers": [], "subs": [], "destroyers": [], "frigates": [], "nuclear": []
+      },
+      "pipeline": {
+        "air": [["Gripen E", "100–150", "LETTER OF INTENT", "Agreement with Sweden, October 2025."], ["Rafale", "Up to 100", "LETTER OF INTENT", "Agreement with France, November 2025."], ["More F-16s", "—", "DELIVERING", "From European partners."]],
+        "tanks": [["Leopard 1 (refurbished)", "—", "DELIVERING", "From Germany and Denmark."]],
+        "carriers": [], "subs": [], "destroyers": [],
+        "frigates": [["Hetman Ivan Mazepa", "1", "FITTING OUT", "Ada-class corvette built in Turkey."]],
+        "nuclear": []
+      },
+      "notes": { "nuclear": "No nuclear weapons. Ukraine gave up its Soviet-era arsenal in 1994." }
+    },
+    "kr": { "name": "South Korea", "budget": 47.6, "personnel": 500, "nukes": 0,
+      "inService": {
+        "air": [["KF-16C/D", 130, "4TH-GEN", "Licence-built F-16s, being upgraded."], ["F-15K Slam Eagle", 59, "4.5-GEN", "Heavy strike fighter."], ["F-35A", 40, "5TH-GEN STEALTH", "Delivered from 2019.", "f-35"], ["FA-50", 60, "LIGHT COMBAT", "Home-built light fighter, also exported."], ["F-5E/F", 70, "LEGACY", "Being replaced by the KF-21."]],
+        "tanks": [["K2 Black Panther", 260, "120 MM · ~55 T", "Home-built, also exported to Poland."], ["K1 / K1A1 / K1E1", 1500, "105–120 MM", "Main tank fleet."], ["Older M48 variants", 200, "LEGACY", "Being retired."]],
+        "carriers": [],
+        "subs": [["KSS-III (Dosan Ahn Changho class)", 3, "SSK + AIP", "Home-designed; can fire submarine-launched ballistic missiles."], ["KSS-II (Son Won-il, Type 214)", 9, "SSK + AIP", "German design with fuel-cell AIP."], ["KSS-I (Chang Bogo, Type 209)", 7, "SSK", "Older German design."]],
+        "destroyers": [["KDX-III (Sejong the Great / Jeongjo the Great)", 4, "~10,000 T · 128 VLS · AEGIS", "Among the most heavily armed destroyers in the world."], ["KDX-II (Chungmugong Yi Sun-sin)", 6, "~5,500 T", "General-purpose destroyer."], ["KDX-I (Gwanggaeto the Great)", 3, "~3,900 T", "Oldest destroyers."]],
+        "frigates": [["Daegu class (FFX-II)", 8, "~3,600 T", "Quiet anti-submarine frigates."], ["Incheon class (FFX-I)", 6, "~3,250 T", "Coastal frigates."], ["Chungnam class (FFX-III)", 1, "~3,600 T", "Newest class, from late 2024."]],
+        "nuclear": []
+      },
+      "pipeline": {
+        "air": [["KF-21 Boramae", "40", "ON ORDER", "Home-built 4.5-gen fighter; first production jets due 2026."], ["F-35A", "20", "ON ORDER", "Second batch."]],
+        "tanks": [["K2 Black Panther", "—", "IN PRODUCTION", "More for the army and for export."]],
+        "carriers": [],
+        "subs": [["KSS-III Batch II", "3", "UNDER CONSTRUCTION", "Larger boats with lithium-ion batteries."], ["Nuclear-powered submarine", "—", "PLANNED", "The US agreed in 2025 to support South Korea building nuclear-powered subs."]],
+        "destroyers": [["KDX-III Batch II", "2", "UNDER CONSTRUCTION", "Remaining ships of three."], ["KDDX", "6", "PLANNED", "Next-generation home-designed destroyer."]],
+        "frigates": [["Chungnam class (FFX-III)", "5", "UNDER CONSTRUCTION", "Remaining ships of six."]],
+        "nuclear": []
+      },
+      "notes": { "nuclear": "No nuclear weapons. Covered by the US nuclear umbrella." }
+    },
+    "uk": { "name": "United Kingdom", "budget": 81.8, "personnel": 141, "nukes": 225,
+      "inService": {
+        "air": [["Typhoon FGR4", 130, "4.5-GEN", "Main RAF fighter."], ["F-35B Lightning II", 37, "5TH-GEN STEALTH · STOVL", "Flies from the Queen Elizabeth-class carriers.", "f-35"]],
+        "tanks": [["Challenger 2", 213, "120 MM · ~62 T", "Being upgraded to Challenger 3."]],
+        "carriers": [["Queen Elizabeth class", 2, "CONVENTIONAL · STOVL", "HMS Queen Elizabeth (2017) and HMS Prince of Wales (2019). ~65,000 t, F-35B."]],
+        "subs": [["Vanguard class", 4, "SSBN", "Carries the UK's Trident nuclear deterrent."], ["Astute class", 6, "SSN", "Attack submarines with Tomahawk missiles."], ["Trafalgar class", 1, "SSN", "Last of the class, retiring."]],
+        "destroyers": [["Type 45 Daring class", 6, "~8,500 T · AIR DEFENCE", "Being upgraded with more missiles."]],
+        "frigates": [["Type 23 Duke class", 8, "~4,900 T", "Anti-submarine frigates, retiring as Type 26 arrives."]],
+        "nuclear": [["Trident II D5", null, "SEA", "The UK's only nuclear weapon, on Vanguard-class submarines."]]
+      },
+      "pipeline": {
+        "air": [["F-35A and F-35B", "27", "ON ORDER", "Includes 12 F-35A announced in 2025 for NATO nuclear missions."], ["GCAP / Tempest", "—", "IN DEVELOPMENT", "6th-gen fighter with Italy and Japan, due around 2035."]],
+        "tanks": [["Challenger 3", "148", "IN PRODUCTION", "Upgraded Challenger 2s with a new 120 mm smoothbore gun."]],
+        "carriers": [],
+        "subs": [["Dreadnought class", "4", "UNDER CONSTRUCTION", "Replaces the Vanguard class in the 2030s."], ["Astute class", "1", "FITTING OUT", "Seventh and last boat."], ["SSN-AUKUS", "—", "IN DEVELOPMENT", "Next attack submarine, shared with Australia."]],
+        "destroyers": [["Type 83", "—", "PLANNED", "Replaces the Type 45 from the late 2030s."]],
+        "frigates": [["Type 26 City class", "8", "UNDER CONSTRUCTION", "Anti-submarine frigates."], ["Type 31 Inspiration class", "5", "UNDER CONSTRUCTION", "General-purpose frigates."]],
+        "nuclear": [["Astraea warhead", "—", "IN DEVELOPMENT", "New warhead for Trident."]]
+      }
+    },
+    "fr": { "name": "France", "budget": 64.7, "personnel": 200, "nukes": 290,
+      "inService": {
+        "air": [["Rafale B/C/M", 150, "4.5-GEN", "Air force and navy; the Rafale M flies from the carrier.", "rafale"], ["Mirage 2000D/-5F", 75, "4TH-GEN", "Strike and air-defence jets, being retired."]],
+        "tanks": [["Leclerc", 200, "120 MM · ~57 T", "Being upgraded to the XLR standard."]],
+        "carriers": [["Charles de Gaulle", 1, "NUCLEAR · CATOBAR", "Commissioned 2001. ~42,000 t; the only nuclear carrier outside the US."]],
+        "subs": [["Triomphant class", 4, "SSBN", "M51 nuclear missiles."], ["Suffren class (Barracuda)", 3, "SSN", "New attack submarines with cruise missiles."], ["Rubis class", 2, "SSN", "Older attack submarines, retiring."]],
+        "destroyers": [["Horizon class (Forbin, Chevalier Paul)", 2, "~7,000 T · AIR DEFENCE", "Called frigates by the French Navy; built with Italy."]],
+        "frigates": [["FREMM (Aquitaine class)", 8, "~6,000 T", "Includes two air-defence versions."], ["La Fayette class", 3, "~3,600 T", "Early stealth frigates, being upgraded."]],
+        "nuclear": [["M51 SLBM", null, "SEA", "On Triomphant-class submarines."], ["ASMPA cruise missile", null, "AIR", "Carried by Rafale jets."]]
+      },
+      "pipeline": {
+        "air": [["Rafale F4 / F5", "42", "ON ORDER", "Tranche 5, ordered in 2024."], ["FCAS / SCAF", "—", "IN DEVELOPMENT", "6th-gen fighter with Germany and Spain; partnership under strain."]],
+        "tanks": [["MGCS", "—", "IN DEVELOPMENT", "Future tank with Germany, expected in the 2040s."]],
+        "carriers": [["PANG", "1", "PLANNED", "Nuclear carrier to replace the Charles de Gaulle around 2038."]],
+        "subs": [["Suffren class", "3", "UNDER CONSTRUCTION", "Remaining boats of six."], ["SNLE 3G", "4", "IN DEVELOPMENT", "Next-generation SSBN."]],
+        "destroyers": [],
+        "frigates": [["FDI (Amiral Ronarc'h class)", "5", "UNDER CONSTRUCTION", "New defence and intervention frigates."]],
+        "nuclear": [["ASN4G", "—", "IN DEVELOPMENT", "Hypersonic nuclear cruise missile."]]
+      }
+    },
+    "jp": { "name": "Japan", "budget": 55.3, "personnel": 247, "nukes": 0,
+      "inService": {
+        "air": [["F-15J", 200, "4TH-GEN", "Main air-defence fighter, part being upgraded."], ["F-2", 90, "4TH-GEN", "Japanese development of the F-16."], ["F-35A / F-35B", 45, "5TH-GEN STEALTH", "F-35B for the converted Izumo-class ships.", "f-35"]],
+        "tanks": [["Type 10", 120, "120 MM · ~44 T", "Light, modern tank."], ["Type 90", 250, "120 MM · ~50 T", "Being reduced in number."]],
+        "carriers": [["Izumo class (Izumo, Kaga)", 2, "CONVENTIONAL · STOVL · CONVERTING", "Officially helicopter destroyers; being converted to fly F-35B jets."]],
+        "subs": [["Taigei class", 4, "SSK · LITHIUM-ION", "Newest boats with lithium-ion batteries."], ["Soryu class", 12, "SSK + AIP", "Last two use lithium-ion batteries instead of AIP."], ["Oyashio class", 8, "SSK", "Older boats."]],
+        "destroyers": [["Aegis destroyers (Maya, Atago, Kongo)", 8, "~7,000–8,200 T · AEGIS", "Ballistic-missile defence."], ["General-purpose destroyers", 20, "~4,500–5,100 T", "Murasame, Takanami, Akizuki and Asahi classes."], ["Hyuga class", 2, "~19,000 T · HELICOPTERS", "Helicopter destroyers."]],
+        "frigates": [["Mogami class", 9, "~3,900 T", "Compact stealth frigates with a small crew."], ["Abukuma class", 6, "~2,000 T", "Older destroyer escorts."]],
+        "nuclear": []
+      },
+      "pipeline": {
+        "air": [["F-35A / F-35B", "~100", "ON ORDER", "147 planned in total (105 A, 42 B)."], ["GCAP", "—", "IN DEVELOPMENT", "6th-gen fighter with the UK and Italy."]],
+        "tanks": [],
+        "carriers": [],
+        "subs": [["Taigei class", "3+", "UNDER CONSTRUCTION", "About one new boat a year."]],
+        "destroyers": [["ASEV (Aegis System Equipped Vessel)", "2", "UNDER CONSTRUCTION", "Large ships for missile defence."]],
+        "frigates": [["New FFM (upgraded Mogami)", "12", "PLANNED", "Larger version; offered to Australia, which chose it in 2025."]],
+        "nuclear": []
+      },
+      "notes": { "nuclear": "No nuclear weapons. Covered by the US nuclear umbrella." }
+    },
+    "tr": { "name": "Turkey", "budget": 25, "personnel": 355, "nukes": 0,
+      "inService": {
+        "air": [["F-16C/D", 240, "4TH-GEN", "Main fighter fleet."], ["F-4E 2020 Terminator", 30, "LEGACY", "Upgraded Phantoms, retiring."]],
+        "tanks": [["M60 variants (incl. M60T)", 750, "105–120 MM", "Largest part of the fleet."], ["Leopard 2A4", 300, "120 MM", "Some upgraded after losses in Syria."], ["Leopard 1A3/A4", 390, "105 MM", "Older German tanks."]],
+        "carriers": [["TCG Anadolu", 1, "LHD · DRONE CARRIER", "Amphibious assault ship operating drones such as the TB3. ~27,000 t."]],
+        "subs": [["Type 209 (Atilay, Preveze, Gür)", 12, "SSK", "German design, built in Turkey."], ["Reis class (Type 214TN)", 1, "SSK + AIP", "First of six."]],
+        "destroyers": [],
+        "frigates": [["Gabya class (ex-Perry)", 8, "~4,100 T", "Ex-US Navy frigates."], ["Barbaros and Yavuz classes (MEKO 200)", 8, "~3,000–3,300 T", "German design."], ["Istanbul class", 1, "~3,000 T", "First of a new indigenous class, 2024."]],
+        "nuclear": []
+      },
+      "pipeline": {
+        "air": [["KAAN", "—", "IN DEVELOPMENT", "Indigenous 5th-gen fighter; first flight in 2024."], ["F-16 Block 70", "40", "ON ORDER", "Approved by the US in 2024."], ["Eurofighter Typhoon", "20", "ON ORDER", "Deal with the UK, October 2025."]],
+        "tanks": [["Altay", "—", "IN PRODUCTION", "Indigenous tank, after long engine delays."]],
+        "carriers": [["MUGEM", "1", "PLANNED", "A larger indigenous aircraft carrier."]],
+        "subs": [["Reis class (Type 214TN)", "5", "UNDER CONSTRUCTION", "Remaining boats of six."]],
+        "destroyers": [["TF-2000", "—", "UNDER CONSTRUCTION", "Indigenous air-defence destroyer."]],
+        "frigates": [["Istanbul class", "3", "UNDER CONSTRUCTION", "More ships of the class."]],
+        "nuclear": []
+      },
+      "notes": { "nuclear": "No nuclear weapons of its own. Hosts US B61 bombs at Incirlik under NATO sharing." }
+    },
+    "it": { "name": "Italy", "budget": 38, "personnel": 161, "nukes": 0,
+      "inService": {
+        "air": [["Eurofighter Typhoon", 94, "4.5-GEN", "Main air-defence fighter."], ["F-35A / F-35B", 40, "5TH-GEN STEALTH", "F-35B also flies from the Cavour.", "f-35"], ["Tornado", 30, "STRIKE", "Being retired."]],
+        "tanks": [["C1 Ariete", 200, "120 MM · ~54 T", "Being upgraded."]],
+        "carriers": [["Cavour", 1, "CONVENTIONAL · STOVL", "Commissioned 2008, refitted for the F-35B. ~30,000 t."], ["Trieste", 1, "LHD · STOVL", "Amphibious assault ship, commissioned 2024, can fly F-35B."]],
+        "subs": [["Todaro class (Type 212A)", 4, "SSK + AIP", "German design, fuel-cell AIP."], ["Sauro class", 4, "SSK", "Older boats."]],
+        "destroyers": [["Horizon class (Andrea Doria, Caio Duilio)", 2, "~7,000 T · AIR DEFENCE", "Built with France."], ["Durand de la Penne class", 2, "~5,400 T", "Retiring."]],
+        "frigates": [["FREMM (Bergamini class)", 8, "~6,700 T", "Anti-submarine and general-purpose versions."], ["Thaon di Revel class (PPA)", 5, "~6,000 T", "Officially patrol ships; frigate-sized."]],
+        "nuclear": []
+      },
+      "pipeline": {
+        "air": [["F-35A / F-35B", "~75", "ON ORDER", "115 planned in total."], ["GCAP", "—", "IN DEVELOPMENT", "6th-gen fighter with the UK and Japan."]],
+        "tanks": [["Panther KF51 / Lynx (Leonardo-Rheinmetall)", "—", "PLANNED", "New tanks and infantry vehicles."]],
+        "carriers": [],
+        "subs": [["U212 NFS", "4", "UNDER CONSTRUCTION", "Next batch of AIP boats."]],
+        "destroyers": [["DDX", "2", "PLANNED", "Large air-defence destroyers."]],
+        "frigates": [["FREMM EVO", "2", "UNDER CONSTRUCTION", "Improved FREMMs."]],
+        "nuclear": []
+      },
+      "notes": { "nuclear": "No nuclear weapons of its own. Hosts US B61 bombs under NATO sharing." }
+    },
+    "br": { "name": "Brazil", "budget": 20.9, "personnel": 366, "nukes": 0,
+      "inService": {
+        "air": [["F-39 Gripen E/F", 10, "4.5-GEN", "Deliveries under way, partly built in Brazil."], ["F-5EM/FM", 45, "LEGACY", "Upgraded F-5s."], ["A-1 (AMX)", 20, "STRIKE", "Being retired."]],
+        "tanks": [["Leopard 1A5BR", 220, "105 MM", "Ex-German tanks."], ["M60A3 TTS", 90, "105 MM", "Older US tanks."]],
+        "carriers": [],
+        "subs": [["Riachuelo class (Scorpène)", 3, "SSK", "Built in Brazil with France."], ["Tupi / Tikuna class (Type 209)", 3, "SSK", "Older German design."]],
+        "destroyers": [],
+        "frigates": [["Niterói class", 5, "~3,700 T", "1970s frigates, modernised."]],
+        "nuclear": []
+      },
+      "pipeline": {
+        "air": [["F-39 Gripen E/F", "26", "ON ORDER", "Rest of the order of 36; more planned."]],
+        "tanks": [["Centauro II", "98", "ON ORDER", "Wheeled tank destroyers from Italy."]],
+        "carriers": [],
+        "subs": [["Riachuelo class", "1", "FITTING OUT", "Fourth and last boat."], ["Álvaro Alberto (SN-BR)", "1", "BEING BUILT", "Brazil's first nuclear-powered attack submarine."]],
+        "destroyers": [],
+        "frigates": [["Tamandaré class", "4", "UNDER CONSTRUCTION", "Based on Germany's MEKO A-100."]],
+        "nuclear": []
+      },
+      "notes": { "nuclear": "No nuclear weapons." }
+    },
+    "id": { "name": "Indonesia", "budget": 9.3, "personnel": 404, "nukes": 0,
+      "inService": {
+        "air": [["F-16A/B/C/D", 33, "4TH-GEN", "Mixed fleet of older F-16s."], ["Su-27SK / Su-30MK2", 16, "4TH-GEN", "Russian Flankers."], ["T-50i Golden Eagle", 12, "LIGHT COMBAT", "Korean trainer and light attack jet."], ["Hawk 209", 20, "LIGHT COMBAT", "Being retired."]],
+        "tanks": [["Leopard 2A4 / 2RI", 100, "120 MM", "Ex-German tanks."]],
+        "carriers": [],
+        "subs": [["Nagapasa class (Chang Bogo)", 3, "SSK", "Built with South Korea."], ["Cakra class (Type 209)", 1, "SSK", "1980s German boat."]],
+        "destroyers": [],
+        "frigates": [["Martadinata class (SIGMA 10514)", 2, "~2,400 T", "Dutch design, partly built in Indonesia."], ["Ahmad Yani class (Van Speijk)", 5, "~2,800 T", "Ex-Dutch 1960s frigates."], ["Bung Tomo class", 3, "~1,900 T", "Light frigates."]],
+        "nuclear": []
+      },
+      "pipeline": {
+        "air": [["Rafale", "42", "ON ORDER", "Ordered in 2022; first deliveries due 2026."], ["KF-21", "48", "PLANNED", "Partner in South Korea's fighter programme."], ["J-10 (reported)", "—", "REPORTED", "Talks reported in 2025; not confirmed."]],
+        "tanks": [],
+        "carriers": [],
+        "subs": [["Scorpène Evolved", "2", "ON ORDER", "Contract signed in 2024; to be built in Indonesia."]],
+        "destroyers": [],
+        "frigates": [["Merah Putih class (Arrowhead 140)", "2", "UNDER CONSTRUCTION", "UK design built in Surabaya."], ["Istif class", "2", "ON ORDER", "From Turkey."]],
+        "nuclear": []
+      },
+      "notes": { "nuclear": "No nuclear weapons." }
+    },
+    "de": { "name": "Germany", "budget": 88.5, "personnel": 180, "nukes": 0,
+      "inService": {
+        "air": [["Eurofighter Typhoon", 138, "4.5-GEN", "Main fighter."], ["Tornado", 85, "STRIKE", "Being replaced by the F-35A, including for NATO nuclear sharing."]],
+        "tanks": [["Leopard 2A6 / 2A7", 300, "120 MM · ~62 T", "After donations to Ukraine."]],
+        "carriers": [],
+        "subs": [["Type 212A", 6, "SSK + AIP", "Fuel-cell AIP; very quiet."]],
+        "destroyers": [],
+        "frigates": [["Sachsen class (F124)", 3, "~5,800 T · AIR DEFENCE", "Air-defence frigates."], ["Baden-Württemberg class (F125)", 4, "~7,200 T", "Large stabilisation frigates."], ["Brandenburg class (F123)", 4, "~4,500 T", "Anti-submarine frigates."]],
+        "nuclear": []
+      },
+      "pipeline": {
+        "air": [["F-35A", "35", "ON ORDER", "Deliveries from 2026; more under discussion."], ["Eurofighter Tranche 5", "20", "ON ORDER", "Ordered in 2025."]],
+        "tanks": [["Leopard 2A8", "123", "ON ORDER", "Newest Leopard version."], ["MGCS", "—", "IN DEVELOPMENT", "Future tank with France."]],
+        "carriers": [],
+        "subs": [["Type 212CD", "6", "ON ORDER", "Joint programme with Norway."]],
+        "destroyers": [],
+        "frigates": [["F126 (Niedersachsen class)", "6", "UNDER CONSTRUCTION", "Large multi-role frigates; delayed."]],
+        "nuclear": []
+      },
+      "notes": { "nuclear": "No nuclear weapons of its own. Hosts US B61 bombs under NATO sharing." }
+    },
+    "il": { "name": "Israel", "budget": 46.5, "personnel": 170, "nukes": 90,
+      "inService": {
+        "air": [["F-16C/D/I", 175, "4TH-GEN", "Largest part of the fleet."], ["F-15A-D / F-15I", 80, "4TH-GEN", "Air superiority and long-range strike."], ["F-35I Adir", 45, "5TH-GEN STEALTH", "Israeli-modified F-35A.", "f-35"]],
+        "tanks": [["Merkava Mk3 / Mk4", 400, "120 MM · ~65 T", "Active tanks; many more in storage."]],
+        "carriers": [],
+        "subs": [["Dolphin class", 2, "SSK", "German-built."], ["Dolphin II class", 3, "SSK + AIP", "Larger, with fuel-cell AIP."]],
+        "destroyers": [],
+        "frigates": [],
+        "nuclear": [["Jericho missiles", null, "LAND", "Ballistic missiles (undeclared)."], ["Dolphin submarines", null, "SEA", "Widely reported to carry nuclear cruise missiles (undeclared)."], ["F-15I / F-16I", null, "AIR", "Aircraft (undeclared)."]]
+      },
+      "pipeline": {
+        "air": [["F-35I Adir", "30", "ON ORDER", "Bringing the fleet to 75."], ["F-15IA", "50", "ON ORDER", "New-build advanced F-15s."]],
+        "tanks": [["Merkava Mk5 Barak", "—", "IN PRODUCTION", "Newest Merkava."]],
+        "carriers": [],
+        "subs": [["Dakar class", "3", "ON ORDER", "From TKMS (Germany)."]],
+        "destroyers": [],
+        "frigates": [],
+        "nuclear": []
+      },
+      "notes": { "frigates": "None. The navy's largest surface ships are Sa'ar 5 and Sa'ar 6 corvettes.", "nuclear": "Israel neither confirms nor denies having nuclear weapons; SIPRI estimates about 90 warheads." }
+    }
+  }
+}

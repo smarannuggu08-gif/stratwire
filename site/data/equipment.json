@@ -1,0 +1,93 @@
+{
+  "_help": "Equipment pages. 'terms' finds matching news stories. 'glance' is up to 4 headline figures. Specs are approximate public figures; check them before relying on them.",
+  "items": [
+    {
+      "id": "ins-vikrant", "name": "INS Vikrant", "country": "India", "kind": "Aircraft carrier", "group": "Ships & submarines",
+      "summary": "India's first aircraft carrier designed and built at home, and the largest warship ever built in India. It uses a ski-jump (STOBAR) to launch jets.",
+      "glance": [["~43,000 t", "displacement"], ["~30", "aircraft"], ["262 m", "length"], ["~76%", "indigenous content"]],
+      "specs": [["Builder", "Cochin Shipyard, Kochi"], ["Designer", "Indian Navy Warship Design Bureau"], ["Commissioned", "2 September 2022"], ["Displacement", "~43,000 t (~45,000 t full load)"], ["Size", "262 m long, 62 m wide"], ["Propulsion", "4 × GE LM2500 gas turbines"], ["Top speed", "28 knots"], ["Launch method", "STOBAR (ski-jump and arrester wires)"], ["Air wing", "~30 aircraft: MiG-29K fighters, Ka-31 and MH-60R helicopters; Rafale M on order"], ["Indigenous content", "~76%"]],
+      "timeline": [["2009", "Keel laid at Cochin Shipyard"], ["2013", "Hull launched"], ["2021", "Sea trials begin"], ["2022", "Commissioned into the Indian Navy"], ["2025", "India orders 26 Rafale M jets for the carrier"]],
+      "terms": ["INS Vikrant", "Vikrant"], "similar": ["ins-vikramaditya", "fujian"]
+    },
+    {
+      "id": "ins-vikramaditya", "name": "INS Vikramaditya", "country": "India", "kind": "Aircraft carrier", "group": "Ships & submarines",
+      "summary": "A former Soviet ship, the Admiral Gorshkov, rebuilt in Russia as a STOBAR carrier and India's flagship from 2013.",
+      "glance": [["~45,000 t", "displacement"], ["~26", "fighters"], ["284 m", "length"], ["2013", "commissioned"]],
+      "specs": [["Original ship", "Baku / Admiral Gorshkov (Soviet Kiev-class, 1987)"], ["Rebuilt by", "Sevmash, Severodvinsk, Russia"], ["Commissioned", "16 November 2013"], ["Displacement", "~45,000 t"], ["Length", "284 m"], ["Propulsion", "Steam turbines, 8 boilers"], ["Top speed", "~30 knots"], ["Launch method", "STOBAR"], ["Air wing", "MiG-29K fighters, Ka-28 and Ka-31 helicopters"]],
+      "timeline": [["1987", "Enters Soviet service as the Baku"], ["2004", "India agrees to buy and rebuild the ship"], ["2013", "Commissioned into the Indian Navy"], ["2014", "Arrives at Karwar, India"]],
+      "terms": ["Vikramaditya"], "similar": ["ins-vikrant", "fujian"]
+    },
+    {
+      "id": "fujian", "name": "Fujian (Type 003)", "country": "China", "kind": "Aircraft carrier", "group": "Ships & submarines",
+      "summary": "China's third carrier and its first with catapults (CATOBAR), using electromagnetic launchers like the US Ford class. Conventionally powered.",
+      "glance": [["~80,000 t", "displacement"], ["3", "electromagnetic catapults"], ["~316 m", "length"], ["2025", "commissioned"]],
+      "specs": [["Builder", "Jiangnan Shipyard, Shanghai"], ["Launched", "June 2022"], ["Commissioned", "November 2025"], ["Displacement", "~80,000 t"], ["Length", "~316 m"], ["Propulsion", "Conventional (non-nuclear)"], ["Launch method", "CATOBAR with electromagnetic catapults"], ["Air wing", "J-15T and J-35 fighters, KJ-600 early-warning aircraft"]],
+      "timeline": [["2022", "Launched at Jiangnan Shipyard"], ["2024", "First sea trials"], ["2025", "Commissioned into the PLA Navy"]],
+      "terms": ["Fujian carrier", "Type 003", "Fujian aircraft carrier", "carrier Fujian"], "similar": ["ins-vikrant", "ins-vikramaditya"]
+    },
+    {
+      "id": "arihant-class", "name": "Arihant class", "country": "India", "kind": "Nuclear ballistic-missile submarine (SSBN)", "group": "Ships & submarines",
+      "summary": "India's first nuclear-powered submarines, built in secret at Visakhapatnam under the Advanced Technology Vessel programme. They carry nuclear-armed ballistic missiles, the sea leg of India's deterrent.",
+      "glance": [["2", "in service"], ["~6,000 t", "submerged"], ["83 MW", "reactor"], ["K-4", "missile, ~3,500 km"]],
+      "specs": [["Builder", "Ship Building Centre, Visakhapatnam"], ["Boats", "INS Arihant (2016), INS Arighaat (2024); INS Aridhaman on trials"], ["Displacement", "~6,000 t submerged"], ["Length", "~112 m"], ["Power", "83 MW pressurised water reactor"], ["Missiles", "K-15 Sagarika (~750 km) or K-4 (~3,500 km)"]],
+      "timeline": [["2009", "INS Arihant launched"], ["2016", "INS Arihant commissioned"], ["2018", "First deterrence patrol completed"], ["2024", "INS Arighaat commissioned; K-4 test reported"]],
+      "terms": ["Arihant", "Arighaat", "Aridhaman", "SSBN", "K-4 missile"], "similar": ["kalvari-class", "hangor-class"]
+    },
+    {
+      "id": "kalvari-class", "name": "Kalvari class (Scorpène)", "country": "India", "kind": "Diesel-electric attack submarine (SSK)", "group": "Ships & submarines",
+      "summary": "Six French-designed Scorpène submarines built by Mazagon Dock in Mumbai under Project-75. India plans to add AIP and is negotiating three more.",
+      "glance": [["6", "in service"], ["~1,775 t", "submerged"], ["67.5 m", "length"], ["6", "torpedo tubes"]],
+      "specs": [["Designer", "Naval Group, France"], ["Builder", "Mazagon Dock Shipbuilders, Mumbai"], ["Boats", "Kalvari, Khanderi, Karanj, Vela, Vagir, Vagsheer"], ["Displacement", "~1,775 t submerged"], ["Length", "67.5 m"], ["Weapons", "6 × 533 mm tubes: torpedoes and SM39 Exocet anti-ship missiles"], ["Propulsion", "Diesel-electric"]],
+      "timeline": [["2005", "Contract signed for six boats"], ["2017", "INS Kalvari commissioned"], ["2025", "INS Vagsheer completes the class of six"]],
+      "terms": ["Kalvari", "Scorpene", "Scorpène", "Vagsheer", "Vagir", "Project-75", "P-75"], "similar": ["hangor-class", "arihant-class"]
+    },
+    {
+      "id": "hangor-class", "name": "Hangor class", "country": "Pakistan", "kind": "Diesel-electric attack submarine with AIP", "group": "Ships & submarines",
+      "summary": "Eight AIP submarines Pakistan ordered from China in 2015, based on China's Type 039B Yuan design. Four are being built in China and four at Karachi Shipyard.",
+      "glance": [["8", "on order"], ["AIP", "propulsion"], ["2024", "first launched"], ["4 + 4", "China + Karachi"]],
+      "specs": [["Design", "Chinese export version of the Type 039B Yuan class"], ["Builders", "Wuchang Shipbuilding, China (4) and Karachi Shipyard (4)"], ["Contract", "2015, for 8 boats"], ["Propulsion", "Diesel-electric with air-independent propulsion"]],
+      "timeline": [["2015", "Pakistan agrees to buy eight boats"], ["2024", "First boat, PNS Hangor, launched in China"], ["2025", "More boats launched in China and Karachi"]],
+      "terms": ["Hangor", "Pakistan submarine", "Pakistan Navy submarine"], "similar": ["kalvari-class", "arihant-class"]
+    },
+    {
+      "id": "rafale", "name": "Dassault Rafale", "country": "France", "kind": "4.5-generation multirole fighter", "group": "Aircraft",
+      "summary": "A twin-engine French fighter used for air defence, strike and nuclear missions. India flies 36 and has ordered 26 Rafale M for its carriers; a larger buy is reported under the MRFA plan.",
+      "glance": [["36", "with the IAF"], ["26", "Rafale M on order"], ["Mach 1.8", "top speed"], ["AESA", "RBE2 radar"]],
+      "specs": [["Maker", "Dassault Aviation, France"], ["Engines", "2 × Safran M88"], ["Top speed", "Mach 1.8"], ["Radar", "Thales RBE2 AESA"], ["Key weapons", "Meteor, MICA, SCALP / Storm Shadow, Exocet"], ["Indian order", "36 jets (2016), delivered 2020–22"], ["Naval order", "26 Rafale M (April 2025) for INS Vikrant"]],
+      "timeline": [["2001", "Enters French Navy service"], ["2016", "India signs for 36 jets"], ["2020", "First Indian Rafales arrive at Ambala"], ["2025", "India orders 26 Rafale M"]],
+      "terms": ["Rafale"], "similar": ["tejas", "su-30mki", "f-35"]
+    },
+    {
+      "id": "tejas", "name": "HAL Tejas", "country": "India", "kind": "Light combat aircraft", "group": "Aircraft",
+      "summary": "India's home-built light fighter, made by HAL. The improved Mk1A has 180 jets on order; deliveries have been slowed by delays to its US-made GE F404 engines.",
+      "glance": [["180", "Mk1A on order"], ["~40", "in service"], ["Mach 1.6", "top speed"], ["GE F404", "engine"]],
+      "specs": [["Maker", "Hindustan Aeronautics Limited (HAL)"], ["Designer", "Aeronautical Development Agency (ADA)"], ["Engine", "1 × GE F404"], ["Top speed", "~Mach 1.6"], ["Radar", "Mk1A: Israeli EL/M-2052 AESA, later Indian Uttam"], ["Orders", "Mk1A: 83 (2021) + 97 (2025)"]],
+      "timeline": [["2001", "First flight"], ["2016", "First squadron formed (No. 45)"], ["2021", "83 Mk1A ordered"], ["2024", "First Mk1A flies"], ["2025", "97 more Mk1A ordered"]],
+      "terms": ["Tejas", "LCA Mk1A", "Mk1A", "Tejas Mk2"], "similar": ["rafale", "su-30mki", "j-20"]
+    },
+    {
+      "id": "su-30mki", "name": "Sukhoi Su-30MKI", "country": "India", "kind": "4.5-generation multirole fighter", "group": "Aircraft",
+      "summary": "A heavy two-seat fighter designed by Sukhoi and built under licence by HAL at Nashik. The backbone of the Indian Air Force, with an upgrade (often called 'Super Sukhoi') planned.",
+      "glance": [["~260", "in service"], ["2", "AL-31FP engines"], ["Mach 2", "top speed"], ["2002", "inducted"]],
+      "specs": [["Designer", "Sukhoi, Russia"], ["Builder", "HAL, Nashik (licence)"], ["Engines", "2 × AL-31FP with thrust vectoring"], ["Top speed", "~Mach 2"], ["Crew", "2"], ["Key weapons", "BrahMos-A, R-77, Astra"]],
+      "timeline": [["2002", "Enters IAF service"], ["2004", "HAL licence production begins"], ["2024", "12 more ordered from HAL"]],
+      "terms": ["Su-30MKI", "Sukhoi", "Super Sukhoi"], "similar": ["rafale", "tejas", "j-20"]
+    },
+    {
+      "id": "j-20", "name": "Chengdu J-20", "country": "China", "kind": "5th-generation stealth fighter", "group": "Aircraft",
+      "summary": "China's twin-engine stealth fighter, in service since 2017 and now produced in large numbers. It is based in all of China's theatre commands, including near India.",
+      "glance": [["~250", "in service"], ["2017", "entered service"], ["2", "engines"], ["Stealth", "5th-gen"]],
+      "specs": [["Maker", "Chengdu Aircraft Corporation"], ["First flight", "January 2011"], ["Engines", "2 × WS-10C (WS-15 planned)"], ["Key weapons", "PL-15 and PL-10 missiles"], ["Variants", "J-20A, two-seat J-20S"]],
+      "timeline": [["2011", "First flight"], ["2017", "Enters PLA Air Force service"], ["2021", "Two-seat J-20S shown"]],
+      "terms": ["J-20"], "similar": ["f-35", "rafale", "su-30mki"]
+    },
+    {
+      "id": "f-35", "name": "Lockheed Martin F-35", "country": "United States", "kind": "5th-generation stealth fighter", "group": "Aircraft",
+      "summary": "A single-engine stealth fighter in three versions: F-35A (runways), F-35B (short take-off, vertical landing) and F-35C (carriers). Flown by the US and many allies.",
+      "glance": [["1,000+", "built"], ["3", "versions"], ["Mach 1.6", "top speed"], ["2015", "first in service"]],
+      "specs": [["Maker", "Lockheed Martin"], ["Engine", "1 × Pratt & Whitney F135"], ["Top speed", "~Mach 1.6"], ["Versions", "F-35A (CTOL), F-35B (STOVL), F-35C (carrier)"], ["Users", "US, UK, Japan, South Korea, Italy, Israel, Australia and others"]],
+      "timeline": [["2006", "First flight"], ["2015", "US Marine Corps declares F-35B ready"], ["2018", "Israel flies the first combat missions"]],
+      "terms": ["F-35"], "similar": ["j-20", "rafale"]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "_help": "Military spending in USD billion (current prices) from SIPRI's yearly release. Update once a year when SIPRI publishes new figures (usually late April).",
+  "year": 2024,
+  "source": "SIPRI Military Expenditure Database, April 2025 release. China, Russia and Saudi Arabia are SIPRI estimates. Brazil and Indonesia rounded.",
+  "rows": [
+    ["United States", 997, 3.4],
+    ["China", 314, 1.7],
+    ["Russia", 149, 7.1],
+    ["Germany", 88.5, 1.9],
+    ["India", 86.1, 2.3],
+    ["United Kingdom", 81.8, 2.3],
+    ["Saudi Arabia", 80.3, 7.3],
+    ["Ukraine", 64.7, 34],
+    ["France", 64.7, 2.1],
+    ["Japan", 55.3, 1.4],
+    ["South Korea", 47.6, 2.6],
+    ["Israel", 46.5, 8.8],
+    ["Poland", 38.0, 4.2],
+    ["Italy", 38.0, 1.6],
+    ["Australia", 33.8, 2.0],
+    ["Turkey", 25.0, 1.9],
+    ["Brazil", 21, 1.0],
+    ["Pakistan", 10.2, 2.7],
+    ["Indonesia", 9, 0.7]
+  ],
+  "notes": [
+    ["Japan", "Japan's five-year plan for FY2023–27 totals ¥43 trillion (roughly $280–300 billion at recent exchange rates), aiming for 2% of GDP by 2027. Headlines quoting much larger dollar figures usually mix in other years or other spending."],
+    ["India", "India's FY2025–26 defence budget is ₹6.81 lakh crore, about 13% of central government spending; roughly a quarter goes on new equipment (capital outlay)."],
+    ["Pakistan", "Pakistan raised its FY2025–26 defence allocation by about 20% after the May 2025 conflict with India."]
+  ]
+}

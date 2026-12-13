@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About & sources · StratWire</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111214'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' font-weight='700' fill='%23F0B45A' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div id="top"></div>
+  <main id="main">
+    <div class="page-head">
+      <div class="kicker">About</div>
+      <h1>How StratWire works</h1>
+      <p>StratWire is an automatic defence news index with an India-first focus. It shows headlines and short snippets and always links to the original article.</p>
+    </div>
+    <div class="grid-main">
+      <div>
+        <div class="section-title"><h2>Every hour</h2></div>
+        <ol style="color:var(--body);padding-left:20px">
+          <li>A script downloads the public news feeds (RSS) of every source listed below.</li>
+          <li>It keeps stories about defence and security, using a list of keywords, and drops the rest.</li>
+          <li>Each story is tagged with regions, topics and a source type.</li>
+          <li>Reports of the same event from different outlets are grouped together, so you see one story with "also reported by…".</li>
+          <li>Everything is saved, month by month, and nothing is deleted.</li>
+        </ol>
+        <p style="color:var(--body)">Some outlets don't publish feeds or block automated readers. For those, StratWire uses Google News search feeds, which point to the original publisher's article.</p>
+        <div class="section-title" style="margin-top:28px"><h2>Source labels</h2></div>
+        <table class="data-table"><tbody>
+          <tr><td><span class="type official">OFFICIAL</span></td><td>Government and military releases, such as PIB and ISPR.</td></tr>
+          <tr><td><span class="type wire">WIRE</span></td><td>News agencies such as Reuters, PTI, ANI and AP.</td></tr>
+          <tr><td><span class="type news">NEWS</span></td><td>Newspapers, broadcasters and news websites.</td></tr>
+          <tr><td><span class="type analysis">ANALYSIS</span></td><td>Think tanks, research institutes and explainers.</td></tr>
+          <tr><td><span class="type opinion">OPINION</span></td><td>Columns, op-eds and editorials.</td></tr>
+        </tbody></table>
+        <div class="section-title" style="margin-top:28px"><h2>Reference data</h2></div>
+        <p style="color:var(--body)">Arsenal counts, equipment specifications and budgets are approximate, compiled from public sources such as SIPRI and the IISS Military Balance, and are updated by hand. Check primary sources before relying on any number.</p>
+        <div class="section-title" style="margin-top:28px"><h2>Copyright</h2></div>
+        <p style="color:var(--body)">Headlines and snippets come from the publishers' own public feeds and belong to them. StratWire does not copy full articles. Your saved stories are kept only in your own browser.</p>
+      </div>
+      <aside class="sidebar">
+        <section class="card"><div class="section-title"><h2>Sources</h2><span class="label" id="src-count"></span></div><div id="sources"><div class="loading">Loading…</div></div><p class="note">Status from the last hourly update.</p></section>
+      </aside>
+    </div>
+  </main>
+  <div id="foot"></div>
+</div>
+<script src="assets/js/common.js"></script>
+<script>
+SW.shell('about');
+SW.data('index.json').then((idx) => {
+  const h = Object.values(idx.feeds.health).sort((a, b) => a.name.localeCompare(b.name));
+  SW.$('#src-count').textContent = `${idx.feeds.ok}/${idx.feeds.total} working`;
+  SW.$('#sources').innerHTML = h.map((f) => `<div class="row"><span>${SW.esc(f.name)}</span><span class="n" style="color:${f.ok ? 'var(--green)' : 'var(--red)'}">${f.ok ? f.items + ' items' : 'down'}</span></div>`).join('');
+});
+</script>
+</body>
+</html>

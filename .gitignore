@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# News data is generated every hour and kept on the "data" branch, not on main.
+site/data/archive/
+site/data/digests/
+site/data/latest.json
+site/data/index.json
+site/data/radar.json

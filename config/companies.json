@@ -1,0 +1,29 @@
+{
+  "_help": "Companies the startup radar always lists. New names found in the news are added automatically (shown as 'new'); copy them here once you've checked them. category: drones | small-arms | optronics | space | counter-drone | maritime | electronics | simulation | armour | propulsion | autonomy.",
+  "companies": [
+    { "name": "ideaForge", "aliases": ["ideaForge Technology"], "city": "Mumbai", "category": "drones", "desc": "Surveillance and mapping drones used by the armed forces and police.", "listed": true },
+    { "name": "SSS Defence", "aliases": [], "city": "Bengaluru", "category": "small-arms", "desc": "Small arms, ammunition and weapon upgrades.", "listed": false },
+    { "name": "Tonbo Imaging", "aliases": [], "city": "Bengaluru", "category": "optronics", "desc": "Thermal imaging and night-vision sights.", "listed": false },
+    { "name": "NewSpace Research & Technologies", "aliases": ["NewSpace Research", "NewSpace Research and Technologies"], "city": "Bengaluru", "category": "drones", "desc": "High-altitude UAVs and swarm drones.", "listed": false },
+    { "name": "Zen Technologies", "aliases": ["Zen Tech"], "city": "Hyderabad", "category": "simulation", "desc": "Training simulators and anti-drone systems. Founded 1993.", "listed": true },
+    { "name": "Garuda Aerospace", "aliases": [], "city": "Chennai", "category": "drones", "desc": "Drones for agriculture, surveillance and defence.", "listed": false },
+    { "name": "Big Bang Boom Solutions", "aliases": ["BBBS"], "city": "Chennai", "category": "counter-drone", "desc": "Counter-drone and battlefield technology.", "listed": false },
+    { "name": "Raphe mPhibr", "aliases": ["Raphe"], "city": "Noida", "category": "drones", "desc": "Drones and unmanned aerial systems.", "listed": false },
+    { "name": "Dhaksha Unmanned Systems", "aliases": ["Dhaksha"], "city": "Chennai", "category": "drones", "desc": "Drones for defence, agriculture and logistics.", "listed": false },
+    { "name": "Throttle Aerospace Systems", "aliases": [], "city": "Bengaluru", "category": "drones", "desc": "Unmanned aircraft and drone systems.", "listed": false },
+    { "name": "Johnnette Technologies", "aliases": [], "city": "Bengaluru", "category": "drones", "desc": "Military UAVs.", "listed": false },
+    { "name": "Grene Robotics", "aliases": [], "city": "Hyderabad", "category": "autonomy", "desc": "Autonomous air-defence and counter-drone systems (Indrajaal).", "listed": false },
+    { "name": "Sagar Defence Engineering", "aliases": ["Sagar Defence"], "city": "Pune", "category": "maritime", "desc": "Unmanned surface vessels and maritime autonomy.", "listed": false },
+    { "name": "Optimized Electrotech", "aliases": [], "city": "Ahmedabad", "category": "optronics", "desc": "Electro-optical surveillance and border security systems.", "listed": false },
+    { "name": "Aerostrovilos Energy", "aliases": ["Aerostrovilos"], "city": "Chennai", "category": "propulsion", "desc": "Small gas-turbine engines for drones.", "listed": false },
+    { "name": "Vehant Technologies", "aliases": [], "city": "Noida", "category": "electronics", "desc": "Security screening and surveillance systems.", "listed": false },
+    { "name": "MKU", "aliases": [], "city": "Kanpur", "category": "armour", "desc": "Body armour and helmets.", "listed": false },
+    { "name": "Data Patterns", "aliases": [], "city": "Chennai", "category": "electronics", "desc": "Defence electronics and radars.", "listed": true },
+    { "name": "Paras Defence and Space Technologies", "aliases": ["Paras Defence"], "city": "Navi Mumbai", "category": "optronics", "desc": "Defence optics, electronics and anti-drone systems.", "listed": true },
+    { "name": "Skyroot Aerospace", "aliases": ["Skyroot"], "city": "Hyderabad", "category": "space", "desc": "Small satellite launch vehicles (Vikram).", "listed": false },
+    { "name": "Agnikul Cosmos", "aliases": ["Agnikul"], "city": "Chennai", "category": "space", "desc": "Small launch vehicles with 3D-printed engines.", "listed": false },
+    { "name": "Pixxel", "aliases": [], "city": "Bengaluru", "category": "space", "desc": "Hyperspectral earth-imaging satellites.", "listed": false },
+    { "name": "Digantara", "aliases": [], "city": "Bengaluru", "category": "space", "desc": "Space surveillance and tracking.", "listed": false },
+    { "name": "Dhruva Space", "aliases": [], "city": "Hyderabad", "category": "space", "desc": "Small satellites and ground stations.", "listed": false }
+  ]
+}
