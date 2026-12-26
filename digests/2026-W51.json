@@ -1,0 +1,2208 @@
+{
+  "id": "2026-W51",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "generated": "2026-12-20T23:39:54.364Z",
+  "stats": {
+    "stories": 1827,
+    "outlets": 734,
+    "busiestDay": {
+      "date": "2026-12-19",
+      "stories": 580
+    },
+    "regions": {
+      "india": 433,
+      "pakafg": 319,
+      "ukraine": 422,
+      "china": 212,
+      "mideast": 490
+    }
+  },
+  "top": [
+    {
+      "id": "3fab644a194b",
+      "title": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUtiN3JvMmdPemMzOHE1SFFhaElkZnNPTUpaM1ltTzJZa2JOWVVUQ0E2dDJhX3Joak9rMm1VMjhZbnZEUFQ3M2ZlU1kyRnl1UDQ5VVh6RTNNN3BMeXc3emxDb3VnZTUwbXA0T09FQjNWUXhIdV80dC16VFdVWjRzZzRIMjlId1NXQ19XSFNRTmRVdl8tQk01TGZZbUFnVm93SGNwYVZLLVVFRmlhaFVVMWpnb1o?oc=5",
+      "source": "AP",
+      "type": "wire",
+      "published": "2026-12-18T16:40:00.000Z",
+      "summary": "",
+      "regions": [
+        "mideast"
+      ],
+      "topics": [
+        "conflict",
+        "army"
+      ],
+      "sources": 27,
+      "also": [
+        {
+          "source": "Middle East Eye",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZTVpcS1FSVExalhSNC1hZDhUOHpOR2dzTHJIVGhRSnRjcVJsZmxRWHZfZUp4OEZ3NEZkTHZDU0k1eUtjQm56QjYtWE9HS0s4S0dWdzhDNDExQ2oxYTN3SF90TmthZ0tEVTNfeWdYLWhNY2FON09rVkZfbHdRQkZaUWdWQXZxbW0zV05WNUpwSDRQVXE2R3NBeWtEcjFnT0JnVndXR3hWc0VzVjNJWHZiY3F3TFVMakZWb0E?oc=5"
+        },
+        {
+          "source": "Ottumwa Courier",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNenI5Q0pHM2FhZU5TVWJLWUNiM196bmpUQl9uN1ZGYmlTRUZibFUxQTV1S1V1UWdEVXltSk1hbFo4ZGdTMll2WUhGbDhFRXdJS0Y5eWNzSTlWejlkOTN4dmg1QV90cS01Ry1TenZ6eDZ5VnBvaVNGZU85OWpYbm83UERfal9NNFFvYmpXLWM3MEozY2ZiN2FUczRUQVVMQ1RjSk9aMEhBbW82eUtCdDB5WGtpdG93d3VGeVJIelhpRG1QaUptcjlnM1BKUmJJdHJYazk0LWY5YU4xMkF3elBlZUF1MkhNNWp0M3h1TGVoNktma3QtSlY1dTBvVml6eHhU?oc=5"
+        },
+        {
+          "source": "Palestineherald.com",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeXhfaEJZMWp4RGdTdk5fQ3RPWHlnWG9EX1A1SGhfanQyOTRMWFJnLTY3Z3AyM1lIWWV0eExvVTh2bjctWTFaNDlRdWtKX1ZXb2ZXV3VETXBmSDNDbkg1YUwyOFBCMXh0d1lyb2Rsdmx5WnNOWHBvRTAtdFIyWmpuSGwzSXdxQzJfUVYyZnpsRldmTzlPUlQ2ZlRQZWc1c2RsdGo3QTJYTzFkZXJUWW5OTXA0LURhMmczdmZ3U2gzMVlQV2tpZGRpUUYzR1E4el9RYkRrcTJVdWFKdllzNzJsc3pZWGlIVDVSRlVRN0RKVFpkbERa?oc=5"
+        },
+        {
+          "source": "couriernews.com",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYzd3dkd1bkV0d2Y2YWhPWExGcVBWTnJWdzVJNWY3N1l3TnFvMlRJeW95MkJRUGNDd0EzX19TS2tZRXdQdDU0d2VCOWJJa0p0WmRHNm5BM0RfeHRqdnU0QXRBVHRQZXZLdHpGMG5IdUN1WHdhWVJyYlNVYjVjeVpRdkVCUjZpYnNZbWhHN01LcTJ0SXVqdEV5bUI5R3FGRHpINEZ5N3FheGJ4WnFqNy1qVG9VSVBKUjAxWXVyQkhDUzVJSmJUTVI1Z3ZKcV9TdmFQN1hfZ2VrZ1RMejlGVF9TblEzcnFWbzJ4cnNiZDhvblhLenJFc1E?oc=5"
+        },
+        {
+          "source": "The Batesville Daily Guard",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeDRqNFBZdWF2NWdyRWJCZGdJNHMwUmFrM1N5bWhjZF9QR2IzNlhGZm9pc0k3c2htZlZMZy1PYXczelVMUXdEVl9qYy02d0lZaGxKVHFRUWhxdGhFV2pFM0F6aHpyZzRrVlhEbVU2d2tVR0NWajJITEZja3lvWHZfUlBreGJJdmFLdmNKbFMxTUg1RW1vUnJKWWNsS1N5N0twc2RpRFNBc3Y5U0ExUTF1ZnNyTGc2YUQ3QWFiT3NsdlZwd29TSjFEVWg3NnFGdXV1czJHSkl6aG5RRzREcjlHbHVwaUk0dTRhR003QmJuUTFlWldRLUE?oc=5"
+        },
+        {
+          "source": "The Seattle Times",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXJrODhYaVFEaDFtZmQ2QmxyVkZYWC04UUlUeFVHSmFOWGluWVpUSTM4dFNOUUUyT3BKckhJYnNoVFQ3cnZPYnZXaGNTRDBYeWhDZ2ZRM0pwa2RpbXNZNmFLX2FyRnZmWHNfT2N2SlJsMkNCLTR4Q2lSUTQ5N2lucUxjOTZyUUFSNG1mWkpUcUwxWUR6T095MFJFS29zMWd3M1ZJY1V2Ukx3cjFMcktaOTVCRk1hOVFvNlk2TkJXMXZSMEJZb19CbA?oc=5"
+        },
+        {
+          "source": "The Herald Journal",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNajdzSF94ZHhJTGVKQVNqTGxhY0lxZE9UV3JQblFmZk5QN0dUeXpGUERBalY4cnF1YjBkQVpGQjlxdkgyX1BzYWhtMzJHSVZQS1FhX0FpbnVRcGktVzVhYWJhLVk5dVQyNXdiVXFCTDNIZnJHYUhwSmo4NW1ldnNtT1RLYURfTFVVUml6TDhkYXR6YkNOeDBMSUJSZ251b3hsUjR2MTNrRmMzUlpNTS1wdHFXVXZyYkMwSkJGRllnUUNuX3lvNnJvamRsRktnaUgyMGxZazZhcVNLRGctT3VJLWs1M0otVVNNaTZpbG1zdw?oc=5"
+        },
+        {
+          "source": "ASHARQ AL-AWSAT English",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JMXNlTmlFOWVybHFSNXhGaVJTeXRPRWlXLUo1djNNMkl1czJqZHVkcVhSb1lHMEtCSkF6X1B6cU52ajd5UDFjNFBGYXBoOHE1UUFtNWhxc2NKWXJNY0p1ektsVnFHaEtQMTNHams5dDJ5dF9CZFZVTV9UWl9jUQ?oc=5"
+        },
+        {
+          "source": "The Killeen Daily Herald",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbGVRbWpqck45QTVuRXQ4dkszemtpcnp6elhmUDhvZFVzX2tXX3p3eEczdWxBUUpwTDI4b2hMcEF3SjNjSHVoVm9jOXQyNjFIdmFjR3U0YW5scUVMNUVZaTZaYjJ0NmxsT0JFdWtuZG93UmtKS0N1SUpYVmx4dWdINU5INmJEOHlfSm42TF9FaVk4WlFpLXhoVzM0VlF0MGVwMnFyTG1fTWZzY0tmYU16andRQnRYMUJlN24zU1lud3NmdEhHNWtjcXdUeFBXYVJGNnRjZW1TakV1Z21NOHZPU3BhYkNYRk41?oc=5"
+        },
+        {
+          "source": "NewsCord",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNcm5BSjQySGttTXZJdndCQkw3aDdYNzhXbXlzTldDM19FMERwTVhxT2NiTGtoTnlEdDVtd05VYXhzamRLVWtmdUVFMEsxRGhKckNxTFc2ZWdVNzB6dW81YTU1bzcyalpWdWQ5UEdIeHFGTkpxUTRGNmtHOExZTlk?oc=5"
+        },
+        {
+          "source": "Audacy",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQTh6ZWdKLXJ1XzlfUVdkbTJmMmF0LXctRlNwRGZ1VnMwLVR5Vkw0TDlENXI4SXBJaVpmR0pYeFRmeExia0gwbGhrNDhwd0xTMlBMSmhPNVhzME5HTHhsNUU1elNjbm9yZEd1LWUzaFkteWotWTJ3eFN0X3Ntd2hybUlteXd3VFEx?oc=5"
+        },
+        {
+          "source": "Bozeman Daily Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYlNiQ0NZU2V1REJrdFlWNUkxOGtIRkVtdWxSUXUwTGlvNE9wU3cwTG5iSUJKMmx2VV9uN0VjUlhmOFZPZDBvRlhReEw1NGk3Yjg1ZUhDQndTbUJrNC1SU0hMa0ktUndMdWVFazdUU2t4V3RBbG9mME1uUkRFV2lyRWh5LVg0dlhOTUVSaWx6OF9SVkZJSFhaQTJFQ3VRLWtWaktMOGp2MUZoYzVlalZ4MV9DVHU5S05Eblp1a2NaRHd1b2x5MEpxOS1haHJCazFQcFlXUVJSTlpfMFRudC1sOXlIYWRLQml3MzVhZU8xRXUyY3c2dTNqODlTS291UWptbHZ3?oc=5"
+        },
+        {
+          "source": "Khaleej Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblFDaDRGUUJrZkEwQ3VHMDFaMlFkV185RVNNM1ZFZXFaNF92Yk02bWhmc0JMY0pYdE9hR1dYYk4tc1N4NHJEYlI5eExybk00UlRWWFVLeUpTRHJaN0w0NlFfWjg3RFR0eXNBUXhMSnRCeWFpc3ZrNjdsb3d4dU41blc5ajh4MG9SMVpLQ1Rma3p0RjRjREEtWdIBoAFBVV95cUxOakN4dG9PdlZkNWg5TEw3WEx6cDkxMDRMc01aX2hGaC1fcEFqX2tQcDJBWUZkS0ZMQ2RsckNyREExNTVmcWFSbGtPMDNyVkdIVFMtSW92TTJhQlBxbVpOMWpwdUpQTzRlNWlIbmVRUXpuRGdHZzRIS3ZqUzBPVndyNm9sdXBqSU43ZFl2N1NSYXpVYjhaOGgxaERYR3NZS2xO?oc=5"
+        },
+        {
+          "source": "Arab News",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQnZrUXRqd3RLcHhHc0NuSGR1NExlTEhoZTM0VklBVi1QVmxDMHZrdVpWOUdiOFVIOEI5T3VJUElEZ3BHY3hsTmpfeHZDdTVCdzFwX051dzBiOUhWSDNfZ1VadU1zcWNBUExLekM0VVhsM3IyWDJETXZDUkdKOEVQNVNsTnpHcnRyQ05sYTBR?oc=5"
+        },
+        {
+          "source": "Post Register",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRnFLal9Gd19oTWQ0ckg3LWxSQ0p4SDRoYlV2ZTNyd09KN1hVNm10T2tjazltdWpoWHh1YnFmUFl5MFZ0ZVpPOTdISzQtTWNiVkp2R3d6RklLcjl6MzUteGdqOUdiaUxsTU5zeGlFaTEyS0x5aE44alh3bGpxYjFxbkd5SWVzSWhMVjBUaF8zandubUowLV9zXzVZQk1mVE9tRDdtZGdnbVVvU1I4X09FNGxqVTlvYzFIQzJCVENOaklUQkttMS10aUNUWmU3M3VYZEIteVRtVWpfVTh5SkJiajVhOURaV25BNzFLYTJoWko?oc=5"
+        },
+        {
+          "source": "Goshen News",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOY2ZfQ0NZVWlEWDdQZlQ1M3ZrNUotRnR2VTBfR0dQaHVSVHNSbVRhXzBQdms3MDdwdnBmeEJRSGZaM0VhajJwMlhBN1MyeHo1NURvckNNZFljZ2lLdWxYWG1xN05RdXZpYUtwWTUxdHg1RERBNndMRWFWenM5ODBkdHNMRlpzNkhJRF9hUHY2YWlPeFlya3dpaHZZQnBaVUxvYjNzMUR2ZWdSNGZEUThwb09vQjFmTlVYTTc3bXh3NDhKeGFURHY2LUF4anJUR3Nxd0FrdWZ0dE9XZ3NILVNqeDczRjZmYS0xcnRrNE5EWlhOdDdfZ25pczl6S1F4MEtFSExrSThn?oc=5"
+        },
+        {
+          "source": "Herald Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcjl2Nm5yaVNjMkhXbllmZURNX3N6ak1iay01VVF2djN5czlTZTlJQXAxQlJYVlV1dFJaeHlqblBRN3RvSHlJQUdvOWVEeFhXSVFYVmc5anQ0TXBRbFZ3enNGRUpBSGk0RUhTS0pzYWRuUV93d1QwczAwTzhTcGk4cHRUb1k1VG8xd0Q2dldDZE53WnlLYW9LQU5pSXJOZGI0WFFvZWdSVV9IdlJ5cE80TlVGTWwtc1c4eWxVWHRJdklLR3owT3VGbWVxcWk5bmgwR1MtMVpTU3ZPSUxJNjQtNkgtYmFJT2xHQWNGajJya2NvbWNma19neTNCeGNFdDQ?oc=5"
+        },
+        {
+          "source": "WTOP News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLVM2U3d1NmdUZGNBOXk2YUpvZDdXVG9tdHNqYnUyM0toWVN3ZkEtS0VocjNUdWF2Z2NOMnlON2o2dENDaVFjWVg0ZlJNRFZFT1NReERoT2Z2MDI1NllYNTBIR3d3X2FTY2N1Z2pYSHcwc1AybUhQUmpucFJEZlk1ZzhsN01MWjNSdUlqVjRmQzlXMV90QU12ZW1RNXVUODlqdHdvLVRtR0JwSWJFa3ZiSzlkNjRuM21qYmRBVk1FV1hLa0U?oc=5"
+        },
+        {
+          "source": "Clinton Herald",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNVJBSDZvWHJNbkR4WFdXbWdrNFpGYmJsZWI5SEpyNHZDQW1NZnFEeW9HWkVaUm5IaWpKVnh4QzFnNlNPUW1XYjhnb3piM0thSVlyYk85UHBJeEpJQkhJbHZWUVZFZEdPM0ZKbm91NkVXNXlkWDlqenNTc1BHaFlSUThMS2hoblBLZjZDZWJYM05hM0VZeUc5Mk5UNmtQd2lFYTVEOW16SzRya1R0Q29IR19HSDlpdmc0akJxbHM2aS1pQmRtQWtpbGNHQm85bmlIM1hvLXBaaDJreGZCYk5jZTVTaVVldGhXWXBMMGozT0VaTG9YRG9Oenhfc0w2dFZETU9MM3QtZTdFZw?oc=5"
+        },
+        {
+          "source": "Eagle-Tribune",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWlowaHlIeFEzai1OMG54V1VmTXlZaE5qS2xJYzNyNEx6VnJEYV9kMHJLeTdmRWdRMTZEbkVyQ3dGaDJYQXlnaWtVYXFDbHdjd0ZBVDQwMDJJY29FTXY5WWJpRmRPRi1XTEE5UUxEejF5M09rbGF3cmN0Y0JTY2dZblhna21VLXhWM3dSSzRtazdUMUlTQ2JuRGZXREc4WUd4cEJpWl9mQTNZdGtyZmVDMXRBWXhwdUt4c014QklyUERTOGpZaG1KRTR4VXV0LTV4aGJEaEgxQ1NCVE1la3lGTmlkOFRvdFY1cjVuNm1hWVFzZDJHSXZCYQ?oc=5"
+        },
+        {
+          "source": "KXAN Austin",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUTZlTlRvUUpxc19vRVl5SEJRb1R3N0piYmNlemd6VzNzb2FoMkZiamZpcFJQMm4tNElFakdreWswVVhiOTBVY2FtanNuZm1pVC1uVk9fRnBBQ3R4LS1HWnQxT3RfSkNTcm1CcTFaaTJiSWQzeXpja3V0WUNidF9IczlUYU85ODJaOHBjWGE4SERfclZ1Tm02d0hNUzdXOXVrT0FfVnNJaGo5SFdmbUc5VjlpV2poNFZsU0lMU2tNLXN1a2NUbG1seHR3ZTFhYm_SAdQBQVVfeXFMUGZGNF9LNGZLeVlnZWpCRHB6WXdkUjBySTJabVBFd0JfMHBCM29NZjRyc1lXOW1XRWd1NlMzUjJlbGhNU1NMNnZnX3gwcy0tOWVXWV84OXdQeHpuRHZMN3NsdmZRaXpaVHQ5RC01TzZOdnYydFVvZG1nNnNGb3RmZjNZcDEwQWNISG43YkJyQm9YbGIxQ25hdTh2MUhJdVNSbGZHT3hselVSMks5NE0xWkxWVHdHbFRuMmtXVDNpbjU1V2ZISGpGc3NXM1dNaVlxR0NMaG4?oc=5"
+        },
+        {
+          "source": "Daily American Republic",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmJlRmpWMVVPaVNJX2xBVmt6ZzhXMEtFM0x1TGFNSm1QalRvRWUwMV9ySkFMSlJPOFdvc1hXT2tnaU82Mi1ITWg5eGdoQk9wdlJKeC03Xy0wdzdJX2tBSVp3SlE3YlNxNm53eGgyWTVsVnJXU1lERnEyZjhGcTMtZkhITzI0dGF4d3JJOHBzcHR2NUtaUUhDcnN2WjhPNXZoWU5GaEtoMS1rejdXQUFWQ2JwS0tCdTZWdGlZdnpyejZ4RFFrSHJyZ2RB?oc=5"
+        },
+        {
+          "source": "thecanadianpressnews.ca",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU0dXeG1UNzRDdEdxeHEtZ2o5Z2lQb1ZBaWhrc1JfLUxxVWNsQW90X0xmNV8xSkpPOWVJMmItWHpRbGdwNkZhYm1obUJCYzNVVEhSeUVQR0t3a2VmM2VQclZtS0xVT1lxRGdveFF5Zzk4aEYtVHJsbEJ6Qi1CWW9rNUNhcUJUX1V4cnZBMk0xMEJrVUpTZmMwVEM5YnVyTlhHYVVzdldSZl9GdWt3enlOOTZ4WnpQTWVPa0Y3cEx4Rjg2di01WGxzSEg1ZllLUVZ4aGpMcGZiMFZGQTc4NklrWHN3cnE0M3F5QXFTQUlhc2RtbXlaTnNwNlRR?oc=5"
+        },
+        {
+          "source": "hngnews.com",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWllZbV9NTkhxblpYOWYtcTZMR1lrVzBOSEgzN2pPWG5ydU1vdElMVko4cXpYOGRaTC1oaVdxYVFRY3dEekhRb3I1TzVDT1NSR2ZGdjh4bXdBSEowcm9DRWg1VFNMbEh2LVdfNkdQTTZTd2VCNkNTb0VGcWpiLWFpRzZacTBMRXJ5MmZOYl9rSm1UdlR6d18yTHlCOTEtamF4YjIydlJ1QzN5OHc2SDhXVkhSTHdPeTVPX0pZNHVaU0FVNjI3ZFFOcXJ6RWczNnRYSjA5Q0tWcWRBMlV3b1dKaFE4cjFYWFh2cnAzeXNyZw?oc=5"
+        },
+        {
+          "source": "Daily Sitka Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX3ZXQjhrUEJyWWh1bXFIVU12djZRR1NkS09xcnZzN1FvdEUybFhLY25UbjhYbi00UnBPWkVZLXFITElVR2lmbkcyMmgwSTcxVVQtblpoUUtDRnk2RUJBZ21zQl9hT3pDTWQ3SHZiemJIUUpQQnUySXFMaXQxY3NRVDVpR3F3ZW1Mc1ZfVW8xa1Jtdm9qTTdyanp0MXAtdDBEelRnWWhfYVhaQmtoclBnVURRSXBNTmFTdHhoOGtxTkdFU1U1dUhOT290VGRRUTQ?oc=5"
+        },
+        {
+          "source": "Bay to Bay News",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeng4eko3cjJYVFlQeTM0SWVGVmxDUTkzQkhicEgyY2E4bGNySF9xZVRiWjAyWnVERHZ5SEdvNEdWT1E3ZndUc3I3QnhNWlpTUlBhdFJPUGhXeU9iZlBKVHF5UXRxZk5MZUJrZ1cxTHNybGVvamxqdzFVZF9VMmZYRjhBVTRNWkp5Um9zclhpX0FtejFHYmhsUExpTWhlN3czTVJjVHJpUmhfVEo1TXU4T2ZYV3B2RTJ5WUQwQzNBSzhuMjFoUHV0X2xB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "47d20b587af5",
+      "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
+      "source": "AP",
+      "type": "wire",
+      "published": "2026-12-19T10:35:58.000Z",
+      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials said Saturday. The…",
+      "regions": [
+        "ukraine"
+      ],
+      "topics": [
+        "conflict"
+      ],
+      "sources": 17,
+      "also": [
+        {
+          "source": "The Killeen Daily Herald",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX3BfODJSbmhWQlNFVG9Dc1lZS2tDaVhhcXliODlIWHZIRXI2aE9FeGJOcmFlWXgxYWYyWEw5RUZQYWNKaHV4LW5ad25aSHh2Um9NNk51QzZ5a3RyQjNkZWR3NVdrZlh2d0RFem9MczRGNkN1aEZHWFU0d19uRzlwN3dEX3NwSDUwdlVuOEZKeHNBczF2ZWxwYkEyZmRTQXBTWlRjMjE1SXFkUml2bWozSWdLM2RTM1RnTVF6VmZ2dkNCLUZvaUgtZ0ZEN0ZNVzNobmY2Yzl4VVlUSDVUV25oSERtZFhidw?oc=5"
+        },
+        {
+          "source": "Goshen News",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSnFaMUtLYjRXQnlVR0ZLek9zQkRXbHFMc0QtdVYwZi1OU05YWVdVQW92RVVLX1hjRGZKeXlTaGJGRWJZd21PUHBOZXRMdG9YemR1cElMLXNjY0ttVjhlZUpCM1Y1eWgwcEFBMUI3YjB2ZEo2d3FUaWE0WXlObWE1NGcyQVVQLW9aWnc3eGV1cHdwUXpRY0ZEWWRsS0Z6MktnNnlzZEpHX2NUZXFuSFFrUzRacmNXWFNVcDFZcTJWX0JoWnMwdXN4NmcwOWxBS2JwOURmRVVPQmlTWUFfUzV6UVZlWDF2Y3RUSk5HUE5sNHVTUDAwVENDaTc2WFAxZw?oc=5"
+        },
+        {
+          "source": "Leader-Telegram",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMnozcUswcm00c254NU8xNVF5ZjBYRVpxaUNMV00yQXRYanFCcGtUQ2ZmTE9jQ2tzdFZ4RHRaNjAwUkx3cGRaYlN2U3EwdXR6dlpWUW9xV3JoOTJTZFBtY3VEZE51eUZXSXFDMnU1TjdhbWlaYzNwVlltZXI1Q3l2NGhMdlgySFZUM1hodmJOTUFYaWRoWmFTcExlRE5mXzNmYVQyWUpkUVJFMFMteWVTZmRfd2tRZVpjcGwyVjlGbEVodEVZWWk2WVVpbnB0UENZQWd1Y3NwbjdaWmVnNm5wSTJ1WU5xMTh5VGVUemNNV2o2c25fazBIX2NjNFpZMDdY?oc=5"
+        },
+        {
+          "source": "Springfield News-Sun",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYmduMjNJOGRXVmdqbExUOWc1MERZS0JmclZQOVE0ZjBLMWthaWFfMmpKaGJGMExIQnFMYmF0M3NsZEl3V0dwTHJaZXYtZ0FHODZWbzVFRzJ6bXNpYVI0THpSWU1QR25KcEZzandvNUFKeHpVczhrbjdpdk5uX1hwTzRrcjE5X0lrQmNNU19mQlpOVVBPQVdrT0l5VmNzT3NMblBrOWpzMFFxUGVRd0doQW1QV0t6V2t6VmlBb3ZaT3d6VVV1ZEg4aHN6ZjNDaXRnT1Nmd1A3ZW9TcUJLRW9ObDR1VW1iM2R0bmRyOWVOWWtVeGhPLUlvRzhyN1BvTEJC?oc=5"
+        },
+        {
+          "source": "Ottumwa Courier",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeS1BQ2hwb0JsbHRYT19wSEw0TDBySXUyNERieE5iSllRN0hZaEpuaVNCUHZuTTg5cndZNEVKUlhMSS1Td2Z4cUw1TzF6Nk1sNUtIMUNuMmlPUWdjUUhqNTFrcE5kRFZ3OGVkRWJlYXotLVZpREVwbEFmRXZPVTREVmZpUUk1Q0I2ZWVWZUFzdG1rUWk0Z3Ntd04tc3JjVzZSUkJkcTItcnVkcmpjT21aS0c1bVVDVEItejFrcnRyNkt4amhJdzJSV3libHl2aXlHeVczajJQZWZPSHBrenV3M0YxYzQ1bXg3VUVrNzM1S3BNTE1BVElQX3FaMnpJTnVGVjNB?oc=5"
+        },
+        {
+          "source": "goSkagit",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR3d2Z3NmWmthY1NKTl9jMVdwRUdVV2F1YVVSUkt1UG8wbTJKYWJ2TzloS0YyWVN6MkRXYjZPdVFjS3RKTy1vQlZ1MDVLS1RrSEQxc0RuTW9GMHhTU0lKQnU1TmpWaGw0RnJRRm1lUmdzZENDVnNYSXRsaC1tLUtIZTYxQ3ZSZXFZZXQxV2poSU4tM0xZWjE5MWtjaDZValhTejZzQnNyQVpJc0tfWjYzeVlZOHBwQlJNYm9tME5BSWVmaDRoNl95VnJ1SXRoMTdqdVBTSHBwb1Rjdlp3UV9kMWVUZUxyTHZoeWM4NlJRUQ?oc=5"
+        },
+        {
+          "source": "The Tribune-Democrat",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN0JMTEt1OXRyU2IwOWdnR1JhYUFuLW81S3FCUFdPMzZWUnNnQnlFUjQzUGtoUXJYS3N2cGc3NE90b0ZmcnFjMDdEdjhwbnZYN1RJQ3dEaDRVeko5OW5wNlVWQ0hzalprQnc3alg5T0ZOXzQ1VTNVbnI4ZXl6SUZkLXhtMUgwZjZfbUtEN1o5S3l0bS1fMy15SkE3b0hGRXRmbUg0Q25CUExtTjVDdHQ1YV9jU3F3clNvOVNLbHZ3OWpQNkhVX3NGbHZwam5aallYckNjSm1Gb19rS2lZa3hfVWZsYzZvNGFPLUNsbmhUcmxMX2o4OEo0?oc=5"
+        },
+        {
+          "source": "Bozeman Daily Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVnZKeEN1Z0VDWWE4WjNUZHRYV3YtYmVkWVJOelhRaERhSEVuRE1Rb0dXZkJHV0M3d2pRX0ZtRXMzcUFjSjAyTGRpMDduMHZwcWtfY2FpNGtEWERXd1NGSHN6Mlh2OE1UQUlEOTlPbUNUSW5uYmpTMWxVTWFrR2Yxekc3WFctbzY5eFhpclJDVHpWZzFfbWxrZG9henVxNUFmN0ROZmtNTkt2bXJQaExtRnM5Y3hPSTAwMzZ3U1RydEY1cUhuVk41TUYzc0dIM1piTlhwQU5sVXk1OGpxTmJvRmI5c3VHbFY5UERhREVES2dkY3NZX1ZPRE0yanZ4bnAxLUhlR3FyWkFMQXMx?oc=5"
+        },
+        {
+          "source": "CBS News",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WUzFGMDNrZFRCQlFUOWxzS0JycWM3U1JwN0JkTTV4cG9ybXFJMk9VRXIzU0ZrRTQ3NjlHeXEwdEVxRVZ4eXNJVFhVd25malhoUDB4eWIySE8zSGVuT3JlY3Z0bDQzSWo0dHFTNzRrQTFZM2VtenlnZQ?oc=5"
+        },
+        {
+          "source": "The Transylvania Times",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSXAtbm1wcS0waUNmbTZQQ1JUWjJraktYLW5UTnJXcHdFTE1BR3BPLUt1N0h6SHR0WE54OFc5SHd2VW5GQ2JFTjBuYkt4WGtBTTMxbVRiSk12UXI5NUlGS0pEYi02NzlQaG9fOFdFYlJCQ1VxZ3FteGktcVZybDRZMC14YXNVM2lNQkdJTWZYNUQyNkxxNXA1SXNVWHJMR1puRmZZQ1NKVF9JdlVPbUV5SThiazM3Nks2NnItZUR2eWttU2o2UW03VHAxbXNXc0JXa2RTSnExdXA5OEh3Q01KQXdhN1l5RzZnT0xqQTJoMkR4RHVlUlBEdzhMdERyaEhlbThmdURR?oc=5"
+        },
+        {
+          "source": "News-Press NOW",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcWZCM3ZrMklVdk5LaC1EbF9ZcHJqUDg0UUpHdUthd2tUeUkyeEp0Rm13ZF9nQW5weWV0UHpwb0t2UDhyTDludlBNaVNzaFFyd1RJc1lKVHVPZm9KQ0R6dl9CNVJpZHBKdFdLV1AxcmNQcEtKSndjNGFNQ1lNUzZ6MnViakZ6bHNLeHFwSkJnZzJ2NnV0YURucGhqTHJ4aFNoY0d4bjNCZkhadGlvN0NheWVPM2tRNWVLblFrRkZzSV9BVlFESlRHd2htRVpaYll5SldTSHVZUHJ4cHRFTlk5UHo3X1d6VmMxYjdtOW5fb0lsZDlaeWdYcmxZNWo4WmlWbkQyMw?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+        },
+        {
+          "source": "Oskaloosa Herald",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY0dzdjgyZmhkMEttRkVMZDBrcVQzVGFGS3pzaUdEUXZ5ckVsSWhVeHprT2h6TmRNeGlvQ2FNdTBjQko4eXJvZUVYZUlKNUZ6YmRZTmdsVzZIZU16cno1elN5Sjl5LXZtWDg0ZFU3WVVSQUwzVUFsRzBUN0hyZk8yNFpMcWZiSlF0ZmFEWWZiRXVWaHEwUUF5MXJmMVhSMWZaRXhxVzF4d095R1pWbXF2M3VRSGV3U1V6R0VuOVBmNUZyMnFDeVAtVXo2bEtYNGZxb0lnWlMtVDctNzhabGFPUjVRSlZ1VzB5R1VQenB1Tms3MmRRSElRQjdzWU5ORW5ndTJKUA?oc=5"
+        },
+        {
+          "source": "Corsicana Daily Sun",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYkJsQThCZjIxeExpTjR2ZXgtNTBEVjJrUFpUMm9fQzAwRFQxWF9kSWdmd21xd0lDVHlqRmNRc0ZQM3RRUmZYV3FPaTdNS19obXEyOFZuV0IwY3B0UGVoelU2NkxoNHJTM0ZqT0JBZW1Ja3VjajlKbkRvdW5wWlJzN24zWWZkYTlzWV82VUdKZWVGRVdZRTlWenNla2ptRC12MUZiQWxtSHgwM1U4N3l1R3YwOHV6MHZkenJPRnh6cXFUbEhjWGVtR1h4ZE9SbWZMV0F6ZHhkS3Vja2hiVElhMHBUNE56TmdVRHEyV21SWDBQTjFyeHFjckxyTXJvWmlCSUE?oc=5"
+        },
+        {
+          "source": "reflector.com",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQ1RUX2xVWnhVOG8tOGFFV3ZlT19vTEg1MjE5MTBpWFNEZDVCRENkRjlic0xicFI4NzBwLUdJVS1IcGVjQU5HRHVROXI4a1pLbUZmTTNpcjIxamVRMnZKc3NaeW5wNWtobm5jNmI1YW95X29pckQtU1BpVG9tWDNvUGdmT0k1TWQ2enJwZzIwY0tGOW1peXk0Z2dQMmtpS20tbDZaWllLWnlxQzJBU3lGai1HYVE4OHNSM2xSVzY4LWxwd2tERElqM2Ytc1o2M3NVcWl3N1dkMm1HSG9UZUlGaVFXV290NWsyRmxFU1IxZ2RDSDE4NGczYVdVVUs?oc=5"
+        },
+        {
+          "source": "Idaho State Journal",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUW5PeTY4OTh0ejhVWllwOTRldndNSnl2RDRzRlNOclhTN1JNeW43NXpoeDYyUEtlUkhLeXpUZC1tU1pIMXFXUFpFTXotNFBtakd4V2RYRTlQQkQwalB2Y0M0R21Ldnk0MGt5Z1l6blBGc3lHeGZ1bEF2X3ZFNnA4YTlWYldESkhXeVJaMXBzNlZJMWtIcGh1Y1FEUkxXZ2kzbFVaZGJ4QVVrbUZPTVRieVFjb2dvSHZ2a0NNSnktaTc4WFNnY1hOYWJJOTl1RHk1OWt3V2dLSy1QTDF3S0QweDBhSWt3WC1hYzZ4WnRTZkhNMS1EcHRqaXYwb0s?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7f796ba09664",
+      "title": "Israeli strikes kill 3 in Gaza as army reinforces troops in West Bank, and other Mideast news",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUZKaUsxSno2U2t1WkJaOXFneUhCSlRUVzhGUERDZldHd3JZdHJCRkFvb1l5ZkNBc25mZUVhdEN1aWtidnZ4dF92UVQydzB3QXZUVGFIc05rc09Xb1NocGs0REMyOWNvaGZGdnl1TXp4ZklScEVZMUtBMXZuckNIT1JkNWtOTTlia2dHQUZocDUzdHk0ZkJJRHBWN2RoaHFfYWpCUld3UHVkamNPcVhDeUZBRWkzajAzejRTNE53UFh4UHpXLXgtdVpfRUxqZ2c?oc=5",
+      "source": "KSAT",
+      "type": "news",
+      "published": "2026-12-19T09:01:26.000Z",
+      "summary": "",
+      "regions": [
+        "mideast"
+      ],
+      "topics": [
+        "army",
+        "conflict"
+      ],
+      "sources": 14,
+      "also": [
+        {
+          "source": "Ottumwa Courier",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVEpJc3hmRnI2bTVXeFJtc09RcW9qWkw1TndzVkF6ckVsZU1lbUxwOThPYUNpMTlscm1DOVJPOE9qeEp0b0Q1SDEwLVJZd2V4TV93eWxsdWFEMjBHU3ZDeU00MzZJaFQtYUlOZDlGeHIzZVhnQ25tLUgtWHk0SzZybV9yZmFtRDJrWmhTZW56c2M4WW1EdUtib21qMlhtNU1vVWkyMi10OThadXNuNHR2TzgxQW54RDQ5cmVaU3dkdkh6a3VlM2FDYXF1bGJ5cHZRSzVuMGFOdmJhRTJCUjNZOEZVNmVwOTByOUUxRW4ySmZOVGIwbkVFbVAzMjlMVnNLUmVGWDBnWTl2Slk?oc=5"
+        },
+        {
+          "source": "U.S. News & World Report",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ0tCRjFhU2d2U3hUcko1U1hYRFNGMGExdVN0RER2RzFUNU9Ya0VUTXY5SlIwdzRFSDAyNV93VWo4Z19WRml3XzFac1IwdC1Kc1cwWGF6QnZoLUJXZE5UeThFUDZXNVpMQmZja0hJY01WWTIxTm1ZN0JnTHJpTzJ4Tm82MEtPMjMyVTlfNmxMX3VxMk0xOEl6NFVpcS1LeENBYVQ3Zk1rd016RG9vQ3d5d2dTTXQ4ekV4cmJOMWVIS2YtTzMwcGFmd3R1WnNHSWw3TmpJLTdiRmVWdWI1?oc=5"
+        },
+        {
+          "source": "Henry Herald",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVUpyMTFYYnd4X3FIY3lxUmt5WGI3aXJyMzhpZUJDYjFISHRVOXdYMjVwdWNHVHZxcHhZclhMVk1qZjhENk1YTjJVcXB1NVdvTm9DU25TU0R6QnZBWFpnZDhtLWZWaEdZWnFIWHhsbF9MVHl5ZVAzRnBQSkg0dXltTnlOUWhuWllQdEpIRU5SaW54R29WazJFX0p2bVZDT0RZMmQtWGh2ZVBkcXgxLU9SakFXalBDd2FkSXNnSEY4cDd2Y0dKUFRrendrZnpuWkxXbEstUlkxSWh5SlZuLU5QbDBCN015YWFsb1RZZ19PbE1nckZEWnNhX0lyUQ?oc=5"
+        },
+        {
+          "source": "KFOR",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnByUzZxci1jZXJ6eVl5cWRCelRha1RqNTBKQzVBUV9aSngtcGJRY1ZNSEViZEFydmU2OW5QXzdJRkV4UkxZZmhPZzRkVzRuLXdOM0RSZTJBNGxfSlROaHplNkxnN0hDSW16NVI1YzhxMFllOG9RYWwzSkF4VUUyMGhWQkFGNUlUQ2FGRy1qV0R6TDVyZkYtMjQzdlAzbk1OemNQaWNGUU1rNjlaOC1wODNrT29qOXBYYW1fWFRxLWtueWNoTUhQQ2JB0gHPAUFVX3lxTE1CVFZydE8xd2k3MGt5UVh3dEE2ejRhT1lUUVR6eWxkWFJ1M0tkWWVyWlMzSExNNnkyMkJ1X2ZZNUszU0p6U2hmWHU4WENzem1vUHFxVzJ3ell0ZldpUU9MS0JTSEc5TWRNNUlNRndYOVlyd2tkZ2VSM0JMTmhsVDF3NHNkZWgwS0JBc0Y0RG9BQzlqSGJ5QjczOE12eWJpck9YdHJUMzN6a1dTSjNlNy1XY1g5djlRUDNXNlVOYnVOdjBpeDhDb0ItbVNhNlZPQQ?oc=5"
+        },
+        {
+          "source": "Audacy",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1V5eHJubmsyT0ViMzUzU3NtT1ZINVpJZG9wZmptaFZURHV6NFhlOHlEeGRQVjdQRjZCYjNvbER0ZGlJTkxMSTNGVm00SzRvMG9jd21kejJZNF9GX18yZFVYbXN2RGtaTUd6RFYtR3ZzbjlaTlRCNHl5QmxDTDcya3BnZw?oc=5"
+        },
+        {
+          "source": "thetimestribune.com",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWDFCVVI3emJUeDhWLWVjU1pETUs3XzNNaE9MOHdNcDBfTGhybTlDQl9QWmpISG03ZDU3RUoyaFpXM2F2Vk1tLTlualFtZy0xZTdSczNleDdHNnR0dVdLelQxdTJ1cFBIUkdrUmhYN094U25UdmxJdThKZUxZS29aLVZMaDBCQUZCVjYyamRTYUgxdUlXd3hybk5lYjdaUEltak55MW1ZUnY1eDY1ZENDdnNsRldwaW9PTjRuQUZ3YnduR2xydFZyOENsM1B2YU85bk1UUlNfeTE0RUo1S1N5VXEwcE1YTXd6am0tWTJMVHAtY09JdDFLYllFd25yUmRvY0FfUUs1dnAtelVM?oc=5"
+        },
+        {
+          "source": "Idaho State Journal",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSFJDeDhZYkRCc2xNeEliZVc4VFBsVC1yRkh0YTY2b3VhVEplUWlVQmJlYXVlQ0NaRk5POW85R3RqX1cwakN5dVlmV0VycEx2OWVSaGlGVTd4anh0Wm5SZVRFU0RtQWxoWFBMVFB5WE5ONUZBb00xTGlRMG5tbzhVUF9XOGlLbmNMVmpyUGh0Zjh4eElwT0xoV21vQlAxSVhFRExBcFN6UmlYS2VHSkhpcFV6UlM4WmUxNHV4R0xyUFp1N3lZMXFBMWdWY1lKTDdfN0NzYm5GZDdvb3d6aFNHMVpOUnNEZkptYURIV2k5RUVPZ0dyNHZidF9Jc0NlcGFNaUFUaTF0Zw?oc=5"
+        },
+        {
+          "source": "Oskaloosa Herald",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWUozRi1heDl2dXk1cjRNcV9vcGpJTlBrRFJPZkRLS052OWxLVmhaMGlzVFZnWFFOQk12VjVndThNR2xsZEYzcmR5QUNyM1FNVDdpcF9qdk1LbjM0QklJa3NfNC1HajU2RlVsSEhfRWI3cjY0RUtsbU9Vd015TlFpRjFzbkFJYms5UXkzaFVwUUM3VTM1OW1CYjdwSE0wQVN2WFNMN0VxRThIdWlNN1FyN1JJNkFkNHoyNWR3Q3FWVTJhczF3S1U3Nm1xTWVzM2xWM1lCVzNncVp1NVduV2lIMGcxUmYxcHRnZ2pwZnpxOHdTbTk3ekN6ZUt2WkVmcExLMGdHeA?oc=5"
+        },
+        {
+          "source": "The Herald Journal",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbkZpMTNxUFNfNGY2OWNFZWQ4Sk9PcThneWptS294alRxZ1RPNFlQOEZ6V1VBeE5COUhRSjdlRS0tZDJwSWtCR29GUWhJdU5YaFZ0ZjdmVmZPeUEwdUtyRDVRY0VZd1NLMGZ2SWVwdWtWS1J2b1NGNHNNMnFJVzdWNXFxS1Rhb1BYeVZKempLR1FLYy0tWEFIVXNrUnhXcTZpMUl6bTJlYWdMTHJRQWNIQW5xUUQ5dTRzbExFVHZzU1FQWGZoRlVqTi1Qd0RzaGdWMVZaTTdjank3eGNQSk9FQzB2bEt2TzlzcW52cGVkY1VwZjF6Y3dDaERn?oc=5"
+        },
+        {
+          "source": "The Journal Gazette",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeV9fUnNDRzVndWFKcU1vUE1CSk9DYXdBRmJxVmNSSmtGSEJXWS00XzRBeW5hbnVIRHFobVVOeGhSb2FKRUV5Rmx6aTJhQVllRE1JZmp2blV5UnA3S1Q2TmtLQm5vb1V6c29WNGxQdHdrRG02RlJCaXhPYnVYbUduelNWb2VJd3BQd0dmWm9uTUc2NGM5OXpCWUJRN1ZfWFYwZUY4YkliWDBXS2hPSlFXUVE4UzQ5dFRsU29WMDlLUkpGT19UN0p5MnpTajZQOFRRd2VicVAyVTk1MWROVUdMWGl4VzY5dw?oc=5"
+        },
+        {
+          "source": "WPLG Local 10",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeEZnc2pZdF9jQ211R0hzY1RDbnZSczc4Qkp1dmhQYkRhNk9PdzZWNUdLWDdOY2NTZC1YX1JMbVhZYkxXRjBMZk1yckhWYnJEeUJCZ2JJN2J5ZVZPYkR3Q1JwN296SlUzWDJvcWJId0RCdTU3YzZwdjRld0V4WTR2OUVKc1l4aGllUm1JLXA4Q0QtdjZLRkVibVBhUDRvV2JEREotdmY3X0NBc3N3NWxYU2RaNVFkWm1acENGNUFlWXpmZUpYaUJxN1NFcktmb3FZUXpxN25n?oc=5"
+        },
+        {
+          "source": "thedailystar.com",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk5pNHJZOEhNdnhqZHRhMnJTVUxpcnFlZTFydk5QYVNrNk5wM0FTTDdFdmR6US1jclRVb0lEdGt5WkRtN0dEM09WU1lTUGduQS1DX1pZd3Y3UGRqUHlYTk5fdWpNZ3I3S0FxbnFRWVhKUUl1VDFwTkZrbXljeHlEaWV5QklMOHhfUWFoU2pqdXlvRTBjRDFYeE96c0xIR2kzVDNKajBwNE9KUFh3Q0pFY1ZaRXBYb2pobGFmSWx0LTN6dEJ4WXItYXVuUzlPQmUxd1ZmSGxOU1NTU3lJNnJ0eVRSVl9nT2RhSEtQTThxUGVLT0VENW1KNGlKcnV3Vkx5WlE?oc=5"
+        },
+        {
+          "source": "El Dorado News-Times",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3lfMWxIX25MSld0dUJLRXI3VlZ2M3R0TUMtNTlNXy1wNlh5TEF2Sks4UUNXYk1jdHhwOEtvNU0ybFhLanUwZWljd3RlWTgyYng2dlotclVHcGFzZkxNUFRZLWVzZDNIRFhLc2ptU2VSY1ZFdVdydmM5ZW5ZZldNSWNnLWZmMElRQ1QxQTB2eHgyVzVRcUcwaUVpQ0o?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b29e49cba66e",
+      "title": "Houthis threaten Red Sea ports after Saudi strikes",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2FQYmpOOGtnUThvdDZxY214NDhiTS05UWNBQTJxeXZxc1NUcW92d2JmMjRETDVXN2J4WS1VeHc2bWFfdlJfakM2aTFZd0stdmFVNHpuazZsZGlNR25aelo5UndsTzVTbUw3NW83eFpCaXN5UmJINWw1TXdwQ1NMYzBZQUxWczZVV2UxMjJLU24zWjBDMFh2SGt2SnFJa0o2VGRCYw?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "type": "news",
+      "published": "2026-12-19T19:28:03.000Z",
+      "summary": "",
+      "regions": [
+        "mideast"
+      ],
+      "topics": [
+        "conflict",
+        "missiles"
+      ],
+      "sources": 13,
+      "also": [
+        {
+          "source": "A News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXpNM1dvY1UwbDl3MEpsVnRmdFpPS3VkN09iTXBSaVNrWVhKZFV0Umt1N2FKY3Y5Qy01LVJ2SW1ET3ZRY0R0QmlCQ1NmaG9PMko1R2RzZEhvZDRFanNtTG1JX0ozTzdFV3lpbEZBRFFpZ3BlMjVoMDZJeGdHRnNoMVRnbnN2bV9jLWRtSEFUOVJvUUxxdEt3ODJHWXQyOGYyemNyeWZmZWJpaU8xSkdCd9IBtgFBVV95cUxNc3JxVEFjblZSU042d0Q1NWh3QjZZbEdzZ1RRRjQwQWNYMjdtRU1rNGhudWxVR0NwcEdVOFRrYkJWSF9CdUl1Wnl6YmNMNkFvVnB6SjlUMjlaQ2lCOHpSOXpHVlJXZFRDZkJMdy1la3N5MDNFWVZ4aDRwZTJQS1ZxLVpRWFhJTWJNTDl3WkJfN1ROSThKNUNXWFBLRXUxNEJXQ2hvU2ZPVnlhZ2JweUx0cmdzNHAxQQ?oc=5"
+        },
+        {
+          "source": "Geo News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMGVIaHpmanZpSXF4VGR6N2YyNllERlI4SE0yM2VlZ0p6dlkwdjdsZ1VFZjJlbkowTS13SUNtY1NpdWZuRFRkTDJyakpZNGRlTjVYU0FoQjRYT1FobVdCeXRNSE9lWldhZWFSMUVlSUVjeURqdnY1NGZKQlNNVExWQzJYaS1RTmxhRElEQTB2QUpTUThjVE1HTldkU3lyRkd1aG9rY3Rn?oc=5"
+        },
+        {
+          "source": "Middle East Eye",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ29qYmpDQklOSVhEV0JhczhsV0UwMTJjSHZuVjhCcEtGVkwxTzRHOHR6X2ktVmZoWnI5YXBEOU5KWUN4dE52VG1GM1Q4Y3hnMF91UEhEUWFiWS1jdHNCWGxTUlBTRmE2V255RXdYWGtRNDdJNTRCbzgzTTlWSzhtdGU0MGpQSXlydHEwWWs4N3JfR3Y4bmNvSEJKV0ctUjJ4LThvMks5WktFRjFQR2F3eVVYTUEtdnJyUUxHU3kwekE?oc=5"
+        },
+        {
+          "source": "CGTN",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObGM0UWJiSjJ2Y0N5MjFxZnZNYW9OU1doeGxmdk10ODBaTWdNOGYyaTRTRU9yenlPWXdVZjVvM1pCSVllcXhlV3JOSmxVdklDWTBEaEJhTEtzaGxPelJXcHotdUR0SkNLWDY2Ympjb3pjRWxYTlJGZWFiRWk4RmZEbHBJbWNZVlVTM3BPUmdQaVdaUWtidnZCaHlXZ3ZGSXV1dFR3MmNGYTdnVUtVTVl0ckFpVmR1c0lkRGdiWk5pdw?oc=5"
+        },
+        {
+          "source": "Iran International",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UaUVvejI1c1BjY2JkT2ZucUw4akJtdXU0YkpCMFBtWW94Qk50OUctV0p6R1hkQmo0ZFlBbUhGdl9STGpvUS1vc0ZDNE81NVBXcFE?oc=5"
+        },
+        {
+          "source": "US Muslims",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFp1cFFLM1h5TTZucGZYQkFuWEFqTG91WmNYT3pWZ3RUZlNxX0Z1NTdjU0w4WXdLTExqYzdQd2JRSHB6eXZYNHZycVl6X1c5aGdxeVBiMlZxdnlMb3VJT1BuX1M5VmRtTndpc2pXNkRURkFoRGhBZU43U0dlOFJrTXZvQmo5R1RRbXJpVWVJaWNxWDl6LXBFMW5oM2N3Rm5OcC1FV2FVRmhucFXSAbsBQVVfeXFMTWZZNUtsT2ZYUXJ1SWpfSVVyR1BscXZBdFpZNG9QTzBYR1RXMzM0X0VKOEtUbThVcF9BbmV0WmZGUDdkd2JOaXFIeDF6WERZZFFpN2djeVJQTGc1ajhXNlkxSFdwcWx0a1ZxMU11VUhiNDd1eUVKQXc2REdrSHR2NWtUN3pVWHJ0bzJYWVRtaEJWNzZSVFloTFNmLTRZYWtsd2RhQUE1ZnhucXZzcWxfRnRtbWZiYlFaNmRVaw?oc=5"
+        },
+        {
+          "source": "Telangana Today",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2Y3WnpMLVNSQjJBZ2ExRExEQkMyMkVKSnJOaWVRX19sZkt0bUJVYlc1U1FZUTRTOUJHdkU1Q3RtWU96WDNPNVZXWG04ZEdDZndIM09NLTNHS1E2QkJqMU1YVExYZlBYdFlCbGRxcGtYN1k0RVE1eXdVZGZmZzVjNzZLQWhjd0ttR3U1d0FOQmNlSnNaMWNHNmNYdnZKSUVJOXdpbVVuVC1BVXJ4UE5lbg?oc=5"
+        },
+        {
+          "source": "جريدة القدس",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcF9McWN4OEdSTkpFZ2pKc1NHSHFRNUUzNUgxbkdFRFRJVEpmaHlma2xlSmM3S2U3RUhSTFVOdW9GUERONGFOWFNqNGlNZWVraHdBVEVRSlF2TzgyTXZsLVBIWDB2akhra09Wb0kySDJMX0dQQUJGSGh1TlJnY0k4TXcxdDBfczhDaHEyeFUxdFliRWp6M0RudlJueW5PVEtCRVlWRDFjcm1KRG9rc1E?oc=5"
+        },
+        {
+          "source": "Yeni Safak English",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQm55QXVQT3BSQ09WRGxjT2lTMzAxVEtWWnY0QWxwMU42WWlTa3VUTkV0ZVF2a0dEUmtvSDNUQVVfZTc4b3RBSEhRNkxGSzJ2LXlja3V5YnlEdVVHb3ZyeVctNFFGbHE0MjNTbW1qaG54Xy11MENEczNaTTh6NmtyajJMbUdhMk9fdS1yek16VWphWFpBeTdZUzZUSW1ySGhiRmc?oc=5"
+        },
+        {
+          "source": "巴士的報",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONE1pcjExNDRsaGFtOTNpSWtWVmNQTUQ5cVc1MzJtc1pZb0xsYm1wWmVLS1ZzTWdEdTlibmFBX1Zzel9oVVFQS0xmemFRNjdXNF9uMFdoSzBIM29qa3U5TU05bGhNdzk4NTZ2Vm43Sk85Z2xObHF4Mng0UVROVHVBOFN0WlJMS2x0c0hLOV9XWnNNcWZPTGF3WFBtaG93X20tWGxYU2RMeThJdHZFTkpvT0hlbkJwbjc0MXkwYkhYcDR4YTVFbFRjNGRYZExndGtLeGpVZTF3?oc=5"
+        },
+        {
+          "source": "MorungExpress",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONVV5S2g2YkdCZUJtNVQxdExyZlZ2eXgxd2pHT3JTeHZmdnJzTUZGSkxZYk9HRjVJZ0tyZU9tNnhTcUJNQmM4U1c1MjJ5RjFDcmxmMlAxbGFKWnd0ZnU5b0ZMazZCZVp3cnNZT0JCM1BLT253YkRtUm80aEd3WHVJX3ptUXBQVHZPa2hYU1JKdlBCZFhVTElqekZWOEU3aThXWHJWWHEyYVB2R2I2enJqOHUyRWJyYmZF?oc=5"
+        },
+        {
+          "source": "Goa Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWm1WZmFKd1haZk9JNFdzOFIwREtNa2VnYm02Q2ZNdHRhb2c3Q2JZdWFaNXFJWFhMSDExRV9mVnBlVktQdzBPU2tkLWd3T2s3VE5HamhJTlE2UzdRZTdHR3dOdkRVNFhWb05RdWdsSGFyZWxkVWlEcG5WZ2RyMjdINGVWUFFCMlpEWFJwYU10aWdSNlNwcVFXR25WOA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "62240da5ad27",
+      "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
+      "source": "AP",
+      "type": "wire",
+      "published": "2026-12-19T05:01:07.000Z",
+      "summary": "",
+      "regions": [
+        "ukraine"
+      ],
+      "topics": [],
+      "sources": 11,
+      "also": [
+        {
+          "source": "Oskaloosa Herald",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRDF0TVg0dmtsX3I5STVBVU5Fa3dYWFJiSVRaaEtKRF9zNFc2Y2d2Wm5QaUlPanh2QzVlUXJPWlk4TGpNX2NrSC1DdURzbG9RaVI0Zk9xNl9FSlZ5MzhscWtEWEoxSU92eTNzUWktUmo5bzk1bFR3dk5laWUzYVRkbENWMTY3aGdodkFiMTI2SlEwakxVbU9hVzBpbHBfRVFfSF9ZOGQ1a3lDVTk0QzczenpPaXVhclhad3VsWmcwREo1ekxqTXRvc1lxdFRSMnd2TXhqV2lZM2NzazNmeWxNSHdvTmVoT19aR1JfQmo4UURfZ1JWZExNVmN3TWxxN2Rma0l2TTJrTk5FQXRS?oc=5"
+        },
+        {
+          "source": "The Herald Journal",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQlBra2dBWnpTM0lIemNfbmstSmU1amNjZmxOUENtTEdEN3JyZXF3N1JKRG1YSjMyT2xJYWZpWFVnT3IwQ1R1cF9qa2pxb0t2UFFoMGEtZzIzYTFQdHRPYURVd3BYWEI2UDBJaXlwN0RMQW53WTM3RkpQUHlsSGxYUnFhXzBKc095NnVBV2MxWUhvY0gtdnRDMzhhQW5ObVhFcjRkTk1jNnpRZTNqUHNNbmFScUN4aWp2LTJpWDJyTVNHN09TSHpIaDJHRHpXVldXNW4tMERfLUlETXdSdWl0bU1YRVFSNkFEN3BTZUNEaXloNldQbjh5a3V4Z2M4STcwNEE?oc=5"
+        },
+        {
+          "source": "Goshen News",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNelhBc2ZmVUNmRFQ2Sm1xcDFJWUdJdEpqU3V5NU1wckpVX0ZscVlXNlpCbjNweWZYbWV2M0lUbjVibElFV28tSWV1SnoxUm95MlJNU0tUa093N3NYUU9XbXVCcDA4ZU9nTDJoV0MwVFNHTVhlN0E2WWg3UkxzdkhCOEpvNm1qbmY4QzlHaGo0a2paWHZkMG8ycndsUmplMTRaTWtEa0tidERiRlV4c3FZaFAxNVJXeUlVcFBYemdTMXI0T2RSRmlfcktFSVZvWFFaZnM0OGRGOU9qRkVETGRsLTE5SDV6NjNmM2JGc2xEaks4ZjhicjFzWEpzVVJydDREV3h5RkU5RG5vOWNqeWc?oc=5"
+        },
+        {
+          "source": "The Killeen Daily Herald",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON284UEl6bTl1QVU1TTJ5Sk8zN0dnLUx1LTFlSUoxamRWMEhYaUJtRU9mbzkxTXJMbjAzVzRMQ09iV05uVEFERkY2UGo3aDNacVBqQmdVM2N6MS0yLUwxX2p0cHBqbmw1SjNpUlZnZF9heXB6d1Z0S3FibU1nSVExWjJqM1pQNm1zaUdZOEtxek5sbWNfY1NLTkNTcVR1UXpOTmsyYTh3NnYxV3JFcXRZdzVHUWRmRFRpZWhfWGtCNGw2Q2hUVm1JQXlYVXgtVXR1cDcxbUlKYVltbnNMNWxvcnVreXI4VzFkeExONHV4QnR0eDlIbnFyWFZR?oc=5"
+        },
+        {
+          "source": "Eagle-Tribune",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObC1aSkowa2NCdzhJX0tqWjlwS3Y0aTJ2LW5SeFpCZHFZSVVNQlpwRjFzWnhZSGFSVnBRYXVrSUZDWm1RV0d5MDU0UnVUQmNCNmhrZWJHVXVRN2VIMzg5VjhURTdldVBrV3ZialdmUVRTWHRWWVRneVFOQXVIdXY3UzhHdTFEbUpGOGFlR3FzN25DZ1otX091R05WVnJqRGp5T0VpRDB1dVlSNVVtR0lIdS1XNldGQmUzY1JqaENidVFuVUswWGV6czdkUzFyMm5veHh2SnVsN1lBMmkxNG84N3VIYmFiZmFUbHh0LWY5emhEcWlURDZ6SHNMYW9zWDQy?oc=5"
+        },
+        {
+          "source": "Yakima Herald-Republic",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbHV3dUhKVlBvZWRtR0V6Wm5SYTJiWjlTU3V3cERGc0VLcWNmM3hSaXY1U08wM1FWZk9EeXh5T2JyT19VdkNmaHBDcXpTRC1hQjlXZWdnVENFVi00RS0yaGNxQ1pGd3ZnUjFQN2ZqY1pJRjRyOXE0NFdZT2NRaW9qdEhGTDdtc1VWbm1yT1ZoWTFoamhCdzhQd2JjV0tyUWFzQ29wVkFRcGV0NW9oYXB4SVMyd0stU3IzTkpaeUtJSnR6bjg1WXY0enBLNXNpZUxhR1VEbThNd0ljcjR0NTA0dU5EbWR5ZkMyUTNrUkJuNVlIcEtYelgyU25zVkFaUkxHNjVIQXlSVElQMldkUFdxbEl5V2VmYUV4d2M3cNIBogJBVV95cUxNRVg3OVNIQWNldXUzNTUtc2dVTmtXTUNCQi1ZMlhxUHRpWXpRNWg5RVNSSENqWnVqS3F5TmVhSlcwckRCQlRGWnctNTI0Mm00OVBCZXNzdFdTbzk3Y1djT1ppQm5VcWRfVjh6Z093RDZTSTNFZ3FlUnVTc2pTWjZZWHBrMTBCWk1uTm1rLXcxel9WRlF0NlNMTkgzOGQ1SERDc1VaQU1FN3NxX0JhZkVlczNORjZZalNITGZUSVNyV2M0LVB4UWRyUFQzWkRMdUc2YjRuc3ZGS1Fib1BUVlpMeHJGZmZ6clZvaHRDcHFzT3BWTUJTb2dZbkthRHR5OW9wTnBSaXpTY1BKa0p6dnJiODBDbmFlT1RSQWxYZGZDNzFGQQ?oc=5"
+        },
+        {
+          "source": "Ottumwa Courier",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQY2xybmE3TURZaFBtNUhzRWFzR2hqeW90eWRtRy1VUWhPd0xWaU5YWFFkVEJlcUVkajJLVUljeWtjcUlBMEZZcXFzU0tjN1NWYkZsT0o3YXNHb1BCZ3JiZVVUbDliaklvUEhHNXoxTDZTRFVJSkJ0bFFYZDFMWG9wQUlSb1ZtR2l1N3hwUkNwT0xtaUw0UGlVZlN5NjlNSHBCb2tqbzRuRV9GNjE3R0hkS2xCZnJIU1BYWFhhWV80M05sNm96cFk3WGRIUXUzTnI0SkJoaC1mVTJBcGtkcmRDZzJnTzU4OG5IdHhjVmZWZ3htTThaUTJHc29CWXdVcVNtZEFHMm90QzRqcExJdWJORU4xQQ?oc=5"
+        },
+        {
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejQwczlFNC1BbGtfOUM1TzdZUTF2YlVjb1pwd3dRSHc5UlR3a3ROWTBfbWZSb3dYY010NHV4Rk9TSmVSa1JvX3RsM3BpdmpyMHBacmVYQVVXWV91c19SR25HbWRhc1p3RF9LS3pORHJqeDJoTG52bHV4MjBabnpCLW5jMFVlQmZpVC1QRFBrdDVBMkQyX3RLMmE5cnlfYXRlbGVsVy1SdDRiUTJwZXRF0gG0AUFVX3lxTE11eVhHNUpyLUVzdzdnekRwTVN6b1dmRk4zNGlQSFFaVTBwQ0lGTnBLaG5fWlN2MTNvN291SmRpVWlnUzJaZVpFSVV0ZEEyR0ZieU54d3N2UDRkb1RwdkRaRHJqVm82MjlpLUViU0RqVWpOX0xlWGNMOWU3WUM4OVJscnllTnA4T294bVJVdHVCLUxRTTAxaW01Y0Y4VmFaTFhhd05tV1VmZEpqaW1WOHh6VE5zUQ?oc=5"
+        },
+        {
+          "source": "Idaho State Journal",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSEo5QlJ3dlY4NmppekM1X3BHcDJVbEFTYTNmZFNiNUU2dXJfYnhlRnRJREVQVVY0S2JHeDhxOHcydDNMSkFkc196ZGhwOFdUUDFWbEp3LTh6ZzAtWWFZanB3MnJaVjNkX1RoZGhWc2hyRGx4Y2xxVlcwV25YODk1WTdhZ0IwY1pjRkxpRl9pU2JTOVRRYU9pMGRJc1pabmEtSlV1RjJDdDNWOVdSS1dBMmFYblJNZWFqWE9jYmN5eXVIRGtaVHJTb1hVcHVOWU5mT0xFSGdrUXgwaF90NmJ3TEJRalpNNW5SVWJjSXoxTUt1NTd3MTJZck92UVBTdDRraDdJdA?oc=5"
+        },
+        {
+          "source": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGNDeF85Y2JMOUlIV0dmNkVTRGlZS0R2TzhncE1UdHlfaXk5Y1prZ3lpbjc3ekJaWnRMNHJtMFlFNkNYc0dTVHAxdXRCVjBQdjJhVlRkcGliU3VGSllUaDY2NTNMUDFkcjdLTWY3VXIxNlZQVGpnYVVncEJWY2JzSmhoNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "645c520c3da2",
+      "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQnZUYXlHdTctak12QWRSMEoyR3l1UVFjNlF3TlRpSlZMUjlTbDVMVmEtcDFLVmpqb0pkNXpTWmJaTHNCQnZLaGF4NnZWc25kN3FGSXJDMTNYUExRQkd0NG16MzJUcWJwVWk0NEdoaVRxNTZUWXctc2RJWXFWcDY5bzZ5NnNlZ2JNWmJHU05ScksxWXowOTQyRFJvTklIYklhS24wR3o5N0JXVEE?oc=5",
+      "source": "Arab News",
+      "type": "news",
+      "published": "2026-12-19T15:04:14.000Z",
+      "summary": "",
+      "regions": [
+        "mideast"
+      ],
+      "topics": [
+        "procurement",
+        "conflict"
+      ],
+      "sources": 10,
+      "also": [
+        {
+          "source": "联合早报",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlY0VGxvTzBIRTUyVzhSM2pEalBzcTVnbWxjR3NVSVVUVnZCZE9rZTVwVGF3ZzFac1RqVG1zRGVyaTBucEEzdHBTdEVXbUs3QjMyTW1NaUlIa25fcDZZWGUyQVZlcVhKWEdzcWxrSVRLWHlRaVFCbG02MmtnRTR2OHh6UzJsc2RaOU9OUUVobTRlZnVPYmlPX3dYSzM1OXB6Zy1qby1Vb005UmpUbjg0MzRjUDZvY3M?oc=5"
+        },
+        {
+          "source": "The New Arab",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNm1jb0stRThBdWFaeDRJR0x6SEdsV3M3QjRqNHJ4LVVvcG0zMTlxVU8xVE5tblJubVpDLUxkUU5LSTdFMHA3ZmNuQTEzUm03d1J4ZzB3cENtdXlCVVRYbXc5VzgyVTZtVjd0dE9TQnNQZnhyV2p1MFZxWDRzSUdTYzVfX0ZGZF9xQnBWMtIBkgFBVV95cUxOcjBWM3U0WHNLLXpFdmVJTDhJNmE4QmJVRmpYME5aWVBuVWE2S0xuY0k1TVZPVWZiODVwNmNNVDhTMjZnOVpmc2NiY2FtaXY2bjcxRGV1WXVpX19TWVZsRjBSV1JQSjVGVWQtNmpiVTZ4NWg3MWsyOGxDaUVYaU9MSGRHTE56TTlnQ3ZYQXJYLTMzdw?oc=5"
+        },
+        {
+          "source": "The Australian",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdHpDLTlUUnZfNkctTHVrMkVKXzhYWVlkRU81d2N2ZWZuTWZhRlNKWEQ1dlA4dm1GMlAycjBDSEtOY21WbDhSV0gzWDhUTHhwWmpjSWhnSFdvRWx4aDl6MFdkV1pwZUh5YlVMLTRoVDJpVWJqOEJCS0ptZmpnRTlLaXNMYmlmVEF4Wl9YT1gwcVRWU1gwX2VDOC1JVzhTcUdBZnQ1eS05OXA0RVVVX0JFN0s0VTd1OU5lS1dyYkEyZ2tCb3hwYnk0RWJ3YTJKcFA2cWprYWtVNzR5Skd6cm5XMEUxWXQ0Nm1tYVA3dg?oc=5"
+        },
+        {
+          "source": "Japan Today",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3BIME1FT0VlVkh4d3BOdW4yTklXUGhDM01tdWRfY1F2TU5wcTNzYUVkdG9wV1h6NWxoRWNLYTEtOFdlVGRyQUh5eUY2SUxSVGpraGZFNTQwVHRjMF9Qc3JUZFpyem81QXhRUG5GNFdtUHVWcWRGYW04YmRkc1F1VkVZTVNzcnR1eGtnYnFwMVhJaExESFUwUlpfbjFEQURJSV9SN1hZMTg1dw?oc=5"
+        },
+        {
+          "source": "NewsCord",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NLXdIelpFVEg1U2hlTm5DVGg3Vl9YbHZ2bHktLU5LbGFZbGExWTlSMnZ3UGdyVHJwemV0Nl9uQzREOWY5QTY2RUdKS1pnT3ppYmFabHZ5d3lxa09JdVJkQlVEWGRRRjczUmtoRV83YTlRX0QtdldrZmoxbmdyWDQ?oc=5"
+        },
+        {
+          "source": "Bangkok Post",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0VYVVBBMlBBekFLMzJ2YVVVYnFybW1iZUQ3NjZtV3RMajBlR2FjTGd5cEFMT25RZVQzU00tUTQ4eWoyVFh5azFSbWZoVmJtV2pFMDZoMzhQenloVFh6R0piMlR3Rm1xelI0X0M3UThkZ0lnTlF4aEVqaXhFS3htS0VUVEJSS0NNWTZWUUFmMk14MjhZOTNyMkN4Wl9TLVBzbjAyLThjZw?oc=5"
+        },
+        {
+          "source": "The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYUhUdTZqT1ZDbGFwWWNjQ0V5eUREc2Voa21aNllLaVZpSVc5UHJjR2dBRHlCZFQwOG9uc0FnNjdYMjJnWHY2dmU2Q096WGt1ZFhIZ21YT1otX3VxMkJxclg2djhJcUJDMWItWWotNXktUE9GeTFfVDI4cUYtaEtOZ3hkUVRyUGg2bHkxQ0J0MDlRRDlDd2NnUDBKWFVDblpFOERMZ3hQbDNHV3V1RU9LdUR4cUozZ29Lc0VBYzE0M0lMd25tTkh5dm9mOUU0bC1tbXEtM2NB0gHjAUFVX3lxTFAwdDd2bTNmZ1FMMkpfUWQ5eWUyTHpCdWdoMWdfbHBqNmFCMHBiT081a01sMFZQSDRQeFpQZk9iTHZ2X3BSSmd2NVVhTGwzRlJwRWs5MlZzZEpka09mdElFS0QwRXJsOG9zT0xLM2JLMjBXV18zTHBFdkFmSGNGV3VXVGdVTF9HYndkRVpDM3ByZE94ZU9ocnE1Tml3QV9Ba09zLXZsa2MwU2k3U0xINGVzRGRfZ3V1WjBpaHRpY3JjRDBmeGQwbXotc3ZvM0o2U0xwMHdlRDhvMndRQXN6SlNHRVJj?oc=5"
+        },
+        {
+          "source": "The Straits Times",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcVByVjV5X1NfQ3VlOGNtUnpLNjhUVG8tVVR3OFI4VFJDNlZwR0NfTjBObFJrMGs1UlR2MjVTVHBLYkhPSjhFaDlfbjdLbDluYnFvX2ZVemtsRnJBRVlEWjZjN284d0syMVVDaXpPcTBRN2x0eUh2UHNpZ1FMVGhiSDRJWXc1M0FqS2FSTGxtN3F6RGF1elQ1azB0Nm5XdXBrZHpLWF9sRGEyREpqMWZtZDlueklVc2tIRmtHR195Y0N5Rk1IVGFkZjVvUHhTVHM1aTF6UGtWQktXVmVhMHdpUml3TjFtdTRNV051NA?oc=5"
+        },
+        {
+          "source": "Gulf News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZjBCdTUtWGtpZVYydWlQaTNQSzBramkxSkM5WGJDeHN4QVM3LVVUNC1TWGxhZGphMzFMRmdQVjVtd3FNbE84U1g0QWVJU09Gb2VfelZXR0U3R2dKUldtenlVaUtOV3lUMzNLLU9WRnN6NXJQTjYxV2dkUDFfYnZuX1lQZFBGMjN6Z1V1b0tIWnpuWnNnd2Y3cjRtenl5U2RZLXFRMF9sR0tHWlllaFEtekxDUVVSb1A5SFBYMUlNalZyUjk0LWo2Wk5YbGnSAd8BQVVfeXFMT1RJSzEyZzJndWRDLVgzMWlMeWdybG9XOUZPXzV2RnY4T21YNW5NRGtTbGtMTjBRamhGd3F4UUJxaV9zSFhFLWd4Q0NGOWNxbU1fcW1LdmEtUVo3NDRHY241eUV6bEw3QkFCR2dBUXdMZFBhd1l0a0RicjJIVnBuVktfOFRGd2Vnc3hlNTA4ZVFnY1ZZb2VvME11dU1PNWdFWmFneVVFbWlUM1pNcDE4a3NVZEJWcElLdVpOYVNONTVtR2NjVnlYWHJtODhIMFhYLURjZG9LTExPbDlTLXlDWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ab04c703fd8d",
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+      "source": "AP",
+      "type": "wire",
+      "published": "2026-12-20T10:47:00.000Z",
+      "summary": "",
+      "regions": [
+        "ukraine"
+      ],
+      "topics": [
+        "missiles",
+        "conflict"
+      ],
+      "sources": 8,
+      "also": [
+        {
+          "source": "The Tribune-Democrat",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYTJrcmdYeGZLcVpvdjJ4YVd1ckk0d3pMZFFjbDlOWEwzNk9QbTVWejBYVGRwNFdxYThEQ3gxRl9pbDdwbWtnM3c4MExUN244R3N1NktxSHJsYklvWkkzNHJ1d0xfQm44QVczakJVRVJTeE13LXdHRHVEWnRFWlVLX0h3NlBMeXFFczczT0xGLXBQNXZpZTFMVnI2bGpIZ2JDZVU0WXFFNUpzTDV0dXVnS0diU0ZKeHdKTkVkSjhiNHZvdjQxTFpQM2dRR0hxLXV4eDkwRk1yajBuUG1DM0plOWpoM2FzRmhTLVdqT3pRX1N6Z2c?oc=5"
+        },
+        {
+          "source": "Oskaloosa Herald",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOXVHLV84cUJNTjhlREhEdDQ1Mnlvd0kzR0lYejROMVBMdDRoUDFxaWxIWFpjOGUwelpUNE9feEEwdG4zTWNBdnpUeG5hMDctYlZlUU8tNUpoRGVBM2kxZTA2T3BacnZId1R4cGlic0VRWHgxX1F0Z1J6UTdHb3RKY3NSWWxCak1KRGpYckxwbjU3WHQxckVnWE5CSGgzVWNBdkVQVGdTem81UVIxT2oyUmJ4TEZ5TTRwa2xERS1ZcTNFaDhodmZHRXJ4c1dMV0dTa3dGUmxqQTNsU2xXLVVndk5fR2M0SW80YmtmNXY5M1pYdzBLZU9TV3FWc1FRTWRJbDFPRmZjR1Y?oc=5"
+        },
+        {
+          "source": "The Killeen Daily Herald",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZlM2eXNrZGhSN24zODZiWW9UaElTWWFyY29xUzJ4cTFWcVVnYUs3LURJcEUxRkVGNk0ydDBWOXBfS2JjR1hQZ2tub2doNWM0eWJNUTY4YjlOQXVOd2ZhTl82enJEeUJsODRGWWJaTndVaHR2UXJOMGxwNzVfVDEzUHZJZEhJYzJnT2I2RmxhQzM0VVpuNGNPU2lCd1BaQzNwSUpNcWY5eENtWjJlOUl2NUtEdEFESFVnQWg5ellOZzdZSjZSWUZWcU13Q3NQMlFXM3dmQVhTUzVqRDRlbzZTa21NTmtjNzdlbWVnYlQzSERjVV9VU0E?oc=5"
+        },
+        {
+          "source": "Corsicana Daily Sun",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOeVJUZEs1NGdBTXotaUk4dmE3TnBTYzlQRGhBRmkxOEtJUllhVVBUenh6R2QxSFNBUHJ4N0FWcWtBWC1PWUx2VmpXMUhpMzYtRXVPQlltaG5tVUFTRTh2TGFXOWc3Wm5EekFUNVBfMDVhcTJmSXhmcGhfTTMtMWt4VmdxcEdvRWFDMVdYaV9VVEszN2RDdDg2Z2dXaldaaDJLVUhaYjJqcW5YV0EtSXMyMnN5UENpd3I3TXZrMHRrUW5Dd1oyRHJhbnloU2ZJdkJVZ0FWY0NyQ3o5bnc2SUh6M0VZNGY5MXg3UmNDdld4TTNmR19aM19nUFBIaEduZjBRd2pUWFB3?oc=5"
+        },
+        {
+          "source": "Ottumwa Courier",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOLXFZUU9qejJ4RmxneW0tOHNUNGxpTW5GREhIOE5MMmt3eUxyWUQ4aXQxZG1DLUo2UEFyZmloS3I1VTVaRFhvcm9OSVRqeWNtakJ2VlhBZFZULTBBTW5qRjBxQjVLTEFxbEVYNFd4NkFfNmxtMEVHNXFYWUZ6a0t2S2JadDhqQ21IVGdIR2E0OERoRTctdGRfc3I1aHNjMmgxSzNMa0l5VnFUMkgySk9FM25ERXZYM1lEUWt6RlZ4M2l3SUZFTy05bkNNMU1FaGJtbjVZTFVnQ2t4ZC1ZVmg5bXFIOURkbl9WUG8yZUU0VlhDaF9TelNxLUhtT09acXlSYjd2WkEzOWNROXV3eVFB?oc=5"
+        },
+        {
+          "source": "South China Morning Post",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQmdrMWRmel81RS1VQkpnZFVCZEZnV25QZkhGNVpPQWpWSl9xaV9wSFZtS0h6TTlsU24yYTZqb0lSdFhmaktrMlNtODZISzBSUTRTNGRRMHRyN1U1LTBRRW9rbGpyUDlJWm9vZHhzWXhRNVhfZ1ZITGNFQ0NVc25Yc1hqNDMwQ2RpVWN6Wkw3NjdBMTdXTUwzeEh3Vi15V3RVOF9pRk5NSDRtTUhHMjc3N3JuUlZVYklBUmpuUWFYV2ozOUlJR1VwanZ4QkZwWXRBMTRlMHpaUDhsV2FP0gHcAUFVX3lxTE8wNnNPUlVxclpKa0gzQzE5OWhjQzBpSGUyTjZxSGZDZHJIS0lzUzQ5STNXXzNJSGZBUEx6cF9PMVhzenZLdzV2SDA0MUJJTlNidVhjd2tTMVc0S2tnMndybDRPa0h0N0VmMUdBOWpwTXIxd2FFcGpSRnFOQnY0VWtzaXFvNmZZRG1hTFZpRGVPQjBkeFVYTnJvdEtyNFliNG41akdmdUwxY0tueURWMHg2UHM4NC1XQXlZRlFWZkJYZmNnOGtBY0dJNFRndGtyYmpCak9CeTJLS0NicFY?oc=5"
+        },
+        {
+          "source": "Bedford Gazette",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYjNZTVlLLUoxTjlWYTlNek90enVaclpYenBqV2NaR3dmcnZOSmpsN2JrTFIxaUtGZzFmZUNIR3UyZmw0X0lXLUhTTEFodWl2b2dBMUdBb3JUc08zRWUxclRaMUM2RUF4ekVnMDZManBhMUk4WXFYNmliMFN5TWRTaUQyNVNqZWJZdDhfNDM1S1Z4WV9LQjFHS05CZlhQWTJZUi0wSzl2d3JvTnB3Rmt5OUQ2aHI0bk1ZYVpCS19nSzhJNGdMcHdXU2FEVm1RT1lNQmw5aHdBb2RFcnN5U3VsTVF3ZFktNGItVWpYcVUxQWk1V0xKYVZ6YTB6YjJWYUUxc18tU2NzcVJ0Umh6?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e675733cf7d7",
+      "title": "Indian Air Force to induct indigenous HTT-40 trainer aircraft 'Ankur' on December 22 | India News",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRTR3c2RoS0FBWW1yRURVM1hybV8xemZ3Um1SOE9lbXMzS3VrMHhza2VMTTZGMHl4ejhFUk94eUJHRWRwRlBUbW9WR1Vaek9Ia05wLXhTaWhhNzJCTWQ5QnAyNWJ2QzE5U1czY3ROczNTMVdkOTB6ZmcydkEzdjNobUNNSU5GbUltb2lpOGVjaGhtZGN0amM5eFpOVGdfTHBRaEVyUlVURXloMHUwcXJHdldlMnRYZ3lSVS1XZnNlUVNic295Q0MxUEVpRzYyMGxua2JuNkg0UDVveVdPSEHSAeMBQVVfeXFMUGlILU04a0M4ekxsN1Y4eHJMbVR6eFgyVlNqdGw4VWl5TXFSQklNMHlaYUVzYWhqWE5mXzkyamNsR2g1dkJyeWIwcjBsUzNhNFQxRjNCbVgzUTRKcnhNTkZEVkN5U3RZX1J5SWRaOXg1SE9SclZyb3ppd1QwSVVkNnlIdlo1bGh3STZRTThmTkdZOVZmbDVxdUpFSUYtRUtTTU1paFVQbzdYOGlJZ3lzcjVJYkpLN09pMXE5Y3pMLXRUaGllV25VRWRRTW1FVmx2X0xYZzZSbFFIYzJoUXRwaWZFMEE?oc=5",
+      "source": "Hindustan Times",
+      "type": "news",
+      "published": "2026-12-20T06:04:57.000Z",
+      "summary": "",
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "airforce",
+        "procurement"
+      ],
+      "sources": 7,
+      "also": [
+        {
+          "source": "ETV Bharat",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzhuOVM5SDBMaHNwOHhMcTlQMkw0anpmd19aMFR6OUNxem1rOGNkSUFYVDVXc2F3T09KY2dFbXFuVG05LTV6VkJyNjUxQ3A0TlB6QzZYOUNNWDdpTEd4T3NVVjg5TUowNE5JTGVmeDRCanhNRHhhczY3RGx2VUF1S1hWc3J3S19fV1BKNk9NRFNUVHpuYk5zMXJ6UEt6LXF6SHVzaWRDMHZUelNmVFJfVXcxaHAwTUluTWhDN1oyM3hTYnfSAcgBQVVfeXFMTVhpYV8zTllma1JMNW84QkZKNTB1ZmpRM3FYOWZzWkNSMjZEd0tkYVY4cFlsMDdjc0stSEdyZ0s1bllCOVFnd0J4ZDg4WUlvTklKbzBnOHNyekUycXJIVHpwSHFpYlppVGxNQ0NibmY3OEZ3ZC1WR0dmM2JhODZURU9rbFZvQWU3TWFnRmtLZEZtbGNaSWpkM0duOHhjaUhWczdYT2xaR2dNMlluUDJDUmNTanFzZUp5b3huNnBLZGx3d19iVERCbFg?oc=5"
+        },
+        {
+          "source": "India Sentinels",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWFENjlzWTF4MXdQdjZUWEY3ZTZUeXEwbncyeHBQM1NXREM0SDFpOGpjSXVpZXJ5M3NBVjF1V3NQNTYxc2N5eDVsaDViQk5KbjhSYUEwamJFNlR0TTJFci1DOGh6S2FSNV96em5kVjVOM1VTbDdTQVBvNFpxNmtEYU9NeWNTc2FRY0ptOFBhSE5VQTQxVU8tbkZ0WF96ZEJhckpXNmZDX2UtLU5sdE5ndUhRMUd0LWRRMFNESmNFUGlpSUhrZVlGNUJjczlNUFB2?oc=5"
+        },
+        {
+          "source": "DD News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0h3RzI1b1V3ZHVFMFRyMF9XazBNb00tQnpzR0tFV2g1NnAySWxrUURwSkRIWVVkeWZiTjN3cEMzQ0xCTlFRdERaWXlwS2hveVV3WGdfb1lROUdDUG5VQ1M1aEhONi1MdWNmTTVuNUNUcVZVM3ZRNHRZM1VQUDlON1dhNkdEdlhJMXh2amFpSkh1a1JzdTFiTWU5WTVwcE9KaTE0NXBGTzhDbkpG?oc=5"
+        },
+        {
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYTVvX1lBNEU0UE1Pc2lUSElMV2doNlRVdUZrYzNIWTd5aHdzREhBclRHZnY5cmdzVFZQRmczQmRmM0FXbnZ2eHYzeFZ0ZEtsNDdoWWJQMkhCb0pJSWhYWi1ERFpjd0NDTUpsNW10SDRxRFZRMVM0cmdtODNHS0tNMmxKWXBVMk5RU1NhcDdYX0ZOSTQ2REdmSUNwbmVMUjl1Wll4ZXBKZ051MkRWQTFwY29qNE0wVW5PdTA5TkNZVUdseVV5R3A1MDljMlowWjdsc0VlXzJYdmJYRkFhdWFYNE9tSmt4YXFBcXhhUWJqb2hiN3hRcXhXd9IB_gFBVV95cUxOdERQb3ZUUUN1RjMxX2dzNU5wSjRYSlV5NHNveFE3dVlCY3I0SzQyUWhsNzdjWUU0ZjJCcUpaNmQ0OTBZRlZObXNYTF92RHI0Y2NZRUhVdUg4UTBsOHd5SFNQQTFGYm9DVDdEZTFlc0cxSVRrTWlILW1vZ2phWmVxY2lOczJUaGJqQzZjUkpPWVNackYtVlRLZXFzNGV6UmlMU0hWT3o4Y1pHZ05XRVN6cDBfXzNwdURWNTV1eFQwRHRmMk5mUnBIS202SS1HOXhXWDdaQmVRZTNyUUdIcFR3ajlLZTFLcXJXQnY4WlBkMVUzb01CWUNPVlZ4NU90QQ?oc=5"
+        },
+        {
+          "source": "Dynamite News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWwxbWx4WkhwZG0wS1FfY3Z6dDZJWmgxTGVJUHVQTEpFTkxqanhMR1l4NDlDaXJVeXJyWWJQRDRxVjE5dlZUVTM2TmpSRDBhUERVV3lUSUtPS2lJM3lBOUNidDhtNThlOERBMnJuTkNxNkthX29HSGlZOGRLblNoUl9ldUZRN2dOZlZKZDlZSmdhTmJhWFJkakZqUmFvUDVEQWdieGNaempxZVZR0gGyAUFVX3lxTE1jV1haLWJaMk03d0c4REJwdkljeGx6bDBJZVlNb1p5SXg3dnNtdnkya3B2ZXN4SGlqYTA0Ty1IaUwyU05fWWFsdWR4VU52ZGhXQ1NqWmpPNzFCQ1VHV01aRzFiREk5Nmp5c3dQSHJnREpIamVOU1I4UE9VSlM2T2MzWEdfTU1iSW96emxndEN3ZzdiU1pzaERVaUpYSzFYYXRjMFJpckh6YVJCLXhBOXJKQWc?oc=5"
+        },
+        {
+          "source": "DD India",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWJSck92QW5fc1lKSFhRelhGR2xYbWdZV0QwZlRTU3Frd1g3Wk03SVI1UE5QRkZQS0VVU21LTktCNGM1RWhyYUpTV3ZlTjY2S21Qc3ZvdHlTc2FXalUzekh2RnlQNzNYblF2ZXFjS1Y4d3lTS1Q5eVVyUEJ0aXluWVYzUDU1WEhSU2Z0Sm9OTDF6a09lVG93N2lsQkt2Nndrb0xPWkJFODdKcmRLaHFXQ1ZkYw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1f3a666ab744",
+      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+      "source": "Reuters",
+      "type": "wire",
+      "published": "2026-12-19T19:52:00.000Z",
+      "summary": "",
+      "regions": [
+        "mideast"
+      ],
+      "topics": [],
+      "sources": 7,
+      "also": [
+        {
+          "source": "Latest news from Azerbaijan",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSktaRnhiczNHWWlwSFo4X3dueVhkN3VLR1c5cVJqZDhsQ0RWQVdtTGNsZjFaUFUxZkxoTERXU1VybWNWblI2bVVBRGpJRlBSanl4TGRhUXkxUzBHenpWUFVPTmhHRnIyeUdmVi1KRGZ3SnJfWjQ4V3dXcWZXWmFiVFpBT1hDZDQzY3VUYUdn?oc=5"
+        },
+        {
+          "source": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWFdTZHhyaWRKQllBSEtNbmVXTEx3bkIzcXB2WXZXSVVZNlNxcG96eVRJT25OS1BwanRLTElBMzB5clg4TkNobjc3SS1OSGM3QnFkQWJ6Y2NmSElJeVNiNVQ1bDEtc0h3MFJYNjEyLW9OVVVQcTZxUmt3UEZvQXRYdXBvY0xudw?oc=5"
+        },
+        {
+          "source": "The Straits Times",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM25oRzFkMnVDTFRVOWxnNFBubTBJX2xLWXluZVl4T0RuYm4yaVRnM2dCVEVBcUtGNm4zMXYzaUVHZTVHaXZSUmdBcFlLTEZiU1ZuMm9fT25nZHBYNHFhdDhzekZNSF9oWUNhQ21wbHZnaVREYVhVR044dW1fdlMwdzBYczVQX0J5RGdxLXRaUUhZeF9hcGtzTTlQSXdMUnUyMGpNYnJUZ0lKUQ?oc=5"
+        },
+        {
+          "source": "Yahoo News Singapore",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVljSW5OYlkyRTZlWW5HdWNHUnpZYVJnalk5bGNFS3loT3VNeVBZWnpCeFFhV3ZXSXlIYTBtVTdVWUlqaW9zRXBaZnJqTDg4ZEJ4aGlteHdPMjJjU3ViV1BUeWZRazU2RmZxTUxETjBzdDRtU0JTMHNLUmhMelhnVm93?oc=5"
+        },
+        {
+          "source": "Biloxi Sun Herald",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTSlM2ei1tODl0LWVnVUtpdWRIVEttQmJ0aktYbkV6amhmS2RUaEQyaEZCdjRsVldRUC1wOWJVMk9WR3UxdjhiQngzaERQcHNpMHJQM1FkMnN1b2oxb0pHSGJ0d0pFRmRDNjFyZ2pDTXlqN3ZYMHRROWhoTQ?oc=5"
+        },
+        {
+          "source": "gCaptain",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjNxeXJseWZOM0xTLTYtNDBITGJYNU1MSmVNN3ZzZU9TYUxWN2pnYWhrR1ZjSll5OGpReEs2enlraFZXYnVLSFZHdlJ3dmtRU3FTanhSZVNoekhIYkw2a3BOajhkZEpWNEhzODZvRE9CLUNUZUI5S19fQ2R0YjJDS19FeGZTWlIw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3e3b1309c46e",
+      "title": "Hamas accuses Israel PM Gadi Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajhNVkZjZEh4X2xndl9IbUNNTV9ha014SHJXQjB0U01YdE1DV2RDWURkYjFoZERnRnNVelZ3NU4zck84UHBPcWNvUFE1MXg1WnY5ZmsyeDZlU0hRRVI2ZDlEQmR6dnU4UG5KYmg3aEFXU0lBZy0weUdSYTRrN3BrWkpiZHp2MUxJYUxzUnA4MElyRzZPeVU0RXdZYUFCMVdJU1ZCRjZTS24xejd5d3lreC1XV09hQkVGR2Y5b21udExUZw?oc=5",
+      "source": "The Straits Times",
+      "type": "news",
+      "published": "2026-12-19T13:29:41.000Z",
+      "summary": "",
+      "regions": [
+        "mideast"
+      ],
+      "topics": [
+        "conflict"
+      ],
+      "sources": 7,
+      "also": [
+        {
+          "source": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlc4NEU4RjlwSjJJbGtxVTBfMndLMU9mMXY5Z1BqdWc5bVVmMWwwTDh1ZkZFa09CbEtqMkdSWGVCY1dfbndnZDNKT01OdUJacjdrbmNQSzNBRVctbTFJVmJPcWQ4SjdXekl5YWwxSnZnbXNtNVpQeHlFVUNndDlVT2IzeUF0eF9FZHZYRTVEemxqM2luZ2k1eFJiVjNzazd3T3hNeVc3eVQ4WlRhS1UxanQxMmxQUTJpeXprOG5ldw?oc=5"
+        },
+        {
+          "source": "RFI",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmF5YVpFOGpFY254bGs2a3JOenlFcGFXUkhWQWtsUms3VEFBRFBkTG9PWkRRUjFrVlpyRmpsNFdZbEtIZTZBTWlwcGZubWo5Nlp1NWdfQkl6V2pmS0xCTXNBVkVjbDZyRDBBRmFNOVk3eTNxek1vaXMxR3ZmNHFYSlVuRThNUGdLaWdOOXVDUGIyV0Z5MmtrVThsc0x1NmExbUsxR0RyTjhhVlNMYkFvSzZB?oc=5"
+        },
+        {
+          "source": "Al Arabiya English",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3V1UHI2dmlrX3ZvQnlDVnRiYk0zX3NWeDJiQWhnR2NWSndkRXhzaGh6QndONXhoaTVIMDIzZlBfd0dyZHdGd2RhUGw5WVV2aUtCdWtsV0NmdFVSU2dTdjdlR1hWLWJGazlNMGhGcVBmNGkwQk85bHlrYmxuSmRONnU1XzVaRUcydWZ3dnVUZms4U29yVS00UTZZUVNGaGwtRnhfLW1CYTRmbGRKNUdwRl9ETTc0SWxJYVpVZtIBwgFBVV95cUxPNVpmNmdXb2JGdkJ6bVZNaGpEazVnSHVfSFZ5V1VVSFFtMl9aNjlCd1JTYnR5N3ozLVdxc0twQ1JVSVcxcXVETG8wb1cxVFhjeDZDS0Npd0JuemZnVW8xdXRTSE5CVVlOaUxpRksyanBuWFJzZU1yeFRUaEl1SGdPMVNwMjhOdTRUNnN5eE1aanQ5c3U4aXQwNDlhUnNnalduZms5Y1JSSklTeTc4NU9zeUU0ZTV6bmZiN21FaGJPZlBSZw?oc=5"
+        },
+        {
+          "source": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcFhxckRiSUpUcUNzWUJXRTVYWVJxREc4TDFFbFJ1U2xnZGphMDM0RUswb29LU2NqTmp4TzVUVFMxcTJ6LWtaRUlJb3lvZl9tbk0yRjJaZTl1amgwX1RvSDRIaFJLZmlIdFR4Y3JuQkxveTdZZHpwVU9HbE9tUzJmbzRyd05HUnZVSmJfb0lpOWlXYldDbldzak1GZUZQN3c3R080TkRQdU5sRDJ5VWZPdTFnUm1JU1VzMnlYTg?oc=5"
+        },
+        {
+          "source": "RTE.ie",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SdHJxQjhjRzIxaHhsOXZtT0I5bS05UDJHclZBSDlqUVcxRWRPRVJ4TGtqU3NHX2JudU4xV1MwcUZ1MjIwbnd1UFU1alo2SFVPOG1mclc2dkpwbmU3YkwyWUF3RHN1QWNCanFBMnhIaVBieG9s?oc=5"
+        },
+        {
+          "source": "New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUMtNnd2bUZtZEtTVS1zTzZVc0lsNERPeHBIRDFGYWpQVDJUcjVacWRLTXZmUnQtWWliOGEtX2h5LTZXRG45bjFwZEljVC1vV0pONUpOWDI4SGtFOTM4a2ZtWDc3MlExblk0MHREQXB0enBseWJQenk4anJEd0t3bmd1RlhWR2dTSVpCVmxubW01NDNCTFFISlg5eHQwaGRNeElDRA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d3b591ee8d29",
+      "title": "Russia Ukraine War Shelter Attack",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTJ3b2NfdHVmUy00UG1OZHJiTTY0WDBQeGVKN0JFS3hhUTBtME9hM25mNDlVSU93LWtFX1lOcnAtNnhGYnJOUzNuUjBKVmdaWmlIUkhFWkJBanhqcTRCRUdjS3p6Q0dNdHdSaDNJWG9WRVEwLW9fSVAtUlRmR05xeHkxYl9RcjVkSXBQWV9ySWdmbmg3ZVZab3RpM3ZVZjIzU2N6N0Q1TVloRXFpWVV0Uk52UDFuczBaMjlXWGdTV05hdw?oc=5",
+      "source": "chronicleonline.com",
+      "type": "news",
+      "published": "2026-12-18T09:00:26.000Z",
+      "summary": "",
+      "regions": [
+        "ukraine"
+      ],
+      "topics": [
+        "conflict"
+      ],
+      "sources": 7,
+      "also": [
+        {
+          "source": "WV News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQby1aLUxGR2EwS2h4V3dPVWJtNUhIVU1LXzVjcWVnam1lNTQybGR1Y2loS3UtekRiU050ZTJCWlh1alB6Wmd1VWduMTc4SUhwVnpVNDNzaWpFUWxrRU5pZkxTV3VuZlZqZm1CWjBaNTQ1WjV0eGlyNlk1RGlMV01pTkNOSDNCM1dQcm9qbjZoNWc5ZmdKdDBiSlJvR2xSQWZYUVNGaURyVQ?oc=5"
+        },
+        {
+          "source": "GazetteXtra",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzJzRzVreENqS2xYWGp5bUlHQjhNb1ZkZ08wS0NWRjhDcmItM2F3Zm80SndtMmc0bVE3NDVxUFBPbURCQkIza3pXN2NLa3JKUERDYkt0T1pDY09qaDdUeG9DVUY5OC1tLURXaWxENFVvQ1pNYmZ0REpvdkhzeVNSNkF0aWJYeXpaa1FvWGd3a2VWM3dpSU5BMDRUZUJZWEFaZ1p6eWxRbk94cmNvR0lmYlpB?oc=5"
+        },
+        {
+          "source": "The Herald Journal",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSmNCNTlEYWI0NFcyS2pmaS1fWGdaRDF5T2MySm1jcVhzUEMzSTc3bFdnekZuQzJmazBRZTRGaHZ2bHlfa2trVGo0bVVuanhKWkVJamJ5WFNJeXFQWWo4UEwtVm54RjBJMFUzYU0zY0VvUkpCdUJHaC1BekdYSURYLXdtWGhkSmFHaFFkazlDLWRDSWhZRm9feTByUmFkZkRBN0ZDWFV3?oc=5"
+        },
+        {
+          "source": "timesdaily.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTBrNXctcmdpRmY5SFY4enh4RGdfVVZTcU4yQ1JqdE1BaWpOQVlTV25ud3V0bUpTYmY4LUhaQlB6VW80ZXpHTS1oNEpmOUFfMGFsNDBQdlh3M01NS0dyOGFPR2duUl92SlNLelZCRW5GSjNjRkYwUEhXY1c2Tl9oeFZseTV2ZzdOQlowUFNaV1hkc1JoZE95Uw?oc=5"
+        },
+        {
+          "source": "The Batesville Daily Guard",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2p1OWVPbklqZUtaZ3lnb01BZzduV0t6UlFLLVgtWlZvc2NudExsVGFiYkhoWE9xSF9ET2lNNDdmNkN5UUhuUlhDenR5d1RSdXZ2WHBnVVlYVUxZcmY3T0ZUQXllZGJGX0VjWDh0eVk4MnQ4dW1FNlVnZVVHQndzcm80bTltRHpfbjNfckoxQlJNU0xrQUJ4c25UejIwZ2xCWmkzMTlWbWI?oc=5"
+        },
+        {
+          "source": "Bluefield Daily Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV09IQTZtVlhFamtHTGRkZ3ptcFZOVmJweUpMVDh5UUkxbTFaRTVpd091blZXSndqZVlnb2RkUUJVb0JIRF9BX29RRWFoME8xSEw5dlNGVW92NlE1cjdDc0lwQ3c3U2lQYkZtMFRQdDVNNzloTEtqLXN1Yzd0SVhZVDE3ZzJxaERsYnBsdTY5TzlkMzRvZU9pV3o1YV80MHR2dDhiU3dUNEI0cGxHRlln?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "64dd7b842470",
+      "title": "Burnham says ‘unauthorised briefings’ against King must ‘stop immediately’",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMUpyMXVDbzVtRkNtcWtSMzExYkpsWGd4OVJ3Q2pFTVZaYTZYQUNjYXFzb2JwSHd2N0IyRk5LcEdGVjdaVHRXTjdEZ0lCRW9XNVZMWU9jOTMwOEs3OUVrc3dQUWdNRUZhazVqbDBvOGJOelFCLTJXRTloTWlldW81dzRhOXZoTzZ2UjRWd1RPdFhsbm5ZX0YzZXBDREJldm0wcHJybTFNRlZRYzhBaHZWZ09saFZ4NTlsWGMw?oc=5",
+      "source": "Exmouth Journal",
+      "type": "news",
+      "published": "2026-12-19T20:11:56.000Z",
+      "summary": "",
+      "regions": [
+        "china"
+      ],
+      "topics": [],
+      "sources": 6,
+      "also": [
+        {
+          "source": "Hackney Gazette",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1VDU0QwanRUQVEwMTVlcDlibDRVdTM0SHRJZl9vRHZYRjJ5OERxRldBZEZjZDhaSmhTSEN5aHNxWmh0LWtNYkJHN0swUmozN0I0VWdscjF0SUhSQmxpbnJwT1dsNEtpMEJ1VnVrWXY4bnd3NzlmbU9TckdDM0hvTWRUNUlGU0FHR3pUVDR4ZDRiS1hpUkNOSV9NQzVuUnpOX3NiZUxoMkFIWGpPRm54OWZHVHE3VThrV0Fj?oc=5"
+        },
+        {
+          "source": "EDP24",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbU11QU1HZXhUMnoyaTlBTEhDSXlrZXFSNjNlbDJRalhpYXdxb3B6VFVVbEhmNEJoQVFCc2lpQVZsVDFCOEhyQUFPaURUUFZ1RGllOHRLSzN5NThmLWRvcDdkeXUwdlNNOWdVU2FQaUx0RUVmdHhLd3ZWU2hRMWVVWVlXOXRYNDlGbzMtNXBXelo2b2pDOW5ZUzd3cTlHdzk2YndBdGVzdy1JdWlJVElj?oc=5"
+        },
+        {
+          "source": "News & Star",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1VjdlVfSW0yZ29TTnFCOEhMb3ZERHFaaFR4OXJ1eTg5TTJ5SHloYUVyTUh2eUtiTXN4Wm9xZm1jdWZWNDlIcngtenBsQXhSZV9iN1I5aTYweFRkTVQ3aUNFWUdfVnBsM2lnd0NNWDVGalI1T042alc5ODNnQWVvSzctSXgwUWFCNmxoYk02anhNS01YZWFmRGVkY1hWNGpaUm9HLUVmbGoySWhIZWhELXQwOVo3MmM?oc=5"
+        },
+        {
+          "source": "Welwyn Hatfield Times",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ2V1RWhhSXIyTmVyUWpSZGdFT3l4RlhqM3pfdmlGVDM1VmVsN3NxVTI3ZzRGUDNHU1BEbkgtYzJ0N3hSYzVySEo4SGJwMjRHYWFMd2x6aEFKR1cxZG1xUlpia0ZtZ0RTMGhNQnRQU2d3XzFPYjVIVDBwM2FJWkhuUDhWTDUyVDRKekRqZDlHemw1UFRnR0hrNkIwWkhfMzgweGt2N0FvSU9DSzE1OVI3YkVn?oc=5"
+        },
+        {
+          "source": "Herts Advertiser",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa3B4azZqeldpbTg4dWx1cWM2YVc2ZWdOOHlsLTJqMlp4dFY5MzVRdE1TQ2hmMTdGV2pWTTROc3pJX0tSOXYzVHY5el9rS1FFUmVtODZWWHFyNkJmRk1PeVhTS0IyWHR2QUp5QldCT1RsaGxNYVdicXgzUFpBa2ZCajRMU0VPQWk4YnJXX2lXZV9VSTNGZVB1eU1CSnd0ald5WExKYk5yOUFQQV9abDFJRjB3?oc=5"
+        }
+      ]
+    }
+  ],
+  "byRegion": {
+    "india": [
+      {
+        "id": "e675733cf7d7",
+        "title": "Indian Air Force to induct indigenous HTT-40 trainer aircraft 'Ankur' on December 22 | India News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRTR3c2RoS0FBWW1yRURVM1hybV8xemZ3Um1SOE9lbXMzS3VrMHhza2VMTTZGMHl4ejhFUk94eUJHRWRwRlBUbW9WR1Vaek9Ia05wLXhTaWhhNzJCTWQ5QnAyNWJ2QzE5U1czY3ROczNTMVdkOTB6ZmcydkEzdjNobUNNSU5GbUltb2lpOGVjaGhtZGN0amM5eFpOVGdfTHBRaEVyUlVURXloMHUwcXJHdldlMnRYZ3lSVS1XZnNlUVNic295Q0MxUEVpRzYyMGxua2JuNkg0UDVveVdPSEHSAeMBQVVfeXFMUGlILU04a0M4ekxsN1Y4eHJMbVR6eFgyVlNqdGw4VWl5TXFSQklNMHlaYUVzYWhqWE5mXzkyamNsR2g1dkJyeWIwcjBsUzNhNFQxRjNCbVgzUTRKcnhNTkZEVkN5U3RZX1J5SWRaOXg1SE9SclZyb3ppd1QwSVVkNnlIdlo1bGh3STZRTThmTkdZOVZmbDVxdUpFSUYtRUtTTU1paFVQbzdYOGlJZ3lzcjVJYkpLN09pMXE5Y3pMLXRUaGllV25VRWRRTW1FVmx2X0xYZzZSbFFIYzJoUXRwaWZFMEE?oc=5",
+        "source": "Hindustan Times",
+        "type": "news",
+        "published": "2026-12-20T06:04:57.000Z",
+        "summary": "",
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "airforce",
+          "procurement"
+        ],
+        "sources": 7,
+        "also": [
+          {
+            "source": "ETV Bharat",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzhuOVM5SDBMaHNwOHhMcTlQMkw0anpmd19aMFR6OUNxem1rOGNkSUFYVDVXc2F3T09KY2dFbXFuVG05LTV6VkJyNjUxQ3A0TlB6QzZYOUNNWDdpTEd4T3NVVjg5TUowNE5JTGVmeDRCanhNRHhhczY3RGx2VUF1S1hWc3J3S19fV1BKNk9NRFNUVHpuYk5zMXJ6UEt6LXF6SHVzaWRDMHZUelNmVFJfVXcxaHAwTUluTWhDN1oyM3hTYnfSAcgBQVVfeXFMTVhpYV8zTllma1JMNW84QkZKNTB1ZmpRM3FYOWZzWkNSMjZEd0tkYVY4cFlsMDdjc0stSEdyZ0s1bllCOVFnd0J4ZDg4WUlvTklKbzBnOHNyekUycXJIVHpwSHFpYlppVGxNQ0NibmY3OEZ3ZC1WR0dmM2JhODZURU9rbFZvQWU3TWFnRmtLZEZtbGNaSWpkM0duOHhjaUhWczdYT2xaR2dNMlluUDJDUmNTanFzZUp5b3huNnBLZGx3d19iVERCbFg?oc=5"
+          },
+          {
+            "source": "India Sentinels",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWFENjlzWTF4MXdQdjZUWEY3ZTZUeXEwbncyeHBQM1NXREM0SDFpOGpjSXVpZXJ5M3NBVjF1V3NQNTYxc2N5eDVsaDViQk5KbjhSYUEwamJFNlR0TTJFci1DOGh6S2FSNV96em5kVjVOM1VTbDdTQVBvNFpxNmtEYU9NeWNTc2FRY0ptOFBhSE5VQTQxVU8tbkZ0WF96ZEJhckpXNmZDX2UtLU5sdE5ndUhRMUd0LWRRMFNESmNFUGlpSUhrZVlGNUJjczlNUFB2?oc=5"
+          },
+          {
+            "source": "DD News",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0h3RzI1b1V3ZHVFMFRyMF9XazBNb00tQnpzR0tFV2g1NnAySWxrUURwSkRIWVVkeWZiTjN3cEMzQ0xCTlFRdERaWXlwS2hveVV3WGdfb1lROUdDUG5VQ1M1aEhONi1MdWNmTTVuNUNUcVZVM3ZRNHRZM1VQUDlON1dhNkdEdlhJMXh2amFpSkh1a1JzdTFiTWU5WTVwcE9KaTE0NXBGTzhDbkpG?oc=5"
+          },
+          {
+            "source": "Business Standard",
+            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYTVvX1lBNEU0UE1Pc2lUSElMV2doNlRVdUZrYzNIWTd5aHdzREhBclRHZnY5cmdzVFZQRmczQmRmM0FXbnZ2eHYzeFZ0ZEtsNDdoWWJQMkhCb0pJSWhYWi1ERFpjd0NDTUpsNW10SDRxRFZRMVM0cmdtODNHS0tNMmxKWXBVMk5RU1NhcDdYX0ZOSTQ2REdmSUNwbmVMUjl1Wll4ZXBKZ051MkRWQTFwY29qNE0wVW5PdTA5TkNZVUdseVV5R3A1MDljMlowWjdsc0VlXzJYdmJYRkFhdWFYNE9tSmt4YXFBcXhhUWJqb2hiN3hRcXhXd9IB_gFBVV95cUxOdERQb3ZUUUN1RjMxX2dzNU5wSjRYSlV5NHNveFE3dVlCY3I0SzQyUWhsNzdjWUU0ZjJCcUpaNmQ0OTBZRlZObXNYTF92RHI0Y2NZRUhVdUg4UTBsOHd5SFNQQTFGYm9DVDdEZTFlc0cxSVRrTWlILW1vZ2phWmVxY2lOczJUaGJqQzZjUkpPWVNackYtVlRLZXFzNGV6UmlMU0hWT3o4Y1pHZ05XRVN6cDBfXzNwdURWNTV1eFQwRHRmMk5mUnBIS202SS1HOXhXWDdaQmVRZTNyUUdIcFR3ajlLZTFLcXJXQnY4WlBkMVUzb01CWUNPVlZ4NU90QQ?oc=5"
+          },
+          {
+            "source": "Dynamite News",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWwxbWx4WkhwZG0wS1FfY3Z6dDZJWmgxTGVJUHVQTEpFTkxqanhMR1l4NDlDaXJVeXJyWWJQRDRxVjE5dlZUVTM2TmpSRDBhUERVV3lUSUtPS2lJM3lBOUNidDhtNThlOERBMnJuTkNxNkthX29HSGlZOGRLblNoUl9ldUZRN2dOZlZKZDlZSmdhTmJhWFJkakZqUmFvUDVEQWdieGNaempxZVZR0gGyAUFVX3lxTE1jV1haLWJaMk03d0c4REJwdkljeGx6bDBJZVlNb1p5SXg3dnNtdnkya3B2ZXN4SGlqYTA0Ty1IaUwyU05fWWFsdWR4VU52ZGhXQ1NqWmpPNzFCQ1VHV01aRzFiREk5Nmp5c3dQSHJnREpIamVOU1I4UE9VSlM2T2MzWEdfTU1iSW96emxndEN3ZzdiU1pzaERVaUpYSzFYYXRjMFJpckh6YVJCLXhBOXJKQWc?oc=5"
+          },
+          {
+            "source": "DD India",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWJSck92QW5fc1lKSFhRelhGR2xYbWdZV0QwZlRTU3Frd1g3Wk03SVI1UE5QRkZQS0VVU21LTktCNGM1RWhyYUpTV3ZlTjY2S21Qc3ZvdHlTc2FXalUzekh2RnlQNzNYblF2ZXFjS1Y4d3lTS1Q5eVVyUEJ0aXluWVYzUDU1WEhSU2Z0Sm9OTDF6a09lVG93N2lsQkt2Nndrb0xPWkJFODdKcmRLaHFXQ1ZkYw?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "d53b7f3763b1",
+        "title": "INDIAN NAVY ASSISTS MAURITIUS NATIONAL COAST GUARD IN ANTI-NARCOTICS OPERATION OFF MAURITIUS",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Xdk5rWU1hd2FCM0QxWV92U0IwSGM2anYxREs2M3BidXFHYzNTb2JZMGgzWGNUYi1iSm82NFpCTjhmRktDY0tnampGNU1ubklTNUNTbDdnUllLcVdtcGgwMWNJdW1IOWMzMWtV?oc=5",
+        "source": "PIB",
+        "type": "official",
+        "published": "2026-12-19T07:01:00.000Z",
+        "summary": "In a closely coordinated operation, #IndianNavy and Mauritius National Coast Guard conducted an anti-narcotics operation in the...",
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "navy"
+        ],
+        "sources": 5,
+        "also": [
+          {
+            "source": "Awaz The Voice",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGYtRmhYMzVtQ0JIbnlOcXdBVHV3bXVhWkdHbXBoWTNxRHAtTzV5UWJkN3R0eTVwSlJ2TmlaNDQzYXg3SWVac2JfYWNmQ3BrVkhOT0Q1bndqTkdMaXNWTjFrVG5OZlgwS1FxdXAxZ2pKUGlOallQRk16WjEwMXZ1YUVNQlNya2VVd2hRSm91dnQtZWRFOXl0OFJYYk9ZTVhZZWhVTg?oc=5"
+          },
+          {
+            "source": "ANI News",
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUjlDcWFqbTF0M1BBNXNiYTJRODRwRlVYSnRoQVIwclRHem5waGdvdnpWYkNWYzBhWFV2WHdtYWtHNDMzWnBEeVZxZ1B5dDZoQVlCY0Jxb3l5dFJSMmhZdVJxR01GMy1jMGtBVG5iVTl1TmRyVG1EenpMOFpOOWczNFVhaWpITFVYaEZ2aWtaU3NPbzk5RFNDUWZXRnZMSWlhN1BVSnZtZ1dXaC02YVFFRU1UZnBxVDZzQzhTQnk4WnFmWUQ0eGpmZjk4VzJrNUVSdTBqMm02S2xGWnNQbzQ0?oc=5"
+          },
+          {
+            "source": "The Tribune",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS3FudmVudlBhZThRNTkyd1JJYWNZaEFtOGdPMXJvQlhpTUZlTG50MmZIMmlLYlVxdk84eDRqTW51aU55R0pYc0NwWFN1Vzhnem5kNEJBMFB2allOUGpWRzlObkhwUUplMk9vTnIySHVqeW5LZFJULXhFOWNCVDh3X1dzRnJkNEEyQUl4YW9UNmNoT3BfWFNRSV9JQTZTUlRiUUtOY2N4S2xVOTh4RWRva1BZZl9tREZnMFp4a0NLR1YwVzVCYWVhaVRwQTl0QdIB0gFBVV95cUxPNksyMEwzNndaYy04a3Faem9yN3hMWW03WUxsTkpraF8yWERMcXpDeFNiU0tEOFhDZXJBTDU3azFBd1dXVVhBZDVMNkpyUW8xak1INTVXQTcxbVlPZEhmOS1zUzhrczBWc2YzM01MLWhocE9aSk5oeXYwRHA4TTBidl96RWlEN3RTT2Rxal8tZjFuSzFZbHgwdHhXUkppMmxfM3hLU3FURXhVQmw5UUVsR1NBRjllaWkyMkcwZ2Y2WDBBNVJ3VThmQlhxeVNPMVhDNUE?oc=5"
+          },
+          {
+            "source": "IDRW",
+            "link": "https://idrw.org/indian-navy-assists-mauritius-national-coast-guard-in-an-anti-narcotics-operation-off-mauritius/"
+          }
+        ]
+      },
+      {
+        "id": "9b4013d43e79",
+        "title": "Indian Navy To Commission Indigenous Anti-Submarine Warfare Ship Amini And Diving Support Craft DSC A22 At Visakhapatnam Today",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTGlRM0Y2MjBvOHpGZDNKaVAtdFkyWjZiRUpmZEo0YWYwSFVXYUhyejB5OXV5UEZCV1NZSy1TMFJIQUxmYTdXYkoyalgya1dQRmoxc2NaV1BLaDA1NGVWcWktQzBQNUotanNSbUhodjc1QndNQm1USlV3eUtNMHpDVmdDLS03Q3hQdUxvMlI5NW51MUNjMTNmdVRFMXBBTUJEM0xpRTVyNDFxaVlhcWN5U2NiZmdWRDBHRWZic0ZFTHBZSTFBNlVXZmRKcFpoRzNaZ09zbEVPMFItM3FWbHhnLUowakY5a3Y2SWNONDdrRdIB_wFBVV95cUxNQXpjLUlQelI1TUl2U1gwM01HamVxcHZ2UzVBckRfME55SUF1OVpDRmlzeldub2VHeWdsazBEbFFGMWNRRnM0ZTBkcjF2YUFVQS1CX0Jzcko3Q2E1UWRMNVNiQ1V2RG1TaDZDdnNlUU0wc2k5ZkhLYU9Ic1RVTW0zSnM2TW1nel9lT2JWYVN1R2FWWDRQcjBZYW1oMnU1blh3UWotblNnbGtlNEFoZlNiR28wOGNVUkQ5Y3V4TTJBY3pVWHhWZmZKY1BLZDlFNFhKNWZKOWhvT1c4OEptVmw0TF9yR0RmNWNJQU9ZMlU3d3VicEtHTEdqelZjM3JIaHc?oc=5",
+        "source": "Swarajya",
+        "type": "news",
+        "published": "2026-12-18T03:59:37.000Z",
+        "summary": "",
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "navy",
+          "procurement"
+        ],
+        "sources": 5,
+        "also": [
+          {
+            "source": "ETV Bharat",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTG9uMkQ1Y1haUGhNeVZ3WjUtZ0Z1OEVRRjNqemNLVG8xRTFIQS1oajJaVkhzZkpjUlFDYzE5VHRvdzJtRnFaYkhnNG1jRjViUlVuWHZBRFVPcWFRZTlSQlN3Tjd5V3dPc1BBSkplcGI3UC1GbVZqSUZxOU9kVjNEQkhSRGotSDhDRWlRajg1T09Da05GS01ZN2psU0JFUWh6N0ppR3VwZFhKcHBqMTd2dNIBtgFBVV95cUxQVDJfYXJFeFNHYXFXb0FtbG9oYlBhOHZ4V05xVmtoN2NnVk5wRndxTGJPNWVDUW1LcnpEcVhsWjEyekIyX2NyVE8zWTd6S0luZVJJeXBySEtPT2ZjMkg5cnNfU1hkNmhsTmpYN1FZOTZ2Z3hEZWxMRFZDZEw1MTdvUmhvRnV2SmlMQjUtNEZ0a21TaDFhU25WOHoxWGM3YVRfN3pTNlloRE5YSXVkT1hMRkhFeTFxdw?oc=5"
+          },
+          {
+            "source": "ET Government",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNnNPZ0lsM2d6U2NYaE05SzROWlB0NlNoMWxoQXJJZGNKdWVMV3NKUG1feEhCcEJaNzA1M3JGU0g0SzFSQnA1VXBWeElLUEh0ZjJUak9RNDItUE8yWVNWVE5FUXBlSXNIMWw1aXZhUThteVJMVFdXNDZDRnZydG1adWdhMzhBN3NnZnlrY1RQMTEzN3dmN3RvbzQwdjhDRjNHeHhkM21oSnZMY1VmXzcxNk8ybUxCeUlqUjIyREsxOGx6NjI1M2g0eFNkd9IB0AFBVV95cUxPR1lSZTJHejVkS1Nnd1ZOc0J0X2dhbVZfNGg4MTFSWlVDd1Y4NTBZT3VVMG94bWMxQXRET1BzOVRYVEFaU093UGp5aEFmalVUd2hiXzQ4TnBmNnpNaUFkUTRPZVQ3WmF0VVJQekI4TWVmWVV1Nk5KaGpaekhnMzdqUTMyR25aZnhuSWJhWW9yaW5GS3FXR3FPZzljWjFudmlkUFpnWTJYc1otQnhTRzJTRzdJRmJDejBRQ1ZoamhTbHlhUGhjWWo4RDV2SHUyTGdC?oc=5"
+          },
+          {
+            "source": "ET Manufacturing",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcVhGTzc0ZGVTTGNwV3Q0T2JrelFaeDJqZkhQLXE1N25KRlhNa3A4VWh6Sk9pX2tlbHMyLUN4RnNvOFZRZ184ZzgxZUgwdGJrUGVYemhic1NqUS1TTjdZLThuYWdRR20wc2JISUU2RE00VHN1X05Kemwyc3RGc2cydzdra3FjYjFhb0JlNm5FcVF5LWY0a3p4Mzl3cG1PTUNlbVhQcUZyVEVveWhqZ0gwd1Q3bWJ6c1d5NGZwcmJuOEUwdWpDc3V1UjNDTnFWUmMzaHhNR1FyNVYyMjJp0gHiAUFVX3lxTE8xMmM2WU9SclQ0dzBTOFlIbkdMWGkyNk0xWXFPZnRRQmNTd3JHTjItdjN3Q3hwRzIwZU5TdUR2SXViT2FnU25YeHc5eEdPYzN3XzFsTGc2Z0MyM0E2WVNWX2FYRGZQd2EtQld4NVpRZDZmN1d3TkxIQmtCLTM4bjlIMm5RTGJLVVpHWTFPV3Y1OTA4NDFWZVdTaTE3dWlBZktlelRkTjlKb1hwcFJDVFFhRFdJb0wzb0NuTWtPMjdJQnE4WU9rVUt0Z19zaHEtQ0dBbnU1d2tjRjVYS0J3aWlOVlE?oc=5"
+          },
+          {
+            "source": "Defence Watch",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDlsN2NmNGowUHpiZnhaQnRQUVpmcGliSmNkMENDWkxCZWx0dHBaQUJmTmN2QXc5N2huckJkUGNyOHlLd24wczF4dXVUckVoTWJPVzVpdGhfblp5SW90YW5sb3BHeFAtUkU3M3MxUGFuZVdfN2s1VG9zaGZKQjV5RWJRRU9fRTJ0cnpEbk50TG16a0FsMkhLY1dzcnpuUzF2WGdZWkkxTjBEQWE4SzQ3UFhtMGhNTVhw0gHGAUFVX3lxTE0xejhtenZhSVZHX0NXc1p5NFd1eHRzazQwNE9WR1JQMEU0UU5DUll6amRfNkZpd3NINEt4ZllIcWpOOVJyMndrZ3p6cFNiY3VRdk9ZX1ZaM09HRlBZVlhZdnpOZkVpaU16WnRRZVlQME8yem1UMGxFY1hYbWFBUmdneTlmQTlCZTFiaWh5WDluUUNiSlZrVnNBUm1VT3FTMW9kbGNBMmY0cHNlVkoyLUdYUFpEZnZyMDMwVzVMcGtRclJsdFRydw?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "156544e48649",
+        "title": "Meet PRATHAM: India's First Sovereign Military AI Model Built For The Indian Army",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2lfUFNqMWhmaDlqNXM3cHdObkllbGtNRENWZTRSQmhTWF9uRTNVNC1oYkl2QWViLXQ3MHdHQzBBSDc0WWFYVXYxdkNqLWYtdmtua0NqZzJTWXBoWHg5Z1lHNnVnUm9qeHlocy1xbnJQOWVWMlNIa2xCSnpJR3NxTEtiUEFZU2FFYWNwVDVYamN6dHpOS1doU1pYQlNiY3JJZ2RyaDVCQ0hqenozZTZETDhydExNUVh6eFVGQl9qY0wtVDhWZGEzUXRmZ0zSAdIBQVVfeXFMTmxfVXE1NzBtcjZSeUFOVFBNay1OUWZUMVQzNlhjS2NXbnNuN1BITmxNZ0pFbF82N0VSSnpEVzdDeThGVVRpOEpVLVhWZ1RXZmtkNVVDMXVhdXVhYXBRbkE5azc0VUpucGo2ZFRjaGcwMnhXZklYazlLSlY5UkZaRGF6eUpwaV8wemJnTGdNRE0yckpOMEUzVnlqdEIyY050V2lPY1pIRWJRdWVMbkFBazVGTEhmbEpPYkVscTI5aTlJQlFENDI4d0dnS0RtSG10OHFR?oc=5",
+        "source": "Times Now",
+        "type": "news",
+        "published": "2026-12-17T11:10:32.000Z",
+        "summary": "",
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "army"
+        ],
+        "sources": 5,
+        "also": [
+          {
+            "source": "Bharat Shakti",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWNWYjB3dFN4bW1Sd3lYTHVWUEN1TW9EYmtldXVsdUJjZWVrbGVmUFhkZW5ubWdxdGZRTG1OdFhIa1l6ZEZBdkI0ckVyS3VHalJJMkpUclVGRld1TWFEMG9qNUktb3c3N21UdU1TckVOcFRMaHBDN3RabWJnMUlsMWhnQTdDbXQ1OEIxOUpxd2hkQTky?oc=5"
+          },
+          {
+            "source": "YourStory.com",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEZQU1ZBeXgwNDFBRUdRVTRpYTViVm1GSDRuQTgtYW5lbGdoTk5zbFJjaXg5dkl0LWJhZGJveU5CTHloS2V5RG9lRE5YYUJkWVlhaFhmaUJzUVNxRjBpUWRwX0QzSEpmaDliSF9OaTRlVktKOEtETHV4LWQtUElFVE9kNnkwQTlQTWQyWnhtcjRaMFpqdGc?oc=5"
+          },
+          {
+            "source": "Indian Masterminds",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUNoMEw0M2czNHJiNGVPTmpUQ1I0R1pGREJIMzdRdk9Bd2NLT0txZzJCdkJhUTZ1YTYwRmdwUWd4VjV0YzA3SFYxNEJxeDZZaEZ3VV9ZN3MweEJsbHRwYmxtZVdRM0JSd1F2eE1wQ29QME5ueWdsQktYLWpYcmZ5OEpLWm1TUHg2TDQxdkg3SWdEWXFCWHJnVQ?oc=5"
+          },
+          {
+            "source": "TechGig",
+            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcEwxV1RaNlBtdkQ1RWIwN1VIbTJQbEgzZFFSNndwcG1saTRCSXM1alY0REsyRG5ydG9ib3J2aUU0WTNjV0VxbHJ0X3E4Q2FGZ2MyYnJlLXpRV3FnTDloR1FFYlJJWFdIanNmWmt4aU5aU0laelREeEYwVmEyOVZ2N1ZPWEphMFlacnRZX2lGTW5QYVU4Q1llS0VweVdxX2dnazFCdHpaN2FXbnhkOUdTdDNONExzQzdpRDRwTXlNMjB2NGFqVUxwakhYLTlha0lLcmt1TWFOTjNNUzVHbkI3T0hrQUtQUENFSk1sRXRBd3pZUdIBuwFBVV95cUxNZ3doTEFfaGlnWFBfS1huWW9mNk84RjdDZW81V2NiWmZ1R2hGOHBpTWlnbVNEdWpySWZyRnpmS19sUnl6Yk05T3dZR3FYRzExYXhHaEs3bFZkVW43U0tDUURxMExJcDdlVGZMT2FRRUpPcElUVV8zZmNuNkVYejlHYXZSZDY3alEwTzdoOXdRQXRidkRTT0JhZFpRVEhobHFWbmQyei05MWJaaDYxSldsQWpXVXB5WmpXSUtB?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "a22a411ee89a",
+        "title": "Op Sindoor: PM Modi gave free hand to three services to teach Pak a lesson, says former Army Chief",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNXV0RGpUMHJ6T0Etcnk0OV9GbjNfbGh2SjNkMUJwMzhWZE1TYmg2WnhlempZX1F0cmp3Q1hLNGlrUktjQTF0M29zNkY4MjN1RVJXcHBPTXV1aGtyZ1dLaW9UTzJVQ3cxRzN6T3JhVnhWWks0dGVZY1Y4X291dmZCX0ZKSEVmLU1DemVzckU1emdWME9FQzl2b1lEaU5meEs1XzVPYnF1Wk1DNWd5WmJXa1Z0Rjl0OExnZGUwOWYyaEx0YnpJbTBCYnRUUdIB0AFBVV95cUxOa21vWnR6WEVVOEtVVXpZMkRES3JiRFR5ME13WENScUlZRGhYLU93czRySk5IVTk0Q2FpajNtZkt3VGEwbUdYakhlSmtwaDhBWU5jclZXaWZ2XzJQeU9Kb29Db1RmVmRqb0dFall5dzBUNTc0ejhybUlZLXZpeWhFUmFLYkExbXhkclRveS1Pem5hd3BBWGl6dENYNDY3TkpsSjBManBhZXRfUUhSX1ROQ3FmM0pfZDVUcDVLcGU0MktKU3ZUMF8yWTh2bmtXWi02?oc=5",
+        "source": "ThePrint",
+        "type": "news",
+        "published": "2026-12-19T18:25:52.000Z",
+        "summary": "",
+        "regions": [
+          "pakafg",
+          "india"
+        ],
+        "topics": [
+          "army"
+        ],
+        "sources": 4,
+        "also": [
+          {
+            "source": "Firstpost",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdkZ2REtGT0JidUx0ODRqS3NPcTkxV1ViQ3lKTHFDQVN5OGRzQUZnb2xTMDBNdGpYOWxhNDVINVJwWU9INmJGbF9xbHlqWDR1OE1wNk0wSlBiU09MdkdQTXFQOWJfS3BRY0hoalZaUHE4dW1ySGM2cHh3UnBNdGlXMzBGV09NV3NIcE1DRk1VMklaalljUUJteTBOMGlnbFY1bDNXWmxtWnhlUS1xeFRDeTR5elIyMzVIRHU0aFRDUlNmOFdqXzRaODgxZ2NRMEc0Nk9aa2hVd2t5cU1M0gHiAUFVX3lxTE52d0M1Q0lMWXpodkYwTEdFeE1Ka251MmFNalpwZFFpSW5SSktlUDI0SnRQSkFpUGtZc0R6aDFJcFFJdWtOZ3pJajBzUXV3SHdFUWQwQjNOTGVEdHpMaDF4VGUyUzE1UmxtM3R1YVlMUG8zeUdvQnQ3cWlxTnRkb1RYNFN2blRTMUNmWU40b3d4XzNLRmlXTDFEZDhLTVZjRnc4d2dSd3AxeEJZU0NaUXZlN21KZXkwbGlKMTRHeC1OUlMwdjFxckZHaGw1aVBaRFRZcXVQdVNER1lUd09lX044Ymc?oc=5"
+          },
+          {
+            "source": "Dainik Jagran MP CG",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORWtyZllGM2ZBeHliYThBNjRuYWpZc2R2Y2JMYlBWaE9haWViSWo5UnREaHZkRmY1WmJmQWpTTktZTkZrZ1doNU5xZW0xMmZRQXVjNVZ0N2JnUEI2c2lsdVl1b0ZQWlk1cHY1UGUtLXR0WTZxNUxPbW9YbjNXRnJaam43WHJyeldsT2EwWHdkdi02VXRTQ0k1V2RBbGxQZlVnMEV4NVJHQVBXamtPX29hcVlfR1Y1TFE?oc=5"
+          },
+          {
+            "source": "Free Press Journal",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOF9XY1cyZ1ItMkpBNU5Db2h5azVxLXE5TUNaeFJSN1dLaEpUektITTl1aUEwdmwwWE9HY3d1V1ZNUGdzMy1KZUhNS2xRZk1rVmVreUtkUWJsNFlJRXZqVmpxUGV2dmw3NVNtRlZIVWRHZExiM0dKbmdsUzBlNDB3WXk0TXFmanNobXRGNTVhTU5iRVhWOGlPeDhkNXozTEpWckkzUmQ2ZGFWWXdzdUdfMHItaWNoN0x2Y3gxTW1pOUZjX2toaDljOUN4Y2VFMm85Mld6Tno4TkptajBxUVhCNlBwWk1qcm8xSXAxcGtaSFJoV0txeHRGTWo4b9IBgAJBVV95cUxNb0ItUngtbUp4R21ha0RKVHUtYmZXeEE1ankxYW9oc0czQ0JwQWhzUGFNdXpuQXA2eHRZQ3NERWI4UmJ4d3MzQnQxTUtndm90Z2huOTF4Ylg3VVNDUjdsQXVPQzNhTTFrZHgxT1VpcXdOc2pEakg5RkFCb2dXRDVfTGY0OGdERElJSmsyTU1vRnhKU0VIQjhpVTZsdm5iSHRFMDZBSFFsem1fU1duNEZQS1doVklueHQ1S01yNGpBZXNHZEZPV2FLMEl1TllOWEJHZERkOWVCUTNEd1k2Z2p2Wlp0VnBtTVFyamdreU53OUt4UGptWEE0Vk5Bdnd1N1Nh?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "3f6c4e1d8b50",
+        "title": "Indian Army rescues 3,500 tourists stranded on Sikkims Old Silk Route amid heavy snowfall",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWNJdzZfWGVqek9PekhVVWhVSGhjaDFNaHk0aWhEU1ZyS1lqNnJWaXRvNy0xQ3gtbWhHY2c1R2M1VUdsankxb2R0dFAwMk1XOU1aVGQzX0pRZXh1U01TMXNrRUtYd0lZQTBaeXlXRW00c2xBcFZjOGRUZHh2XzZIb2tCM2REZnlyN3FoNE1kQmttdHhTWncxNXJRdUZwTE11SUNlWkhzRk5YbExZRkVYdUdGc1puT09admxPN9IBwAFBVV95cUxNTmp2cGRnZ0VTbHpBek1QUjVnYXpVZERGc25DcGh2YS15c011bk5UYjRCVURyRUkyblZya3Nia2ZTMGxHMTNibXVOZnk2QXFUamp0NUpKU1A5VFNFSTdaLTZFa3A3ZFRWVUY3R2ZaRG0wSXNUY1YzSWVZYTZ4LTJ0WVhFRVN2TnhnVndnOXRNZXJvVG5YS1VtT1pQakxDTnJzYzVKeDlSdjRQSnl5RjNubmc2ZlZMR0p6UW5PNHl6dEs?oc=5",
+        "source": "Daily Excelsior",
+        "type": "news",
+        "published": "2026-12-19T09:58:08.000Z",
+        "summary": "",
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "army"
+        ],
+        "sources": 4,
+        "also": [
+          {
+            "source": "NewsBytes",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYWNLZzRNZmVfNzNZZFEwSXA1Z3Z0Y2poWFZJN3BFazNYS2ZOVHQxUDdZTVFQZnN5NDJrOXNzTmxuZWFWbUR4WXhrOHlBTlkyMUVJV05BRlZ0YzhNdHZRTDYzWnllZGpvbjJma2VhQkZlQkFSNlVMXzZxRXRKN3dtMGw4a0ZBLW9GU3hGMkVfZXRCZ3BUZVo5bGlWS0dRTFA3SjFhUHFEYw?oc=5"
+          },
+          {
+            "source": "The New Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWmJsTUtva2h3QUNPSnFQRnZMRmV3d1d5ZDVRd0dHdG5fWXZzR0FsZ1lEUWdRWGdNeFVjbldHUDAyRm1ITVVCZW1rc05LYmZtMnQwV3lrdGFaUjFaQ2VyS0tmazdTaUphdFNyOUdibGVvMnpuQXJpdUJBSlBOcGFqWHM5MUVyMkZTWXg4UXJkQW9yU3pLYTBUOHdHeEVZa3V4VEd6R0JWUnVRcGZqUHFqRzJyN3lCRU1ES2hFNEk1MVhHWV9vSHVxN2oxcWR5M1h1SVHSAd8BQVVfeXFMTTc3Znozd05FdnJlTExZa2tCZkNXLWN3RXI5ZlR1aXNoYkktNnJRU3ZRdWlqQllXQVBjMkk0WlN0N1d6anQyRXIxNTVIcU5qUnZSOFE4ZU9PODFxU3ZLekxWa2hOLWg1MExGajdDdFhRSmw3X1pvMFktSGNTVWV3Z2JXOWd6SUdIdF9aaVR0ZHBxalhNNDFLV2s4cGpGLU1SUGlaLXRZRkhKN0F5dGItMDlvUThIYWVYS1VfV2RMY09yYkFlc1BQS3B3c1BFdG5uYTVzMWxRbWY5UHNSVFloVQ?oc=5"
+          },
+          {
+            "source": "Arunachal24",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLV9ncWRyWFNpSnczaE9UT18ydnB6NnhXckF1SHc0Wk1NTVc1bkxsQ3VTZlN5TnJRakdqai1wMFN6aGVxX25yVHJrZ01KZVNxM0syYl9Rd3dMODBPV1hsRi1EY3pRdkpGU0p6cE1RSnFheC1KcW9CN2N3OTJpUE1JZUt6bklUekpOcVZ6QVVQMDhLajFSODRnR3BXRkZSbWQ3UDJpN24ycl8wZW9XcVZzTlNn?oc=5"
+          }
+        ]
+      }
+    ],
+    "pakafg": [
+      {
+        "id": "b29e5fcb7ace",
+        "title": "Pakistan to share Reko Diq attack intelligence dossier with foreign missions, says FO",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYlVFcWJwUVhfN0VQSVJpUVZjQmdwRDlwbHAwRDlKLXBWRHlRV0tuRXFxOHJWMjVWa2ZoMC11RmpYOFliUV9INXJrV0RSMGlLQ1d3aHpyYlcwb05ycFlRbTV5OHVGamh3NWlsRU5FWW1UMjhSQTRaSDlYakJvd1BwZHlwNFJZeHlyUl8zTW5IWE5XRXRBYnZDTkxXSkluR2lNVUNHaEpNY3lPa09OWVVjcTdSOVJfNFBYOExTbXk3T3E0ODRkSXZn?oc=5",
+        "source": "Daily Pakistan",
+        "type": "news",
+        "published": "2026-12-18T14:44:48.000Z",
+        "summary": "",
+        "regions": [
+          "pakafg"
+        ],
+        "topics": [
+          "conflict"
+        ],
+        "sources": 5,
+        "also": [
+          {
+            "source": "Dunya News",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVnVFWmZxbUZHOVZDYWFndUZSaEdmUkN3QkZZdFJFZkNHbVZkang3RHZKZm5lQXJPMmRGT2Q2a0VHUzhjS3g3Qmx2MHNJb1llWUhqdVZPaG80a2JMcllVQVhoZHBlMFNxWkNsb1NBYzJ0TWZ3azVWQVlEZlFHVU9qbXFPUTJvWXRyUWo3dVNDdFpfSC1CVlBkZ195QzczTVpsb2gzY3IxbmF3d9IBVkFVX3lxTE5tNDFUSnhCWWdwdDVGZ2JNZEZ5STVMaUdfcDBrQ3ZHRDVQZGlQYlUtVXFQaGdObVd2a2JKWENFMlJDSXB2ZU5yZG9QV2doZU5pZHZtc053?oc=5"
+          },
+          {
+            "source": "The Nation (Pakistan )",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTJNM3pZYmJ0SjcwOXB6Z1dqbGNVeEEtOTdkVnBER1EySHdwbHhXdTVZa0FHWmNxLU9NSkxCUFl4d3Y5aHc4WW94OGdRdElUQmM4WThIUHgxYlRwMkZOUHktZ2dTMnVSeDdfVG5fcklLYjZYdEtJOHROME00eW1JaHpBTHBJUUVQbTVPSzU0T2pqem92TVZQdlp1MUNfLU5UT1QzM1QwYXQwY0VBNkpKR2dYTQ?oc=5"
+          },
+          {
+            "source": "Balochistan Pulse",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMk1OSDZURENyQ3VRcG5qcnZhcU1fdG9kZTMxVjR4MjZmOUhXMmVhZFJsc2RTMi1wYWJXZWFEUHNEYmVobk54UXl6UEczTUhJa0l4TklUREpUQTNFTHZ6RExIV2NZZjZEWm9ZWGlBT19fb2tGaEVyam4ySFVWMHo3TE8yY200d9IBhgFBVV95cUxNMk1OSDZURENyQ3VRcG5qcnZhcU1fdG9kZTMxVjR4MjZmOUhXMmVhZFJsc2RTMi1wYWJXZWFEUHNEYmVobk54UXl6UEczTUhJa0l4TklUREpUQTNFTHZ6RExIV2NZZjZEWm9ZWGlBT19fb2tGaEVyam4ySFVWMHo3TE8yY200dw?oc=5"
+          },
+          {
+            "source": "UrduPoint",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONEFSa1ZrcUN5c2x6VkpkSVRnSThnQ3E1MmZndm84XzVpTW1DdEJDSzF3QXJaTTJmRzE5cmFfTGt2SDl3c0ZkRFRESXQ4YUpienB5YkJoR18zS2xJWVVUbEVQS0hZel84N3hsUjJyLVhhTGQwUXZTM1phVXFYVnRDeWF5U2tHSzlVWVBfUUpLc3Q1S3c5UWhZel9qQ1o?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "a22a411ee89a",
+        "title": "Op Sindoor: PM Modi gave free hand to three services to teach Pak a lesson, says former Army Chief",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNXV0RGpUMHJ6T0Etcnk0OV9GbjNfbGh2SjNkMUJwMzhWZE1TYmg2WnhlempZX1F0cmp3Q1hLNGlrUktjQTF0M29zNkY4MjN1RVJXcHBPTXV1aGtyZ1dLaW9UTzJVQ3cxRzN6T3JhVnhWWks0dGVZY1Y4X291dmZCX0ZKSEVmLU1DemVzckU1emdWME9FQzl2b1lEaU5meEs1XzVPYnF1Wk1DNWd5WmJXa1Z0Rjl0OExnZGUwOWYyaEx0YnpJbTBCYnRUUdIB0AFBVV95cUxOa21vWnR6WEVVOEtVVXpZMkRES3JiRFR5ME13WENScUlZRGhYLU93czRySk5IVTk0Q2FpajNtZkt3VGEwbUdYakhlSmtwaDhBWU5jclZXaWZ2XzJQeU9Kb29Db1RmVmRqb0dFall5dzBUNTc0ejhybUlZLXZpeWhFUmFLYkExbXhkclRveS1Pem5hd3BBWGl6dENYNDY3TkpsSjBManBhZXRfUUhSX1ROQ3FmM0pfZDVUcDVLcGU0MktKU3ZUMF8yWTh2bmtXWi02?oc=5",
+        "source": "ThePrint",
+        "type": "news",
+        "published": "2026-12-19T18:25:52.000Z",
+        "summary": "",
+        "regions": [
+          "pakafg",
+          "india"
+        ],
+        "topics": [
+          "army"
+        ],
+        "sources": 4,
+        "also": [
+          {
+            "source": "Firstpost",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdkZ2REtGT0JidUx0ODRqS3NPcTkxV1ViQ3lKTHFDQVN5OGRzQUZnb2xTMDBNdGpYOWxhNDVINVJwWU9INmJGbF9xbHlqWDR1OE1wNk0wSlBiU09MdkdQTXFQOWJfS3BRY0hoalZaUHE4dW1ySGM2cHh3UnBNdGlXMzBGV09NV3NIcE1DRk1VMklaalljUUJteTBOMGlnbFY1bDNXWmxtWnhlUS1xeFRDeTR5elIyMzVIRHU0aFRDUlNmOFdqXzRaODgxZ2NRMEc0Nk9aa2hVd2t5cU1M0gHiAUFVX3lxTE52d0M1Q0lMWXpodkYwTEdFeE1Ka251MmFNalpwZFFpSW5SSktlUDI0SnRQSkFpUGtZc0R6aDFJcFFJdWtOZ3pJajBzUXV3SHdFUWQwQjNOTGVEdHpMaDF4VGUyUzE1UmxtM3R1YVlMUG8zeUdvQnQ3cWlxTnRkb1RYNFN2blRTMUNmWU40b3d4XzNLRmlXTDFEZDhLTVZjRnc4d2dSd3AxeEJZU0NaUXZlN21KZXkwbGlKMTRHeC1OUlMwdjFxckZHaGw1aVBaRFRZcXVQdVNER1lUd09lX044Ymc?oc=5"
+          },
+          {
+            "source": "Dainik Jagran MP CG",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORWtyZllGM2ZBeHliYThBNjRuYWpZc2R2Y2JMYlBWaE9haWViSWo5UnREaHZkRmY1WmJmQWpTTktZTkZrZ1doNU5xZW0xMmZRQXVjNVZ0N2JnUEI2c2lsdVl1b0ZQWlk1cHY1UGUtLXR0WTZxNUxPbW9YbjNXRnJaam43WHJyeldsT2EwWHdkdi02VXRTQ0k1V2RBbGxQZlVnMEV4NVJHQVBXamtPX29hcVlfR1Y1TFE?oc=5"
+          },
+          {
+            "source": "Free Press Journal",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOF9XY1cyZ1ItMkpBNU5Db2h5azVxLXE5TUNaeFJSN1dLaEpUektITTl1aUEwdmwwWE9HY3d1V1ZNUGdzMy1KZUhNS2xRZk1rVmVreUtkUWJsNFlJRXZqVmpxUGV2dmw3NVNtRlZIVWRHZExiM0dKbmdsUzBlNDB3WXk0TXFmanNobXRGNTVhTU5iRVhWOGlPeDhkNXozTEpWckkzUmQ2ZGFWWXdzdUdfMHItaWNoN0x2Y3gxTW1pOUZjX2toaDljOUN4Y2VFMm85Mld6Tno4TkptajBxUVhCNlBwWk1qcm8xSXAxcGtaSFJoV0txeHRGTWo4b9IBgAJBVV95cUxNb0ItUngtbUp4R21ha0RKVHUtYmZXeEE1ankxYW9oc0czQ0JwQWhzUGFNdXpuQXA2eHRZQ3NERWI4UmJ4d3MzQnQxTUtndm90Z2huOTF4Ylg3VVNDUjdsQXVPQzNhTTFrZHgxT1VpcXdOc2pEakg5RkFCb2dXRDVfTGY0OGdERElJSmsyTU1vRnhKU0VIQjhpVTZsdm5iSHRFMDZBSFFsem1fU1duNEZQS1doVklueHQ1S01yNGpBZXNHZEZPV2FLMEl1TllOWEJHZERkOWVCUTNEd1k2Z2p2Wlp0VnBtTVFyamdreU53OUt4UGptWEE0Vk5Bdnd1N1Nh?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "b07b5dbe3a58",
+        "title": "Pakistan an ‘Islamicised garrison state’ where military’s power unlikely to fade: Report",
+        "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOdXBmR2tPRU1ZQU5ldHk3TDN4UEYxT2ZDckNlSTJleVUxWVhram1udm03cVZkQWJ4WGY4eEpNVjVZd09HOV9QcW1vTVhxaWJtbnA3dzlqMnlqMTI3N3c1NzNIeHpNV2RLS1NNbEJFSGt0RDVTejI3NURDYmk2YlRfRWJ2RHNYenNKWmV5S2hhVm1NcFNudml6X2xGNEMxS0ZBWHZrRDNUSDVEdmEwMTFfd05FNTd6Zk9qWjJqOW1WVTZpQTYtODg1ak5GUG5ZRlVTQzlPLVpnTXQxM0NSYnZnNGFwVTJUTnhuWU9BZmZ5UWh2d05tNnJnQjJHV2xxYktDV2NYSUFBZ3JuaFlrcjJZU3Z1ejZDQmJVazludlE3dF9qM0VpN0c4U3N0bTk1VXdndWV1TThvdFg4d2ZlM1ZsWG1yZ2VoQW53dndoY0VJZjhhMk1WOGRwS1MyTnJ2XzVRdlZKVDJtSk82cknSAesCQVVfeXFMTnVwZkdrT0VNWUFOZXR5N0wzeFBGMU9mQ3JDZUkyZXlVMVlYa2ptbnZtN3FWZEFieFhmOHhKTVY1WXdPRzlfUHFtb01YcWlibW5wN3c5ajJ5ajEyNzd3NTczSHh6TVdkS0tTTWxCRUhrdEQ1U3oyNzVEQ2JpNmJUX0VidkRzWHpzSlpleUtoYVZtTXBTbnZpel9sRjRDMUtGQVh2a0QzVEg1RHZhMDExX3dORTU3emZPaloyajltVlU2aUE2LTg4NWpORlBuWUZVU0M5Ty1aZ010MTNDUmJ2ZzRhcFUyVE54bllPQWZmeVFodndObTZyZ0IyR1dscWJLQ1djWElBQWdybmhZa3IyWVN2dXo2Q0JiVWs5bnZRN3RfajNFaTdHOFNzdG05NVV3Z3VldU04b3RYOHdmZTNWbFhtcmdlaEFud3Z3aGNFSWY4YTJNVjhkcEtTMk5ydl81UXZWSlQybUpPNnJJ?oc=5",
+        "source": "Social News XYZ",
+        "type": "news",
+        "published": "2026-12-20T13:42:40.000Z",
+        "summary": "",
+        "regions": [
+          "pakafg"
+        ],
+        "topics": [],
+        "sources": 3,
+        "also": [
+          {
+            "source": "The Hawk",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNXzgtcGxnN1loMXZueTFZMk4zX0NvZGV2b0xRbzZMTEt4eHRxSU00bjdjNWU5WVduX1VrUDNna0dUWU1mQ2JnQUE1ZXdDRnA3MDZUM0pkQndHUDVUanRyeHMta3M3cDNzSTg2dTNxLUMxdklvUTF3QzA2UTB2Wm1PaWhpQkdUSmhMcUhCWFRjVlJvNmJUV2lsajZJZlNIdGhHa3h6eXFwY1ZVZUtBVThvalo3b1QteExvSjdfdVVjQ3RqUmt1bmc?oc=5"
+          },
+          {
+            "source": "IANS LIVE",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQTBhT0k2X2RPTGRZM0VLaFpIVFNuTDcxbUhEZ29YLVVxLS1BcUJuWFpJc2tkaUdnOXJJYi1CSjIycm1LaVhQQUl0TVQtZl9kT3RFVXBVYk52N0lDc2V0Y2tDcXJ3SmRRTHQyV1NfUS13VEZKNk1mRnJEaEx3TVlmSTlDenI3QmRzdWdXM0hFS0VLaVo5NG41SlBfcGNjZlIwaEtCU0Vha1lKbFEzM181YUdldHZuR25odVVieg?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "b44e6accc149",
+        "title": "US blacklists firm over Pakistan military ties",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMklPTnRoVHJVdEtqVzVXOGhIZnhIVjFpSGE0bVVPa21tMFZrREp6VzNHd2JDUHVGeTFUbVZDeFotbV95dHBsZTNneXBlUzh6VUluWkZZVFF5LWVPZWIxTmZGNHdBX0JSQ3dCNlo4b0ZiM21xTzNPLWtxT1JnMmREdmtKZXo4WEJzNzh3eW5IeFl6eDE0T1pV?oc=5",
+        "source": "The Hawk",
+        "type": "news",
+        "published": "2026-12-19T05:15:29.000Z",
+        "summary": "",
+        "regions": [
+          "pakafg"
+        ],
+        "topics": [
+          "industry"
+        ],
+        "sources": 3,
+        "also": [
+          {
+            "source": "Telangana Today",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LeG5mYzc5OXNmbTlXRl9nTjBVdlJ5RXNucF95TmRZSEc2LWNXa0xvUnJpRms1Zkd6R3NMbUZ4NkE3eUNkMnpTUDB5dTh4QWZrekVjYkZId2htVUpmM3hTWmlhdTVuOTk2RkllQ0pHMkRsUE9xNEFoY0IzYnVndw?oc=5"
+          },
+          {
+            "source": "Social News XYZ",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1VGVmNFSklKOVJ5emt1b0h4UEVTSEhVTE5pR2tnUmowZkc2MGUyNHBlMHVTTlg5ZGlwYms4VVh6N0tCbzd2endYNDFiWUpFUmFSay16RDRHM0ZRMWU4U2N2bGUxSEVEWThCb283bGM5V25DUWh5a2JpVWdObW9HMTVQUWV2YmVtSjlTS0pPcjZ1ajjSAZMBQVVfeXFMTm9VRlZjRUpJSjlSeXprdW9IeFBFU0hIVUxOaUdrZ1JqMGZHNjBlMjRwZTB1U05YOWRpcGJrOFVYejdLQm83dnp3WDQxYllKRVJhUmstekQ0RzNGUTFlOFNjdmxlMUhFRFk4Qm9vN2xjOVduQ1FoeWtiaVVnTm1vRzE1UFFldmJlbUo5U0tKT3I2dWo4?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "4ce5431b5b7a",
+        "title": "Pakistan Navy, Balochistan Excise Department seize liquor consignment in Gwadar",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRXlmOUl1RFRXbFZNdHRhek1tbXp4VzVmd0hEaFJzSk9tdGxXN3kyd19WbDRpb1M0ZG9GdURSQVQ0WkdZRGgzMG4yU3daV3JHd1g4XzJ5VHF5ZEVyMlR1aFhxMjgzYjItemhTakxxaW5qMHlsZkZ0VGYxXzFLQ3FoSHJSOHJwYzdsbFBkbThKU0JDN052eHcxRTlnemU?oc=5",
+        "source": "UrduPoint",
+        "type": "news",
+        "published": "2026-12-19T05:15:01.000Z",
+        "summary": "",
+        "regions": [
+          "pakafg"
+        ],
+        "topics": [
+          "navy"
+        ],
+        "sources": 3,
+        "also": [
+          {
+            "source": "Daily Times",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVWt5S0J0OVNrTHlOZjBSdkxOWEZDZlY0NXhJX0ZZVmp6ZWhXaUREWS10UzdxWkhTS0dIWWdQT2hOVVRTV0ZhZHFEM0dFWXZnd3l6aEhKNHA5TnVDY2tIUXR2SnVMcUU2TElxbVYyWHdqMVNRUFFxRk9hM1owOTZ2bkV5YVlHcEUtZFNjXzZ4ZktNZzlUX2dEU3UxRDBuQTQ5cHBxMXA4cmFfSjZCV3hXUUhR?oc=5"
+          },
+          {
+            "source": "Dunya News",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWJTaVdfNDRDVWhxRncyTHMxRnJ1M2ljWVJZcktZQS1OUUlLVnowaFZ5VjVJa1BUeUhOM1hvZFRKem1WdHhxY25ITm1seTd3UXZ0bWpuMWFfMmxyWlA3UHZZV3hJeFRHVEREanhXcDVMOXNoS3YydVZsTlZGRDdOM01tcEtVemM3OVo0U3BrOFFDck40Z2xxdlFjVUNrOFBESzQ1cDk3SXJTRkNC0gFWQVVfeXFMTVVGd2QwT3VqTTg3ZVVwWWNFOUxycmNpcTRRcXZJaFBxNWZvQzhKbnlRV1FTZU1sczNPY0tyWmV3cmZqVl9tY1ZHZC04VzBIM0RLMlJFb2c?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "f069223f341c",
+        "title": "BLA claims eight attacks on Pakistani military, development project convoys in Balochistan",
+        "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNWFdZQWV1VWRhNE5rV2M0TC1nWHZGam5Nc0dlQzBSZmhTS0RwaVF3eVVrODVDMVR5SXBKeHdiTUQ5TUZwNnBmVVNuM1R4bjJqaDhlSF9BSURGeUx0enFuX2ZaUjJDOGI2WlBxdVlBbDNrOXg1Zk1leUV0RXNsNmVYTmJvQkJtcGhBTUlKYTR1ODdZcl95LS1OZDBjYUZfMUhQZXBfaDAxYnF4NTZqS09jSTFIMzA2LXp5VFhuenZDOFh3TUZ2U3lndlN6N3hfaDh6cHQzTHZkNXFDQWVDNWRKN1VRazBhSVRPVWRSRHBIeEdPT0htdTgwVGhwYUZyR2Y1eGV5Um9od3U5eDFBMXhwX01oVFlsYl9NMklZWDdJclRjaVd6U1ZFMjBQc1RTUWY2V0RtN1VieWNDdGttb2h1d2JfMW9mT3g1eGRQNFJ1dzMzR3VSSTlHUkVPNHc0X1dpYlZRb2V6VUhnTkNONUhHbTRMV09MQzc10gH4AkFVX3lxTE1YV1lBZXVVZGE0TmtXYzRMLWdYdkZqbk1zR2VDMFJmaFNLRHBpUXd5VWs4NUMxVHlJcEp4d2JNRDlNRnA2cGZVU24zVHhuMmpoOGVIX0FJREZ5THR6cW5fZlpSMkM4YjZaUHF1WUFsM2s5eDVmTWV5RXRFc2w2ZVhOYm9CQm1waEFNSUphNHU4N1lyX3ktLU5kMGNhRl8xSFBlcF9oMDFicXg1NmpLT2NJMUgzMDYtenlUWG56dkM4WHdNRnZTeWd2U3o3eF9oOHpwdDNMdmQ1cUNBZUM1ZEo3VVFrMGFJVE9VZFJEcEh4R09PSG11ODBUaHBhRnJHZjV4ZXlSb2h3dTl4MUExeHBfTWhUWWxiX00ySVlYN0lyVGNpV3pTVkUyMFBzVFNRZjZXRG03VWJ5Y0N0a21vaHV3Yl8xb2ZPeDV4ZFA0UnV3MzNHdVJJOUdSRU80dzRfV2liVlFvZXpVSGdOQ041SEdtNExXT0xDNzU?oc=5",
+        "source": "Social News XYZ",
+        "type": "news",
+        "published": "2026-12-18T08:24:13.000Z",
+        "summary": "",
+        "regions": [
+          "pakafg"
+        ],
+        "topics": [
+          "conflict"
+        ],
+        "sources": 3,
+        "also": [
+          {
+            "source": "IANS LIVE",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaWdZTmZZb0xrMHRwcHVvdDlZV3ZzU2ZSUHR5d2xJbHV5dDlnRjJJQkFQSkRQRnktMzRiQklkN2xRdGlqYS1FZWVHemVkTjM2WG5tN0k3RFNYaEJFMXZTOEMtZXUtUFRNTUdITWoySHlncU9raU9wcHFJUXlnWUV4M3FTSEpUTVQtd2taNjF2UHhZcDBnU0V3dFhQUUxsVlFpMHU3S3ctUElzaXloY2hBaV9sSlB3UDFIWEVVQW45em84Q3c?oc=5"
+          },
+          {
+            "source": "Tripura Chronicle",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaldKd2NlQUR4V1VKOERQeHdzU1RkeklVN2hLWkJaTlVRZkxqRklCQ1ZWbVVrbEVvNW1PNUx5ZS1LeHVBR3NTZ2VMc05XMk5jYkpPaGhFUnNMbndPTEdXY0l6Ykg5ajJ3aTV2U3Jrb0NQN29nWVZJZ2I5bnBaR2tzMkdOTW1LZGg2TFltaUhsSHp0NXNfZWNGMFZKZGdtLU1RZkRSVlhiTEJ5MlZlU0ExcTUxaHdGd3BvR3BYYkc3bUV6Y3RnYUUwdQ?oc=5"
+          }
+        ]
+      }
+    ],
+    "ukraine": [
+      {
+        "id": "47d20b587af5",
+        "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
+        "source": "AP",
+        "type": "wire",
+        "published": "2026-12-19T10:35:58.000Z",
+        "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials said Saturday. The…",
+        "regions": [
+          "ukraine"
+        ],
+        "topics": [
+          "conflict"
+        ],
+        "sources": 17,
+        "also": [
+          {
+            "source": "The Killeen Daily Herald",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX3BfODJSbmhWQlNFVG9Dc1lZS2tDaVhhcXliODlIWHZIRXI2aE9FeGJOcmFlWXgxYWYyWEw5RUZQYWNKaHV4LW5ad25aSHh2Um9NNk51QzZ5a3RyQjNkZWR3NVdrZlh2d0RFem9MczRGNkN1aEZHWFU0d19uRzlwN3dEX3NwSDUwdlVuOEZKeHNBczF2ZWxwYkEyZmRTQXBTWlRjMjE1SXFkUml2bWozSWdLM2RTM1RnTVF6VmZ2dkNCLUZvaUgtZ0ZEN0ZNVzNobmY2Yzl4VVlUSDVUV25oSERtZFhidw?oc=5"
+          },
+          {
+            "source": "Goshen News",
+            "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSnFaMUtLYjRXQnlVR0ZLek9zQkRXbHFMc0QtdVYwZi1OU05YWVdVQW92RVVLX1hjRGZKeXlTaGJGRWJZd21PUHBOZXRMdG9YemR1cElMLXNjY0ttVjhlZUpCM1Y1eWgwcEFBMUI3YjB2ZEo2d3FUaWE0WXlObWE1NGcyQVVQLW9aWnc3eGV1cHdwUXpRY0ZEWWRsS0Z6MktnNnlzZEpHX2NUZXFuSFFrUzRacmNXWFNVcDFZcTJWX0JoWnMwdXN4NmcwOWxBS2JwOURmRVVPQmlTWUFfUzV6UVZlWDF2Y3RUSk5HUE5sNHVTUDAwVENDaTc2WFAxZw?oc=5"
+          },
+          {
+            "source": "Leader-Telegram",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMnozcUswcm00c254NU8xNVF5ZjBYRVpxaUNMV00yQXRYanFCcGtUQ2ZmTE9jQ2tzdFZ4RHRaNjAwUkx3cGRaYlN2U3EwdXR6dlpWUW9xV3JoOTJTZFBtY3VEZE51eUZXSXFDMnU1TjdhbWlaYzNwVlltZXI1Q3l2NGhMdlgySFZUM1hodmJOTUFYaWRoWmFTcExlRE5mXzNmYVQyWUpkUVJFMFMteWVTZmRfd2tRZVpjcGwyVjlGbEVodEVZWWk2WVVpbnB0UENZQWd1Y3NwbjdaWmVnNm5wSTJ1WU5xMTh5VGVUemNNV2o2c25fazBIX2NjNFpZMDdY?oc=5"
+          },
+          {
+            "source": "Springfield News-Sun",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYmduMjNJOGRXVmdqbExUOWc1MERZS0JmclZQOVE0ZjBLMWthaWFfMmpKaGJGMExIQnFMYmF0M3NsZEl3V0dwTHJaZXYtZ0FHODZWbzVFRzJ6bXNpYVI0THpSWU1QR25KcEZzandvNUFKeHpVczhrbjdpdk5uX1hwTzRrcjE5X0lrQmNNU19mQlpOVVBPQVdrT0l5VmNzT3NMblBrOWpzMFFxUGVRd0doQW1QV0t6V2t6VmlBb3ZaT3d6VVV1ZEg4aHN6ZjNDaXRnT1Nmd1A3ZW9TcUJLRW9ObDR1VW1iM2R0bmRyOWVOWWtVeGhPLUlvRzhyN1BvTEJC?oc=5"
+          },
+          {
+            "source": "Ottumwa Courier",
+            "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeS1BQ2hwb0JsbHRYT19wSEw0TDBySXUyNERieE5iSllRN0hZaEpuaVNCUHZuTTg5cndZNEVKUlhMSS1Td2Z4cUw1TzF6Nk1sNUtIMUNuMmlPUWdjUUhqNTFrcE5kRFZ3OGVkRWJlYXotLVZpREVwbEFmRXZPVTREVmZpUUk1Q0I2ZWVWZUFzdG1rUWk0Z3Ntd04tc3JjVzZSUkJkcTItcnVkcmpjT21aS0c1bVVDVEItejFrcnRyNkt4amhJdzJSV3libHl2aXlHeVczajJQZWZPSHBrenV3M0YxYzQ1bXg3VUVrNzM1S3BNTE1BVElQX3FaMnpJTnVGVjNB?oc=5"
+          },
+          {
+            "source": "goSkagit",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR3d2Z3NmWmthY1NKTl9jMVdwRUdVV2F1YVVSUkt1UG8wbTJKYWJ2TzloS0YyWVN6MkRXYjZPdVFjS3RKTy1vQlZ1MDVLS1RrSEQxc0RuTW9GMHhTU0lKQnU1TmpWaGw0RnJRRm1lUmdzZENDVnNYSXRsaC1tLUtIZTYxQ3ZSZXFZZXQxV2poSU4tM0xZWjE5MWtjaDZValhTejZzQnNyQVpJc0tfWjYzeVlZOHBwQlJNYm9tME5BSWVmaDRoNl95VnJ1SXRoMTdqdVBTSHBwb1Rjdlp3UV9kMWVUZUxyTHZoeWM4NlJRUQ?oc=5"
+          },
+          {
+            "source": "The Tribune-Democrat",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN0JMTEt1OXRyU2IwOWdnR1JhYUFuLW81S3FCUFdPMzZWUnNnQnlFUjQzUGtoUXJYS3N2cGc3NE90b0ZmcnFjMDdEdjhwbnZYN1RJQ3dEaDRVeko5OW5wNlVWQ0hzalprQnc3alg5T0ZOXzQ1VTNVbnI4ZXl6SUZkLXhtMUgwZjZfbUtEN1o5S3l0bS1fMy15SkE3b0hGRXRmbUg0Q25CUExtTjVDdHQ1YV9jU3F3clNvOVNLbHZ3OWpQNkhVX3NGbHZwam5aallYckNjSm1Gb19rS2lZa3hfVWZsYzZvNGFPLUNsbmhUcmxMX2o4OEo0?oc=5"
+          },
+          {
+            "source": "Bozeman Daily Chronicle",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVnZKeEN1Z0VDWWE4WjNUZHRYV3YtYmVkWVJOelhRaERhSEVuRE1Rb0dXZkJHV0M3d2pRX0ZtRXMzcUFjSjAyTGRpMDduMHZwcWtfY2FpNGtEWERXd1NGSHN6Mlh2OE1UQUlEOTlPbUNUSW5uYmpTMWxVTWFrR2Yxekc3WFctbzY5eFhpclJDVHpWZzFfbWxrZG9henVxNUFmN0ROZmtNTkt2bXJQaExtRnM5Y3hPSTAwMzZ3U1RydEY1cUhuVk41TUYzc0dIM1piTlhwQU5sVXk1OGpxTmJvRmI5c3VHbFY5UERhREVES2dkY3NZX1ZPRE0yanZ4bnAxLUhlR3FyWkFMQXMx?oc=5"
+          },
+          {
+            "source": "CBS News",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WUzFGMDNrZFRCQlFUOWxzS0JycWM3U1JwN0JkTTV4cG9ybXFJMk9VRXIzU0ZrRTQ3NjlHeXEwdEVxRVZ4eXNJVFhVd25malhoUDB4eWIySE8zSGVuT3JlY3Z0bDQzSWo0dHFTNzRrQTFZM2VtenlnZQ?oc=5"
+          },
+          {
+            "source": "The Transylvania Times",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSXAtbm1wcS0waUNmbTZQQ1JUWjJraktYLW5UTnJXcHdFTE1BR3BPLUt1N0h6SHR0WE54OFc5SHd2VW5GQ2JFTjBuYkt4WGtBTTMxbVRiSk12UXI5NUlGS0pEYi02NzlQaG9fOFdFYlJCQ1VxZ3FteGktcVZybDRZMC14YXNVM2lNQkdJTWZYNUQyNkxxNXA1SXNVWHJMR1puRmZZQ1NKVF9JdlVPbUV5SThiazM3Nks2NnItZUR2eWttU2o2UW03VHAxbXNXc0JXa2RTSnExdXA5OEh3Q01KQXdhN1l5RzZnT0xqQTJoMkR4RHVlUlBEdzhMdERyaEhlbThmdURR?oc=5"
+          },
+          {
+            "source": "News-Press NOW",
+            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcWZCM3ZrMklVdk5LaC1EbF9ZcHJqUDg0UUpHdUthd2tUeUkyeEp0Rm13ZF9nQW5weWV0UHpwb0t2UDhyTDludlBNaVNzaFFyd1RJc1lKVHVPZm9KQ0R6dl9CNVJpZHBKdFdLV1AxcmNQcEtKSndjNGFNQ1lNUzZ6MnViakZ6bHNLeHFwSkJnZzJ2NnV0YURucGhqTHJ4aFNoY0d4bjNCZkhadGlvN0NheWVPM2tRNWVLblFrRkZzSV9BVlFESlRHd2htRVpaYll5SldTSHVZUHJ4cHRFTlk5UHo3X1d6VmMxYjdtOW5fb0lsZDlaeWdYcmxZNWo4WmlWbkQyMw?oc=5"
+          },
+          {
+            "source": "The Guardian",
+            "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+          },
+          {
+            "source": "Oskaloosa Herald",
+            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY0dzdjgyZmhkMEttRkVMZDBrcVQzVGFGS3pzaUdEUXZ5ckVsSWhVeHprT2h6TmRNeGlvQ2FNdTBjQko4eXJvZUVYZUlKNUZ6YmRZTmdsVzZIZU16cno1elN5Sjl5LXZtWDg0ZFU3WVVSQUwzVUFsRzBUN0hyZk8yNFpMcWZiSlF0ZmFEWWZiRXVWaHEwUUF5MXJmMVhSMWZaRXhxVzF4d095R1pWbXF2M3VRSGV3U1V6R0VuOVBmNUZyMnFDeVAtVXo2bEtYNGZxb0lnWlMtVDctNzhabGFPUjVRSlZ1VzB5R1VQenB1Tms3MmRRSElRQjdzWU5ORW5ndTJKUA?oc=5"
+          },
+          {
+            "source": "Corsicana Daily Sun",
+            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYkJsQThCZjIxeExpTjR2ZXgtNTBEVjJrUFpUMm9fQzAwRFQxWF9kSWdmd21xd0lDVHlqRmNRc0ZQM3RRUmZYV3FPaTdNS19obXEyOFZuV0IwY3B0UGVoelU2NkxoNHJTM0ZqT0JBZW1Ja3VjajlKbkRvdW5wWlJzN24zWWZkYTlzWV82VUdKZWVGRVdZRTlWenNla2ptRC12MUZiQWxtSHgwM1U4N3l1R3YwOHV6MHZkenJPRnh6cXFUbEhjWGVtR1h4ZE9SbWZMV0F6ZHhkS3Vja2hiVElhMHBUNE56TmdVRHEyV21SWDBQTjFyeHFjckxyTXJvWmlCSUE?oc=5"
+          },
+          {
+            "source": "reflector.com",
+            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQ1RUX2xVWnhVOG8tOGFFV3ZlT19vTEg1MjE5MTBpWFNEZDVCRENkRjlic0xicFI4NzBwLUdJVS1IcGVjQU5HRHVROXI4a1pLbUZmTTNpcjIxamVRMnZKc3NaeW5wNWtobm5jNmI1YW95X29pckQtU1BpVG9tWDNvUGdmT0k1TWQ2enJwZzIwY0tGOW1peXk0Z2dQMmtpS20tbDZaWllLWnlxQzJBU3lGai1HYVE4OHNSM2xSVzY4LWxwd2tERElqM2Ytc1o2M3NVcWl3N1dkMm1HSG9UZUlGaVFXV290NWsyRmxFU1IxZ2RDSDE4NGczYVdVVUs?oc=5"
+          },
+          {
+            "source": "Idaho State Journal",
+            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUW5PeTY4OTh0ejhVWllwOTRldndNSnl2RDRzRlNOclhTN1JNeW43NXpoeDYyUEtlUkhLeXpUZC1tU1pIMXFXUFpFTXotNFBtakd4V2RYRTlQQkQwalB2Y0M0R21Ldnk0MGt5Z1l6blBGc3lHeGZ1bEF2X3ZFNnA4YTlWYldESkhXeVJaMXBzNlZJMWtIcGh1Y1FEUkxXZ2kzbFVaZGJ4QVVrbUZPTVRieVFjb2dvSHZ2a0NNSnktaTc4WFNnY1hOYWJJOTl1RHk1OWt3V2dLSy1QTDF3S0QweDBhSWt3WC1hYzZ4WnRTZkhNMS1EcHRqaXYwb0s?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "62240da5ad27",
+        "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
+        "source": "AP",
+        "type": "wire",
+        "published": "2026-12-19T05:01:07.000Z",
+        "summary": "",
+        "regions": [
+          "ukraine"
+        ],
+        "topics": [],
+        "sources": 11,
+        "also": [
+          {
+            "source": "Oskaloosa Herald",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRDF0TVg0dmtsX3I5STVBVU5Fa3dYWFJiSVRaaEtKRF9zNFc2Y2d2Wm5QaUlPanh2QzVlUXJPWlk4TGpNX2NrSC1DdURzbG9RaVI0Zk9xNl9FSlZ5MzhscWtEWEoxSU92eTNzUWktUmo5bzk1bFR3dk5laWUzYVRkbENWMTY3aGdodkFiMTI2SlEwakxVbU9hVzBpbHBfRVFfSF9ZOGQ1a3lDVTk0QzczenpPaXVhclhad3VsWmcwREo1ekxqTXRvc1lxdFRSMnd2TXhqV2lZM2NzazNmeWxNSHdvTmVoT19aR1JfQmo4UURfZ1JWZExNVmN3TWxxN2Rma0l2TTJrTk5FQXRS?oc=5"
+          },
+          {
+            "source": "The Herald Journal",
+            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQlBra2dBWnpTM0lIemNfbmstSmU1amNjZmxOUENtTEdEN3JyZXF3N1JKRG1YSjMyT2xJYWZpWFVnT3IwQ1R1cF9qa2pxb0t2UFFoMGEtZzIzYTFQdHRPYURVd3BYWEI2UDBJaXlwN0RMQW53WTM3RkpQUHlsSGxYUnFhXzBKc095NnVBV2MxWUhvY0gtdnRDMzhhQW5ObVhFcjRkTk1jNnpRZTNqUHNNbmFScUN4aWp2LTJpWDJyTVNHN09TSHpIaDJHRHpXVldXNW4tMERfLUlETXdSdWl0bU1YRVFSNkFEN3BTZUNEaXloNldQbjh5a3V4Z2M4STcwNEE?oc=5"
+          },
+          {
+            "source": "Goshen News",
+            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNelhBc2ZmVUNmRFQ2Sm1xcDFJWUdJdEpqU3V5NU1wckpVX0ZscVlXNlpCbjNweWZYbWV2M0lUbjVibElFV28tSWV1SnoxUm95MlJNU0tUa093N3NYUU9XbXVCcDA4ZU9nTDJoV0MwVFNHTVhlN0E2WWg3UkxzdkhCOEpvNm1qbmY4QzlHaGo0a2paWHZkMG8ycndsUmplMTRaTWtEa0tidERiRlV4c3FZaFAxNVJXeUlVcFBYemdTMXI0T2RSRmlfcktFSVZvWFFaZnM0OGRGOU9qRkVETGRsLTE5SDV6NjNmM2JGc2xEaks4ZjhicjFzWEpzVVJydDREV3h5RkU5RG5vOWNqeWc?oc=5"
+          },
+          {
+            "source": "The Killeen Daily Herald",
+            "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON284UEl6bTl1QVU1TTJ5Sk8zN0dnLUx1LTFlSUoxamRWMEhYaUJtRU9mbzkxTXJMbjAzVzRMQ09iV05uVEFERkY2UGo3aDNacVBqQmdVM2N6MS0yLUwxX2p0cHBqbmw1SjNpUlZnZF9heXB6d1Z0S3FibU1nSVExWjJqM1pQNm1zaUdZOEtxek5sbWNfY1NLTkNTcVR1UXpOTmsyYTh3NnYxV3JFcXRZdzVHUWRmRFRpZWhfWGtCNGw2Q2hUVm1JQXlYVXgtVXR1cDcxbUlKYVltbnNMNWxvcnVreXI4VzFkeExONHV4QnR0eDlIbnFyWFZR?oc=5"
+          },
+          {
+            "source": "Eagle-Tribune",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObC1aSkowa2NCdzhJX0tqWjlwS3Y0aTJ2LW5SeFpCZHFZSVVNQlpwRjFzWnhZSGFSVnBRYXVrSUZDWm1RV0d5MDU0UnVUQmNCNmhrZWJHVXVRN2VIMzg5VjhURTdldVBrV3ZialdmUVRTWHRWWVRneVFOQXVIdXY3UzhHdTFEbUpGOGFlR3FzN25DZ1otX091R05WVnJqRGp5T0VpRDB1dVlSNVVtR0lIdS1XNldGQmUzY1JqaENidVFuVUswWGV6czdkUzFyMm5veHh2SnVsN1lBMmkxNG84N3VIYmFiZmFUbHh0LWY5emhEcWlURDZ6SHNMYW9zWDQy?oc=5"
+          },
+          {
+            "source": "Yakima Herald-Republic",
+            "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbHV3dUhKVlBvZWRtR0V6Wm5SYTJiWjlTU3V3cERGc0VLcWNmM3hSaXY1U08wM1FWZk9EeXh5T2JyT19VdkNmaHBDcXpTRC1hQjlXZWdnVENFVi00RS0yaGNxQ1pGd3ZnUjFQN2ZqY1pJRjRyOXE0NFdZT2NRaW9qdEhGTDdtc1VWbm1yT1ZoWTFoamhCdzhQd2JjV0tyUWFzQ29wVkFRcGV0NW9oYXB4SVMyd0stU3IzTkpaeUtJSnR6bjg1WXY0enBLNXNpZUxhR1VEbThNd0ljcjR0NTA0dU5EbWR5ZkMyUTNrUkJuNVlIcEtYelgyU25zVkFaUkxHNjVIQXlSVElQMldkUFdxbEl5V2VmYUV4d2M3cNIBogJBVV95cUxNRVg3OVNIQWNldXUzNTUtc2dVTmtXTUNCQi1ZMlhxUHRpWXpRNWg5RVNSSENqWnVqS3F5TmVhSlcwckRCQlRGWnctNTI0Mm00OVBCZXNzdFdTbzk3Y1djT1ppQm5VcWRfVjh6Z093RDZTSTNFZ3FlUnVTc2pTWjZZWHBrMTBCWk1uTm1rLXcxel9WRlF0NlNMTkgzOGQ1SERDc1VaQU1FN3NxX0JhZkVlczNORjZZalNITGZUSVNyV2M0LVB4UWRyUFQzWkRMdUc2YjRuc3ZGS1Fib1BUVlpMeHJGZmZ6clZvaHRDcHFzT3BWTUJTb2dZbkthRHR5OW9wTnBSaXpTY1BKa0p6dnJiODBDbmFlT1RSQWxYZGZDNzFGQQ?oc=5"
+          },
+          {
+            "source": "Ottumwa Courier",
+            "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQY2xybmE3TURZaFBtNUhzRWFzR2hqeW90eWRtRy1VUWhPd0xWaU5YWFFkVEJlcUVkajJLVUljeWtjcUlBMEZZcXFzU0tjN1NWYkZsT0o3YXNHb1BCZ3JiZVVUbDliaklvUEhHNXoxTDZTRFVJSkJ0bFFYZDFMWG9wQUlSb1ZtR2l1N3hwUkNwT0xtaUw0UGlVZlN5NjlNSHBCb2tqbzRuRV9GNjE3R0hkS2xCZnJIU1BYWFhhWV80M05sNm96cFk3WGRIUXUzTnI0SkJoaC1mVTJBcGtkcmRDZzJnTzU4OG5IdHhjVmZWZ3htTThaUTJHc29CWXdVcVNtZEFHMm90QzRqcExJdWJORU4xQQ?oc=5"
+          },
+          {
+            "source": "ABC News - Breaking News, Latest News and Videos",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejQwczlFNC1BbGtfOUM1TzdZUTF2YlVjb1pwd3dRSHc5UlR3a3ROWTBfbWZSb3dYY010NHV4Rk9TSmVSa1JvX3RsM3BpdmpyMHBacmVYQVVXWV91c19SR25HbWRhc1p3RF9LS3pORHJqeDJoTG52bHV4MjBabnpCLW5jMFVlQmZpVC1QRFBrdDVBMkQyX3RLMmE5cnlfYXRlbGVsVy1SdDRiUTJwZXRF0gG0AUFVX3lxTE11eVhHNUpyLUVzdzdnekRwTVN6b1dmRk4zNGlQSFFaVTBwQ0lGTnBLaG5fWlN2MTNvN291SmRpVWlnUzJaZVpFSVV0ZEEyR0ZieU54d3N2UDRkb1RwdkRaRHJqVm82MjlpLUViU0RqVWpOX0xlWGNMOWU3WUM4OVJscnllTnA4T294bVJVdHVCLUxRTTAxaW01Y0Y4VmFaTFhhd05tV1VmZEpqaW1WOHh6VE5zUQ?oc=5"
+          },
+          {
+            "source": "Idaho State Journal",
+            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSEo5QlJ3dlY4NmppekM1X3BHcDJVbEFTYTNmZFNiNUU2dXJfYnhlRnRJREVQVVY0S2JHeDhxOHcydDNMSkFkc196ZGhwOFdUUDFWbEp3LTh6ZzAtWWFZanB3MnJaVjNkX1RoZGhWc2hyRGx4Y2xxVlcwV25YODk1WTdhZ0IwY1pjRkxpRl9pU2JTOVRRYU9pMGRJc1pabmEtSlV1RjJDdDNWOVdSS1dBMmFYblJNZWFqWE9jYmN5eXVIRGtaVHJTb1hVcHVOWU5mT0xFSGdrUXgwaF90NmJ3TEJRalpNNW5SVWJjSXoxTUt1NTd3MTJZck92UVBTdDRraDdJdA?oc=5"
+          },
+          {
+            "source": "France 24",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGNDeF85Y2JMOUlIV0dmNkVTRGlZS0R2TzhncE1UdHlfaXk5Y1prZ3lpbjc3ekJaWnRMNHJtMFlFNkNYc0dTVHAxdXRCVjBQdjJhVlRkcGliU3VGSllUaDY2NTNMUDFkcjdLTWY3VXIxNlZQVGpnYVVncEJWY2JzSmhoNA?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "ab04c703fd8d",
+        "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+        "source": "AP",
+        "type": "wire",
+        "published": "2026-12-20T10:47:00.000Z",
+        "summary": "",
+        "regions": [
+          "ukraine"
+        ],
+        "topics": [
+          "missiles",
+          "conflict"
+        ],
+        "sources": 8,
+        "also": [
+          {
+            "source": "The Tribune-Democrat",
+            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYTJrcmdYeGZLcVpvdjJ4YVd1ckk0d3pMZFFjbDlOWEwzNk9QbTVWejBYVGRwNFdxYThEQ3gxRl9pbDdwbWtnM3c4MExUN244R3N1NktxSHJsYklvWkkzNHJ1d0xfQm44QVczakJVRVJTeE13LXdHRHVEWnRFWlVLX0h3NlBMeXFFczczT0xGLXBQNXZpZTFMVnI2bGpIZ2JDZVU0WXFFNUpzTDV0dXVnS0diU0ZKeHdKTkVkSjhiNHZvdjQxTFpQM2dRR0hxLXV4eDkwRk1yajBuUG1DM0plOWpoM2FzRmhTLVdqT3pRX1N6Z2c?oc=5"
+          },
+          {
+            "source": "Oskaloosa Herald",
+            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOXVHLV84cUJNTjhlREhEdDQ1Mnlvd0kzR0lYejROMVBMdDRoUDFxaWxIWFpjOGUwelpUNE9feEEwdG4zTWNBdnpUeG5hMDctYlZlUU8tNUpoRGVBM2kxZTA2T3BacnZId1R4cGlic0VRWHgxX1F0Z1J6UTdHb3RKY3NSWWxCak1KRGpYckxwbjU3WHQxckVnWE5CSGgzVWNBdkVQVGdTem81UVIxT2oyUmJ4TEZ5TTRwa2xERS1ZcTNFaDhodmZHRXJ4c1dMV0dTa3dGUmxqQTNsU2xXLVVndk5fR2M0SW80YmtmNXY5M1pYdzBLZU9TV3FWc1FRTWRJbDFPRmZjR1Y?oc=5"
+          },
+          {
+            "source": "The Killeen Daily Herald",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZlM2eXNrZGhSN24zODZiWW9UaElTWWFyY29xUzJ4cTFWcVVnYUs3LURJcEUxRkVGNk0ydDBWOXBfS2JjR1hQZ2tub2doNWM0eWJNUTY4YjlOQXVOd2ZhTl82enJEeUJsODRGWWJaTndVaHR2UXJOMGxwNzVfVDEzUHZJZEhJYzJnT2I2RmxhQzM0VVpuNGNPU2lCd1BaQzNwSUpNcWY5eENtWjJlOUl2NUtEdEFESFVnQWg5ellOZzdZSjZSWUZWcU13Q3NQMlFXM3dmQVhTUzVqRDRlbzZTa21NTmtjNzdlbWVnYlQzSERjVV9VU0E?oc=5"
+          },
+          {
+            "source": "Corsicana Daily Sun",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOeVJUZEs1NGdBTXotaUk4dmE3TnBTYzlQRGhBRmkxOEtJUllhVVBUenh6R2QxSFNBUHJ4N0FWcWtBWC1PWUx2VmpXMUhpMzYtRXVPQlltaG5tVUFTRTh2TGFXOWc3Wm5EekFUNVBfMDVhcTJmSXhmcGhfTTMtMWt4VmdxcEdvRWFDMVdYaV9VVEszN2RDdDg2Z2dXaldaaDJLVUhaYjJqcW5YV0EtSXMyMnN5UENpd3I3TXZrMHRrUW5Dd1oyRHJhbnloU2ZJdkJVZ0FWY0NyQ3o5bnc2SUh6M0VZNGY5MXg3UmNDdld4TTNmR19aM19nUFBIaEduZjBRd2pUWFB3?oc=5"
+          },
+          {
+            "source": "Ottumwa Courier",
+            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOLXFZUU9qejJ4RmxneW0tOHNUNGxpTW5GREhIOE5MMmt3eUxyWUQ4aXQxZG1DLUo2UEFyZmloS3I1VTVaRFhvcm9OSVRqeWNtakJ2VlhBZFZULTBBTW5qRjBxQjVLTEFxbEVYNFd4NkFfNmxtMEVHNXFYWUZ6a0t2S2JadDhqQ21IVGdIR2E0OERoRTctdGRfc3I1aHNjMmgxSzNMa0l5VnFUMkgySk9FM25ERXZYM1lEUWt6RlZ4M2l3SUZFTy05bkNNMU1FaGJtbjVZTFVnQ2t4ZC1ZVmg5bXFIOURkbl9WUG8yZUU0VlhDaF9TelNxLUhtT09acXlSYjd2WkEzOWNROXV3eVFB?oc=5"
+          },
+          {
+            "source": "South China Morning Post",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQmdrMWRmel81RS1VQkpnZFVCZEZnV25QZkhGNVpPQWpWSl9xaV9wSFZtS0h6TTlsU24yYTZqb0lSdFhmaktrMlNtODZISzBSUTRTNGRRMHRyN1U1LTBRRW9rbGpyUDlJWm9vZHhzWXhRNVhfZ1ZITGNFQ0NVc25Yc1hqNDMwQ2RpVWN6Wkw3NjdBMTdXTUwzeEh3Vi15V3RVOF9pRk5NSDRtTUhHMjc3N3JuUlZVYklBUmpuUWFYV2ozOUlJR1VwanZ4QkZwWXRBMTRlMHpaUDhsV2FP0gHcAUFVX3lxTE8wNnNPUlVxclpKa0gzQzE5OWhjQzBpSGUyTjZxSGZDZHJIS0lzUzQ5STNXXzNJSGZBUEx6cF9PMVhzenZLdzV2SDA0MUJJTlNidVhjd2tTMVc0S2tnMndybDRPa0h0N0VmMUdBOWpwTXIxd2FFcGpSRnFOQnY0VWtzaXFvNmZZRG1hTFZpRGVPQjBkeFVYTnJvdEtyNFliNG41akdmdUwxY0tueURWMHg2UHM4NC1XQXlZRlFWZkJYZmNnOGtBY0dJNFRndGtyYmpCak9CeTJLS0NicFY?oc=5"
+          },
+          {
+            "source": "Bedford Gazette",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYjNZTVlLLUoxTjlWYTlNek90enVaclpYenBqV2NaR3dmcnZOSmpsN2JrTFIxaUtGZzFmZUNIR3UyZmw0X0lXLUhTTEFodWl2b2dBMUdBb3JUc08zRWUxclRaMUM2RUF4ekVnMDZManBhMUk4WXFYNmliMFN5TWRTaUQyNVNqZWJZdDhfNDM1S1Z4WV9LQjFHS05CZlhQWTJZUi0wSzl2d3JvTnB3Rmt5OUQ2aHI0bk1ZYVpCS19nSzhJNGdMcHdXU2FEVm1RT1lNQmw5aHdBb2RFcnN5U3VsTVF3ZFktNGItVWpYcVUxQWk1V0xKYVZ6YTB6YjJWYUUxc18tU2NzcVJ0Umh6?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "d3b591ee8d29",
+        "title": "Russia Ukraine War Shelter Attack",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTJ3b2NfdHVmUy00UG1OZHJiTTY0WDBQeGVKN0JFS3hhUTBtME9hM25mNDlVSU93LWtFX1lOcnAtNnhGYnJOUzNuUjBKVmdaWmlIUkhFWkJBanhqcTRCRUdjS3p6Q0dNdHdSaDNJWG9WRVEwLW9fSVAtUlRmR05xeHkxYl9RcjVkSXBQWV9ySWdmbmg3ZVZab3RpM3ZVZjIzU2N6N0Q1TVloRXFpWVV0Uk52UDFuczBaMjlXWGdTV05hdw?oc=5",
+        "source": "chronicleonline.com",
+        "type": "news",
+        "published": "2026-12-18T09:00:26.000Z",
+        "summary": "",
+        "regions": [
+          "ukraine"
+        ],
+        "topics": [
+          "conflict"
+        ],
+        "sources": 7,
+        "also": [
+          {
+            "source": "WV News",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQby1aLUxGR2EwS2h4V3dPVWJtNUhIVU1LXzVjcWVnam1lNTQybGR1Y2loS3UtekRiU050ZTJCWlh1alB6Wmd1VWduMTc4SUhwVnpVNDNzaWpFUWxrRU5pZkxTV3VuZlZqZm1CWjBaNTQ1WjV0eGlyNlk1RGlMV01pTkNOSDNCM1dQcm9qbjZoNWc5ZmdKdDBiSlJvR2xSQWZYUVNGaURyVQ?oc=5"
+          },
+          {
+            "source": "GazetteXtra",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzJzRzVreENqS2xYWGp5bUlHQjhNb1ZkZ08wS0NWRjhDcmItM2F3Zm80SndtMmc0bVE3NDVxUFBPbURCQkIza3pXN2NLa3JKUERDYkt0T1pDY09qaDdUeG9DVUY5OC1tLURXaWxENFVvQ1pNYmZ0REpvdkhzeVNSNkF0aWJYeXpaa1FvWGd3a2VWM3dpSU5BMDRUZUJZWEFaZ1p6eWxRbk94cmNvR0lmYlpB?oc=5"
+          },
+          {
+            "source": "The Herald Journal",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSmNCNTlEYWI0NFcyS2pmaS1fWGdaRDF5T2MySm1jcVhzUEMzSTc3bFdnekZuQzJmazBRZTRGaHZ2bHlfa2trVGo0bVVuanhKWkVJamJ5WFNJeXFQWWo4UEwtVm54RjBJMFUzYU0zY0VvUkpCdUJHaC1BekdYSURYLXdtWGhkSmFHaFFkazlDLWRDSWhZRm9feTByUmFkZkRBN0ZDWFV3?oc=5"
+          },
+          {
+            "source": "timesdaily.com",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTBrNXctcmdpRmY5SFY4enh4RGdfVVZTcU4yQ1JqdE1BaWpOQVlTV25ud3V0bUpTYmY4LUhaQlB6VW80ZXpHTS1oNEpmOUFfMGFsNDBQdlh3M01NS0dyOGFPR2duUl92SlNLelZCRW5GSjNjRkYwUEhXY1c2Tl9oeFZseTV2ZzdOQlowUFNaV1hkc1JoZE95Uw?oc=5"
+          },
+          {
+            "source": "The Batesville Daily Guard",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2p1OWVPbklqZUtaZ3lnb01BZzduV0t6UlFLLVgtWlZvc2NudExsVGFiYkhoWE9xSF9ET2lNNDdmNkN5UUhuUlhDenR5d1RSdXZ2WHBnVVlYVUxZcmY3T0ZUQXllZGJGX0VjWDh0eVk4MnQ4dW1FNlVnZVVHQndzcm80bTltRHpfbjNfckoxQlJNU0xrQUJ4c25UejIwZ2xCWmkzMTlWbWI?oc=5"
+          },
+          {
+            "source": "Bluefield Daily Telegraph",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV09IQTZtVlhFamtHTGRkZ3ptcFZOVmJweUpMVDh5UUkxbTFaRTVpd091blZXSndqZVlnb2RkUUJVb0JIRF9BX29RRWFoME8xSEw5dlNGVW92NlE1cjdDc0lwQ3c3U2lQYkZtMFRQdDVNNzloTEtqLXN1Yzd0SVhZVDE3ZzJxaERsYnBsdTY5TzlkMzRvZU9pV3o1YV80MHR2dDhiU3dUNEI0cGxHRlln?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "7f906993135c",
+        "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
+        "link": "https://economictimes.indiatimes.com/news/defence/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom/articleshow/136890668.cms",
+        "source": "Economic Times",
+        "type": "news",
+        "published": "2026-12-20T06:00:08.000Z",
+        "summary": "NATO is reinforcing its eastern defenses as officials warn that Russia may intensify disruptive activity against alliance members in 2027. Poland reported three Russian missiles last month, prompting NATO consultations, surveillance deployment and renewed debate over responses to future incursions. NATO has planned…",
+        "regions": [
+          "ukraine"
+        ],
+        "topics": [
+          "policy",
+          "conflict"
+        ],
+        "sources": 5,
+        "also": [
+          {
+            "source": "KTVN",
+            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObjU4cDBTV0ZFaTByVGd3TWFFSFhGb3NqN25HTHNvX0NMRUpHM3BvUmdJZEVWUldHdnRxc1ZlUDh1UTNVV29mbUk3RGQ4SWU1cU9DeXVyOC1zY3ZvQjgtcVFIT2d0T2Z2enJUY1puXzNyT0tCeUVWSllqU0liTnVycTlxU2lCNS0zQ0ZQZVFfeDFzbF9oam5rQ3lyaDE3M0ZhUlVoNVYxVHYwaXJNMW1ab3NyaG9BbEdoMmdqdTYyRnFWOUE5WW5JSXhMN2tNbXN2YlFxWXk3T200dTloaHdSNk1OeFN0VzExSXplQW9XRGNiSWs?oc=5"
+          },
+          {
+            "source": "Bozeman Daily Chronicle",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVTNmMGk5WGhuM0lncmFhdEJzaEw1SnBxNjNob0RKb1gtVTdwU2RnYnBQMlNhUUs1U0FDZ2dJVzd0Q19nMGQ0cjFxZWtIcTRhdmhUdy1KamxOQUVBY2xSbUpkWUptZW1vR3lIUXNQU2JGcG92WW5fdlVZYlVHQVRkTi12dU9pZ040QTh2dXVWeU02ZEZiSkpZSHlDc2E2cU5obW9kVjhyRnR3ZFcwdlZabnp4Y0pZdFJ3RVhMOFNNZXVDZC1xSU5sdnhlRTJCanpnZDQ5TGI1WngxUjVVbWJRb1FKTXhpYVk4RDFacld5cE96akNHSVJabV9hRDNBWnpOdTd0a2xzU2owN1RS?oc=5"
+          },
+          {
+            "source": "The Boston Globe",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWE1iaVdHQUxlZWVIS3FVeWp4UEpvVk5CSnZmOTU2MGF3bWZBLWZ1Si00TUh2RkdYYndmNk1fa1RjZmEtZ2xwR0l0MklHNlJyODBUcHQ0VGdyQ0dqVHo2bmV3ZFV0VlBSVkhaNl83U3FacTJvWWJCS0VpVTI2c3R5bjEtQ3pLRWE4X3FtNnNvcw?oc=5"
+          },
+          {
+            "source": "PBS",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGRYZkFhbEJiLUk4Y2xkQnl5Q1E5ek1IcGJybFcwN3ZLdDlRc1B1emNxZS1DOGdPRWpTeDQtbWh4VmNJMDlmbnl4UnF6QlVxZ3NwdFJveEN3ZWZPeXl5YkJwbDFDcEVadHE0TDNZal90bVNUaVoxZU8td01TLVZ4TFBGWUs4VGFXVjFMa0Naa2ktdTBOLU9naHhxWkRDdU1MaS1JZ29vS0pTSWRJUDh2LTl4WllkUm82WUxIa1Frc0k0ZmN2XzJtWg?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "c1a1d4c24b52",
+        "title": "Romania accuses Russia over Black Sea drone attacks on three merchant ships",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpjaWhOd3hvN0lVRklOeG5palJiR3B0R0dsYWNqSWE3NmNpaGxoV0xZOUtPOGhQN0pWaWFZN1RBSHFmcE5Ba3RsVjY2eTZsRjVrNHNGSWhXVmstbVJSa1g4Yy11MzBha0pIX0duSVd2eW1xLWQ3eTJyZlR2a0VOTjc4M2lyamVqQmt3cGNKc1lkOUZ6eUNZSm83R3RmQms0bFFJN1ZPc9IBrAFBVV95cUxQc0h6VXY4UmFXN2E1UkVhcGs0RldNQ3Q3T1hLRlVPTWY4dC1idDhYcXhMWV9nZm9zZ2NBZkRLT2RPaXpreW0zdmhObU5jLVRvTnVSVGJWckdkLUVhTUhMbW9UbEZ0NDljeWNrT3RWang1R2J6Y3Y4N21Yd1VQLTcySHhOQklLNk5aM1Rjb214dlFIek1xVnNSU2Y2RElWbVdIZ3h4X1dpUEwzM0VX?oc=5",
+        "source": "Al Jazeera",
+        "type": "news",
+        "published": "2026-12-19T14:30:34.000Z",
+        "summary": "",
+        "regions": [
+          "ukraine"
+        ],
+        "topics": [
+          "conflict"
+        ],
+        "sources": 5,
+        "also": [
+          {
+            "source": "A News",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOF9xcjZZblNIOFFJS2QxeXNwMWhFXzk4ZGMtcXhXNl8wcExfb3Q1aVRhdFo1MzMzVS1FeWNoOTZTLXdFSUJuRzdhTmRJRHE2WGFCNm9FQXdMWm1xaUp6MktKTWtNR2lId0VFS2E1TUtMTzYyZ3YwZ29nbzdiSzhOQ2c2VnA1N0QtQTNfV0VDOHg2b1RtX0RVSk0xczkyMktGTEd1ddIBqgFBVV95cUxNZE1rVWJJRkRiZXgtNXJPWWhLOVF6UzhWQVdIWlE1bGg1WGpRbDNxanV3cTQzd0ZCWTE4S0RfeHEtMFRlYjhlRDdPeWFxVkRHamxmd0lYNzBQWE9uSk0xX1gtak1qb20xanc3bzEtQXppLU1iY3VWeVkzZHhvNGdyZFhaZFJ2V2RDZTJyVnowMDFGdUZZLUg0Vm1EeEo2UUowOXRTWDNVZURoUQ?oc=5"
+          },
+          {
+            "source": "South China Morning Post",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGdGZHhldkM2NHl6SENPSEtwNXNzQnFIQk45ZmEtLUE3S1lscFNyZHJYalVFY1NTaXRhbWl6V2x4LVB5MVE2MFphcXJDSEgwSmlna0hrV3RISFp6VndaMVAyZzNpSDZ1OHdiY0dCUzE4d2lUd0RESXl6NER0Q2dfbVNRbkhwQ2dfVmhkeVNKZVlaWnhCMnA2aVlaTXJqRTJmSHJBWVNSZmFLLTlUa25lVFlzMjfSAbQBQVVfeXFMTnhnRmR4ZXZDNjR5ekhDT0hLcDVzc0JxSEJOOWZhLS1BN0tZbHBTcmRyWGpVRWNTU2l0YW1peldseC1QeTFRNjBaYXFyQ0hIMEppZ2tIa1d0SEhaelZ3WjFQMmczaUg2dTh3YmNHQlMxOHdpVHdEREl5ejREdENnX21TUW5IcENnX1ZoZHlTSmVZWlp4QjJwNmlZWk1yakUyZkhyQVlTUmZhSy05VGtuZVRZczI3?oc=5"
+          },
+          {
+            "source": "TRT World",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80U1NXMXVqRDltdEpOd3c4Tl9FOTNZSUdBa3lXNHVSelhFdjlfSU03WWZkcC1BSy1BWjEtZkxuMXdhOTRoV2xIQVdLT0dOS29ZSlNwSDVSbUw?oc=5"
+          },
+          {
+            "source": "Japan Today",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmNtSk9JdHZDaVR6NXh0VUZEVDBQVVZyMmJ6ek0xNXFfV084WlB3dmZZVzVpQXFPemx3LU1lS2xyTXVHRE5vWlpIYzgyczZ4cWFydGRFY18tY0pST1JsV0FzLWQ3N1hBS0RWZlVGb2FYVGZrcFItd1NyeUtnMnVkejZ2Y1V4aTgwM3hzcjR0U2U1U0VaMy1rbzNGczIydk0?oc=5"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "64dd7b842470",
+        "title": "Burnham says ‘unauthorised briefings’ against King must ‘stop immediately’",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMUpyMXVDbzVtRkNtcWtSMzExYkpsWGd4OVJ3Q2pFTVZaYTZYQUNjYXFzb2JwSHd2N0IyRk5LcEdGVjdaVHRXTjdEZ0lCRW9XNVZMWU9jOTMwOEs3OUVrc3dQUWdNRUZhazVqbDBvOGJOelFCLTJXRTloTWlldW81dzRhOXZoTzZ2UjRWd1RPdFhsbm5ZX0YzZXBDREJldm0wcHJybTFNRlZRYzhBaHZWZ09saFZ4NTlsWGMw?oc=5",
+        "source": "Exmouth Journal",
+        "type": "news",
+        "published": "2026-12-19T20:11:56.000Z",
+        "summary": "",
+        "regions": [
+          "china"
+        ],
+        "topics": [],
+        "sources": 6,
+        "also": [
+          {
+            "source": "Hackney Gazette",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1VDU0QwanRUQVEwMTVlcDlibDRVdTM0SHRJZl9vRHZYRjJ5OERxRldBZEZjZDhaSmhTSEN5aHNxWmh0LWtNYkJHN0swUmozN0I0VWdscjF0SUhSQmxpbnJwT1dsNEtpMEJ1VnVrWXY4bnd3NzlmbU9TckdDM0hvTWRUNUlGU0FHR3pUVDR4ZDRiS1hpUkNOSV9NQzVuUnpOX3NiZUxoMkFIWGpPRm54OWZHVHE3VThrV0Fj?oc=5"
+          },
+          {
+            "source": "EDP24",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbU11QU1HZXhUMnoyaTlBTEhDSXlrZXFSNjNlbDJRalhpYXdxb3B6VFVVbEhmNEJoQVFCc2lpQVZsVDFCOEhyQUFPaURUUFZ1RGllOHRLSzN5NThmLWRvcDdkeXUwdlNNOWdVU2FQaUx0RUVmdHhLd3ZWU2hRMWVVWVlXOXRYNDlGbzMtNXBXelo2b2pDOW5ZUzd3cTlHdzk2YndBdGVzdy1JdWlJVElj?oc=5"
+          },
+          {
+            "source": "News & Star",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1VjdlVfSW0yZ29TTnFCOEhMb3ZERHFaaFR4OXJ1eTg5TTJ5SHloYUVyTUh2eUtiTXN4Wm9xZm1jdWZWNDlIcngtenBsQXhSZV9iN1I5aTYweFRkTVQ3aUNFWUdfVnBsM2lnd0NNWDVGalI1T042alc5ODNnQWVvSzctSXgwUWFCNmxoYk02anhNS01YZWFmRGVkY1hWNGpaUm9HLUVmbGoySWhIZWhELXQwOVo3MmM?oc=5"
+          },
+          {
+            "source": "Welwyn Hatfield Times",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ2V1RWhhSXIyTmVyUWpSZGdFT3l4RlhqM3pfdmlGVDM1VmVsN3NxVTI3ZzRGUDNHU1BEbkgtYzJ0N3hSYzVySEo4SGJwMjRHYWFMd2x6aEFKR1cxZG1xUlpia0ZtZ0RTMGhNQnRQU2d3XzFPYjVIVDBwM2FJWkhuUDhWTDUyVDRKekRqZDlHemw1UFRnR0hrNkIwWkhfMzgweGt2N0FvSU9DSzE1OVI3YkVn?oc=5"
+          },
+          {
+            "source": "Herts Advertiser",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa3B4azZqeldpbTg4dWx1cWM2YVc2ZWdOOHlsLTJqMlp4dFY5MzVRdE1TQ2hmMTdGV2pWTTROc3pJX0tSOXYzVHY5el9rS1FFUmVtODZWWHFyNkJmRk1PeVhTS0IyWHR2QUp5QldCT1RsaGxNYVdicXgzUFpBa2ZCajRMU0VPQWk4YnJXX2lXZV9VSTNGZVB1eU1CSnd0ald5WExKYk5yOUFQQV9abDFJRjB3?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "9604279793b2",
+        "title": "Indian Navy helps Mauritius seize 360 kg of crystal meth worth Rs 540 crore",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObTVpWVVhRzZHZUpJMlhRWmJ3b3plUFppWXBYN0MyWmxCYWZJTkI3c3RHOHdUeHdJQzhQUUNxRHBsRWExQ0NZUnZpdkZOZ2xCMEF6Sjk5eDdWOGlTS1Y5RUZDVjJzdmJGdW1fWHBMUTVVSWowUTM1OVkyZ2Y4YUdkakRVRUpzNVRvR2lhT0stckpnWGZ3akJibnR3TlNwWERhOW5ZYTZ1czZ2UdIBtwFBVV95cUxPRmY3NTRGc3N4QWFvY0kzQVJiTEloeVZqNWVDZi1oNnpicEZOOXA2QjBaUEtOak1aVnJZWjZwU240SjhmX0RzX0tCZWhQSlJXWkh5T1RWUmZNS2xsemQ3UWxweXJIYzFsLUxmMGE2Vm5HVjBBYWZEc2VVR3F6b3RRWFU3VmJydlhiTU1DWjg5T2NxUmVWYkxKZUcyZEZLN3NGcnZUZERhdkhyNTZZNmFmYXJMQUNYZjA?oc=5",
+        "source": "The Pioneer",
+        "type": "news",
+        "published": "2026-12-18T17:21:32.000Z",
+        "summary": "",
+        "regions": [
+          "india",
+          "china"
+        ],
+        "topics": [
+          "navy"
+        ],
+        "sources": 4,
+        "also": [
+          {
+            "source": "Mid-Day",
+            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOEFTYmR3aDdLWHdMVjdKbW9KT2VFWm1zSkZfRGtwNTk3TE5ibW1MMWhoSmdWcGVvQW81emlYeUtvLUhDWkFMZVFvbjRabXVZYzhMQUVaTXJIU2RjdUc4MXVzZlhUQlVfVnhvWjlwWHJHTEY4YjdrTGFWNmpwZkppYlNWWXZRbXQxV3ZCUF9hMXY3QjI1dnVPdEc1TEF3TmhlSGVNanIxZjVRVXhpaWpidThjRUxnWk5PaGRMaVJGemlQWjNpOXI2SGE5NklCNUZ0VjBUd2lBNV9JWWRfN05Hd1djTUV1bnc?oc=5"
+          },
+          {
+            "source": "Telangana Today",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFRDJXR2xPWjdzNE5zeXJLOWgwYmNWMm9tTDNpRjVwX18zVG9pSXdWOGFVazBHeUFJd09lckhMTy1tUzFOc1Rpa0E2a3ZVX29ENHJqb3VtbkU2eDhlSXYwM2FsUldhZ2pTdUo3Y3d0ZVZwQjZwanYtVF9R?oc=5"
+          },
+          {
+            "source": "Greater Kashmir",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQllaQ0xqWHBIUEZtLUZIanh5amRVeUE4aTVUMG1OSjlreVZQVVRNUFhFX1A2RGRkVEVLNUVPN19sa1BnMi1QTHgycEU0UTFYWERqdmtPOHZJZmJvTEhIZi03TVJ6UkMtTV9HaW94NTltbnZFSHFaTjVCN0x0MjlfVTR5eFA3czBocVJDQktMOWU1RWx0MFdFc09GRmYwbkcya1gwdEtqZU1TSHhwOGNqTGtqYzFickN3cHVGa01mWUI2eFNxck8zT2FRMVLSAdIBQVVfeXFMTlJGQ29TR1pBZjRvLUlLam9iSzN4cjdYWlJicm1YcmxrRWFFQmswOGdIZDN1Vk1NUmdhdW9NS1Y2RXNyVEhNZ1hfRmJnZl9BUWFuY0ppdlJXX0JUUnVvQmN2T2NGbzZ1bEdXWXJWRTlYb0RVMmJtQkt0UFpvdHRjN3pvNlZyOS1vS0h4WGRrSlI4cGpRTzNZVGtJZGxpc3Jra3RVU3NnVGlXRU5ScnBwOVVNZ1phLUs4MnFqamgwTlJLU2RpQnhfLVNEdVUyMmxtTlNR?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "eae93ea6d264",
+        "title": "China's Liaoning aircraft carrier sets record with over two months of far-sea training, state media reports",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMm41WV8wNDZyeERjaHV5SGFybU9oQWdlSmZqdWhoLUVXVHZMVXFHNkxFMXo4cnRydGRrWHpNQlM2VTI4T3lTNlV4cGw2OEtRNzg3czJWUXphWUNjdkZKR25mTDhfTW1jUGlfcEpiSGdhWXJJUUxEZzBpUzFKS0RTOFUzNzRoYkZSYVI0YVlHYzAtNnEzUW4wSEhFM3QwM1NRRkRGaVFvN1Qxd1hjUnUwVEN6LU1acEMyTXlsQjFn?oc=5",
+        "source": "Reuters",
+        "type": "wire",
+        "published": "2026-12-17T11:21:14.000Z",
+        "summary": "China's Liaoning has remained offshore for more than two months as its crew conducts training in distant waters. The task group sailed into the western Pacific on October 14, and the navy has yet to declare the mission complete. Analysts point to support ships sustaining the voyage. A route below the Philippines also…",
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "navy",
+          "airforce"
+        ],
+        "sources": 4,
+        "also": [
+          {
+            "source": "Economic Times",
+            "link": "https://economictimes.indiatimes.com/news/defence/chinas-liaoning-aircraft-carrier-sets-record-with-over-two-months-of-far-sea-training/articleshow/136820905.cms"
+          },
+          {
+            "source": "朝日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJTUctbGFSdTIzUHlYN0ZBSmVua3pucWNtcmdZOVZhSjVRRmdRcnZSYUVnbkdyNHduU2VZVlpLNmIzLVpxM3RXQ1lPQlJfcVNpS1FiNFFn?oc=5"
+          },
+          {
+            "source": "AsiaOne.com",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXBTOFE1eXdaX1VCeEhFcjdlc0VYZkZYVUwycHZfek1ma2tsLUhHaEEyWDEtcUJIU20tSjA1OXlIVkFMdGp0ZjBZc2xGT1V3TzE4WE56VmRxVzVVWFBzalJzZ1J2TVcxOW1yQ0JuT3RVNGhJMDVyZm43eVNCdGtXYm5TUmdfQ2wzcDE3N2V6ZXVMNmxXSUlGQ1RZTHdQbnl1TTg5V1hrSnFqRzNwWlZMN0NNQzhfd2s1UU1N?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "165a629d3963",
+        "title": "Japan's biggest postwar military buildup reaches factories and homes",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5",
+        "source": "Reuters",
+        "type": "wire",
+        "published": "2026-12-18T14:30:59.000Z",
+        "summary": "Tokyo has unveiled a record 66.3 trillion yen ($410 billion) five-year military budget to fund the new initiatives",
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "budgets"
+        ],
+        "sources": 3,
+        "also": [
+          {
+            "source": "The Express Tribune",
+            "link": "https://tribune.com.pk/story/2646259/japans-biggest-postwar-military-buildup-reaches-factories-and-homes"
+          },
+          {
+            "source": "Irish Independent",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQellpNzd1S0Fqb2xwaXhUb2cxWDhGX3Y3dUMyVXNMX1lfaE9TaG1sRW0yMFRkdTVub1BYelhMU2JZT1N6dmlYUlhjbnNOYk9teFNKdEpFVk00YzJxQzh5WG11MVZXN3VRSDRmdHE0ZWc0R2ZXVGRIT0FvTXNtYlAycXB6Zm9uSjU0dDBZUGt4VXhESGpnYjlNdUVEVWpBZFd2ODVQeTIzdXVvR3FHM3M4SHFvai1VNFdUVXc1NGZUUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "f50d83daf1fa",
+        "title": "Taiwan detects five PLAN vessels, one official ship around its territory",
+        "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOdG41LVZMNFVtLXlZYkxUQmdmZHFTRm0wN3FJNEJsTFFfUVZkOTJ3elp1N21Vb1c3LV9CTTFxOGFYUWN2LTRGMEUxTXhkd29FWUxNSG0ydy0zaVZYaEhNMXRhZXNBU1hUMUV0UDhhRU52TkVfSmJreUJXOFZPa1FDSkJ2S2stVDRaWlZYU19NNUJ4ZVQ1VWNMcEtGYXZvdHJkeG9sWHR6anFreGhpYjV2Vl92aXkycnVzdEp2blRQWTdUOXh3cVBQSUE3ZWRVWjdTT1p4WGJ2UzFOcTZUQzFtN0o2Z0gwdXNKUUU1RkNQc2Z5THdCcV9qM21valgzQkM2czg4YnNHcDNhbi1ibjRLM2dXMEhHVUgweG5NZFlzbW02OE9adzJ3dHo2ZFdhT3RvUGU3bFFnc3V1OUtZMFBIeGJOdTJla2x1elpZSHIxYXJJcW9GZzBF?oc=5",
+        "source": "Dailyhunt",
+        "type": "news",
+        "published": "2026-12-20T01:37:10.000Z",
+        "summary": "",
+        "regions": [
+          "china"
+        ],
+        "topics": [],
+        "sources": 2,
+        "also": [
+          {
+            "source": "The Tribune",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1o4M1BQcFdMc3BGWXdZSHJJeXQtODgwSEVJN1pTNDZXLW8xQWVlelB4WUcwY21jQWxqdEZYbG50Y0hRUW5kLU5naWIwcVZPT2xzeUVrOEM3VTVTbGhSRVdwMHI1blh6YTZpbmJTT2o5SFNHR2RVek92d3RMYlJJdEtFNWhRbzBCR1JoMDVfQXNxNHJMdmFkbmdDajBEekl0QmxoVzQzb1NHaHZ3ejl5RFc4QdIBtgFBVV95cUxOZmlkTzV0dlB4SDJmNnZROUdvZG9RQ2I3SUdUdkZYaTdhSENPbm9BMjZiaXA1TG02d3RpU1hxZWpFQlhUdEpISkluZEp5QlNiR2RkNHVXa3Z1dUZoQm1QTjZwaTZnR1NzTXV5aFVvSUpyOTY3cnhsNFJpYnM5by1zTkJjM0FCOFdMUkliRExlRS1OYVMzdDJnQno3WUVlaGF4SjVCVEpxUTRXSzA3MFY5M0Z4eThRdw?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "f2c2fef3efa5",
+        "title": "Japan Approves Record 66.3 Trillion Yen Defence Budget, Cites China as Greatest Threat",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFFSM1FqbGZteWR4bVBURWloNWdxZTFRSTdndl9uamdrOXVyaFVCWm5ja2M1SU1jRXFmQTdEelo0Q3VlX1VqZU9Vc3o2eEZwZC1wTWI4d2RCX25qeW1GQXlQbDdVb2VSV01RRS1UZk02T3NKNTRwZ2xOUWl2dF9zRm5GYi02Y1doTWQ1M0lrWFZhc3pSTHVvRzZBeHNqdWNJbjZHXzRCdkJaWGR3YUcxOGJweDRqSWVj?oc=5",
+        "source": "Legit.ng",
+        "type": "news",
+        "published": "2026-12-19T16:47:59.000Z",
+        "summary": "",
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "budgets"
+        ],
+        "sources": 2,
+        "also": [
+          {
+            "source": "www.mojkraj.hr",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmFUTWp1NFE4Q0FxcTNOWGl5MFFkSnNyam9lVzJFSFVtVEtuZ2pvdlNObTYxd1BPdjk1U3JwN3VpSVNQY1FFeTdxN1o2NTVmQUx2bkVrU0NOaTR6ZzhYdDVfWVVldVRNZ3ZGUkx6TXdRSE5rcTJzR0hFYUN6WjdHQ1ZBZFFrRUtuUkJvZlA1M0RJMTA?oc=5"
+          }
+        ]
+      }
+    ],
+    "mideast": [
+      {
+        "id": "3fab644a194b",
+        "title": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUtiN3JvMmdPemMzOHE1SFFhaElkZnNPTUpaM1ltTzJZa2JOWVVUQ0E2dDJhX3Joak9rMm1VMjhZbnZEUFQ3M2ZlU1kyRnl1UDQ5VVh6RTNNN3BMeXc3emxDb3VnZTUwbXA0T09FQjNWUXhIdV80dC16VFdVWjRzZzRIMjlId1NXQ19XSFNRTmRVdl8tQk01TGZZbUFnVm93SGNwYVZLLVVFRmlhaFVVMWpnb1o?oc=5",
+        "source": "AP",
+        "type": "wire",
+        "published": "2026-12-18T16:40:00.000Z",
+        "summary": "",
+        "regions": [
+          "mideast"
+        ],
+        "topics": [
+          "conflict",
+          "army"
+        ],
+        "sources": 27,
+        "also": [
+          {
+            "source": "Middle East Eye",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZTVpcS1FSVExalhSNC1hZDhUOHpOR2dzTHJIVGhRSnRjcVJsZmxRWHZfZUp4OEZ3NEZkTHZDU0k1eUtjQm56QjYtWE9HS0s4S0dWdzhDNDExQ2oxYTN3SF90TmthZ0tEVTNfeWdYLWhNY2FON09rVkZfbHdRQkZaUWdWQXZxbW0zV05WNUpwSDRQVXE2R3NBeWtEcjFnT0JnVndXR3hWc0VzVjNJWHZiY3F3TFVMakZWb0E?oc=5"
+          },
+          {
+            "source": "Ottumwa Courier",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNenI5Q0pHM2FhZU5TVWJLWUNiM196bmpUQl9uN1ZGYmlTRUZibFUxQTV1S1V1UWdEVXltSk1hbFo4ZGdTMll2WUhGbDhFRXdJS0Y5eWNzSTlWejlkOTN4dmg1QV90cS01Ry1TenZ6eDZ5VnBvaVNGZU85OWpYbm83UERfal9NNFFvYmpXLWM3MEozY2ZiN2FUczRUQVVMQ1RjSk9aMEhBbW82eUtCdDB5WGtpdG93d3VGeVJIelhpRG1QaUptcjlnM1BKUmJJdHJYazk0LWY5YU4xMkF3elBlZUF1MkhNNWp0M3h1TGVoNktma3QtSlY1dTBvVml6eHhU?oc=5"
+          },
+          {
+            "source": "Palestineherald.com",
+            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeXhfaEJZMWp4RGdTdk5fQ3RPWHlnWG9EX1A1SGhfanQyOTRMWFJnLTY3Z3AyM1lIWWV0eExvVTh2bjctWTFaNDlRdWtKX1ZXb2ZXV3VETXBmSDNDbkg1YUwyOFBCMXh0d1lyb2Rsdmx5WnNOWHBvRTAtdFIyWmpuSGwzSXdxQzJfUVYyZnpsRldmTzlPUlQ2ZlRQZWc1c2RsdGo3QTJYTzFkZXJUWW5OTXA0LURhMmczdmZ3U2gzMVlQV2tpZGRpUUYzR1E4el9RYkRrcTJVdWFKdllzNzJsc3pZWGlIVDVSRlVRN0RKVFpkbERa?oc=5"
+          },
+          {
+            "source": "couriernews.com",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYzd3dkd1bkV0d2Y2YWhPWExGcVBWTnJWdzVJNWY3N1l3TnFvMlRJeW95MkJRUGNDd0EzX19TS2tZRXdQdDU0d2VCOWJJa0p0WmRHNm5BM0RfeHRqdnU0QXRBVHRQZXZLdHpGMG5IdUN1WHdhWVJyYlNVYjVjeVpRdkVCUjZpYnNZbWhHN01LcTJ0SXVqdEV5bUI5R3FGRHpINEZ5N3FheGJ4WnFqNy1qVG9VSVBKUjAxWXVyQkhDUzVJSmJUTVI1Z3ZKcV9TdmFQN1hfZ2VrZ1RMejlGVF9TblEzcnFWbzJ4cnNiZDhvblhLenJFc1E?oc=5"
+          },
+          {
+            "source": "The Batesville Daily Guard",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeDRqNFBZdWF2NWdyRWJCZGdJNHMwUmFrM1N5bWhjZF9QR2IzNlhGZm9pc0k3c2htZlZMZy1PYXczelVMUXdEVl9qYy02d0lZaGxKVHFRUWhxdGhFV2pFM0F6aHpyZzRrVlhEbVU2d2tVR0NWajJITEZja3lvWHZfUlBreGJJdmFLdmNKbFMxTUg1RW1vUnJKWWNsS1N5N0twc2RpRFNBc3Y5U0ExUTF1ZnNyTGc2YUQ3QWFiT3NsdlZwd29TSjFEVWg3NnFGdXV1czJHSkl6aG5RRzREcjlHbHVwaUk0dTRhR003QmJuUTFlWldRLUE?oc=5"
+          },
+          {
+            "source": "The Seattle Times",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXJrODhYaVFEaDFtZmQ2QmxyVkZYWC04UUlUeFVHSmFOWGluWVpUSTM4dFNOUUUyT3BKckhJYnNoVFQ3cnZPYnZXaGNTRDBYeWhDZ2ZRM0pwa2RpbXNZNmFLX2FyRnZmWHNfT2N2SlJsMkNCLTR4Q2lSUTQ5N2lucUxjOTZyUUFSNG1mWkpUcUwxWUR6T095MFJFS29zMWd3M1ZJY1V2Ukx3cjFMcktaOTVCRk1hOVFvNlk2TkJXMXZSMEJZb19CbA?oc=5"
+          },
+          {
+            "source": "The Herald Journal",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNajdzSF94ZHhJTGVKQVNqTGxhY0lxZE9UV3JQblFmZk5QN0dUeXpGUERBalY4cnF1YjBkQVpGQjlxdkgyX1BzYWhtMzJHSVZQS1FhX0FpbnVRcGktVzVhYWJhLVk5dVQyNXdiVXFCTDNIZnJHYUhwSmo4NW1ldnNtT1RLYURfTFVVUml6TDhkYXR6YkNOeDBMSUJSZ251b3hsUjR2MTNrRmMzUlpNTS1wdHFXVXZyYkMwSkJGRllnUUNuX3lvNnJvamRsRktnaUgyMGxZazZhcVNLRGctT3VJLWs1M0otVVNNaTZpbG1zdw?oc=5"
+          },
+          {
+            "source": "ASHARQ AL-AWSAT English",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JMXNlTmlFOWVybHFSNXhGaVJTeXRPRWlXLUo1djNNMkl1czJqZHVkcVhSb1lHMEtCSkF6X1B6cU52ajd5UDFjNFBGYXBoOHE1UUFtNWhxc2NKWXJNY0p1ektsVnFHaEtQMTNHams5dDJ5dF9CZFZVTV9UWl9jUQ?oc=5"
+          },
+          {
+            "source": "The Killeen Daily Herald",
+            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbGVRbWpqck45QTVuRXQ4dkszemtpcnp6elhmUDhvZFVzX2tXX3p3eEczdWxBUUpwTDI4b2hMcEF3SjNjSHVoVm9jOXQyNjFIdmFjR3U0YW5scUVMNUVZaTZaYjJ0NmxsT0JFdWtuZG93UmtKS0N1SUpYVmx4dWdINU5INmJEOHlfSm42TF9FaVk4WlFpLXhoVzM0VlF0MGVwMnFyTG1fTWZzY0tmYU16andRQnRYMUJlN24zU1lud3NmdEhHNWtjcXdUeFBXYVJGNnRjZW1TakV1Z21NOHZPU3BhYkNYRk41?oc=5"
+          },
+          {
+            "source": "NewsCord",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNcm5BSjQySGttTXZJdndCQkw3aDdYNzhXbXlzTldDM19FMERwTVhxT2NiTGtoTnlEdDVtd05VYXhzamRLVWtmdUVFMEsxRGhKckNxTFc2ZWdVNzB6dW81YTU1bzcyalpWdWQ5UEdIeHFGTkpxUTRGNmtHOExZTlk?oc=5"
+          },
+          {
+            "source": "Audacy",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQTh6ZWdKLXJ1XzlfUVdkbTJmMmF0LXctRlNwRGZ1VnMwLVR5Vkw0TDlENXI4SXBJaVpmR0pYeFRmeExia0gwbGhrNDhwd0xTMlBMSmhPNVhzME5HTHhsNUU1elNjbm9yZEd1LWUzaFkteWotWTJ3eFN0X3Ntd2hybUlteXd3VFEx?oc=5"
+          },
+          {
+            "source": "Bozeman Daily Chronicle",
+            "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYlNiQ0NZU2V1REJrdFlWNUkxOGtIRkVtdWxSUXUwTGlvNE9wU3cwTG5iSUJKMmx2VV9uN0VjUlhmOFZPZDBvRlhReEw1NGk3Yjg1ZUhDQndTbUJrNC1SU0hMa0ktUndMdWVFazdUU2t4V3RBbG9mME1uUkRFV2lyRWh5LVg0dlhOTUVSaWx6OF9SVkZJSFhaQTJFQ3VRLWtWaktMOGp2MUZoYzVlalZ4MV9DVHU5S05Eblp1a2NaRHd1b2x5MEpxOS1haHJCazFQcFlXUVJSTlpfMFRudC1sOXlIYWRLQml3MzVhZU8xRXUyY3c2dTNqODlTS291UWptbHZ3?oc=5"
+          },
+          {
+            "source": "Khaleej Times",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblFDaDRGUUJrZkEwQ3VHMDFaMlFkV185RVNNM1ZFZXFaNF92Yk02bWhmc0JMY0pYdE9hR1dYYk4tc1N4NHJEYlI5eExybk00UlRWWFVLeUpTRHJaN0w0NlFfWjg3RFR0eXNBUXhMSnRCeWFpc3ZrNjdsb3d4dU41blc5ajh4MG9SMVpLQ1Rma3p0RjRjREEtWdIBoAFBVV95cUxOakN4dG9PdlZkNWg5TEw3WEx6cDkxMDRMc01aX2hGaC1fcEFqX2tQcDJBWUZkS0ZMQ2RsckNyREExNTVmcWFSbGtPMDNyVkdIVFMtSW92TTJhQlBxbVpOMWpwdUpQTzRlNWlIbmVRUXpuRGdHZzRIS3ZqUzBPVndyNm9sdXBqSU43ZFl2N1NSYXpVYjhaOGgxaERYR3NZS2xO?oc=5"
+          },
+          {
+            "source": "Arab News",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQnZrUXRqd3RLcHhHc0NuSGR1NExlTEhoZTM0VklBVi1QVmxDMHZrdVpWOUdiOFVIOEI5T3VJUElEZ3BHY3hsTmpfeHZDdTVCdzFwX051dzBiOUhWSDNfZ1VadU1zcWNBUExLekM0VVhsM3IyWDJETXZDUkdKOEVQNVNsTnpHcnRyQ05sYTBR?oc=5"
+          },
+          {
+            "source": "Post Register",
+            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRnFLal9Gd19oTWQ0ckg3LWxSQ0p4SDRoYlV2ZTNyd09KN1hVNm10T2tjazltdWpoWHh1YnFmUFl5MFZ0ZVpPOTdISzQtTWNiVkp2R3d6RklLcjl6MzUteGdqOUdiaUxsTU5zeGlFaTEyS0x5aE44alh3bGpxYjFxbkd5SWVzSWhMVjBUaF8zandubUowLV9zXzVZQk1mVE9tRDdtZGdnbVVvU1I4X09FNGxqVTlvYzFIQzJCVENOaklUQkttMS10aUNUWmU3M3VYZEIteVRtVWpfVTh5SkJiajVhOURaV25BNzFLYTJoWko?oc=5"
+          },
+          {
+            "source": "Goshen News",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOY2ZfQ0NZVWlEWDdQZlQ1M3ZrNUotRnR2VTBfR0dQaHVSVHNSbVRhXzBQdms3MDdwdnBmeEJRSGZaM0VhajJwMlhBN1MyeHo1NURvckNNZFljZ2lLdWxYWG1xN05RdXZpYUtwWTUxdHg1RERBNndMRWFWenM5ODBkdHNMRlpzNkhJRF9hUHY2YWlPeFlya3dpaHZZQnBaVUxvYjNzMUR2ZWdSNGZEUThwb09vQjFmTlVYTTc3bXh3NDhKeGFURHY2LUF4anJUR3Nxd0FrdWZ0dE9XZ3NILVNqeDczRjZmYS0xcnRrNE5EWlhOdDdfZ25pczl6S1F4MEtFSExrSThn?oc=5"
+          },
+          {
+            "source": "Herald Bulletin",
+            "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcjl2Nm5yaVNjMkhXbllmZURNX3N6ak1iay01VVF2djN5czlTZTlJQXAxQlJYVlV1dFJaeHlqblBRN3RvSHlJQUdvOWVEeFhXSVFYVmc5anQ0TXBRbFZ3enNGRUpBSGk0RUhTS0pzYWRuUV93d1QwczAwTzhTcGk4cHRUb1k1VG8xd0Q2dldDZE53WnlLYW9LQU5pSXJOZGI0WFFvZWdSVV9IdlJ5cE80TlVGTWwtc1c4eWxVWHRJdklLR3owT3VGbWVxcWk5bmgwR1MtMVpTU3ZPSUxJNjQtNkgtYmFJT2xHQWNGajJya2NvbWNma19neTNCeGNFdDQ?oc=5"
+          },
+          {
+            "source": "WTOP News",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLVM2U3d1NmdUZGNBOXk2YUpvZDdXVG9tdHNqYnUyM0toWVN3ZkEtS0VocjNUdWF2Z2NOMnlON2o2dENDaVFjWVg0ZlJNRFZFT1NReERoT2Z2MDI1NllYNTBIR3d3X2FTY2N1Z2pYSHcwc1AybUhQUmpucFJEZlk1ZzhsN01MWjNSdUlqVjRmQzlXMV90QU12ZW1RNXVUODlqdHdvLVRtR0JwSWJFa3ZiSzlkNjRuM21qYmRBVk1FV1hLa0U?oc=5"
+          },
+          {
+            "source": "Clinton Herald",
+            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNVJBSDZvWHJNbkR4WFdXbWdrNFpGYmJsZWI5SEpyNHZDQW1NZnFEeW9HWkVaUm5IaWpKVnh4QzFnNlNPUW1XYjhnb3piM0thSVlyYk85UHBJeEpJQkhJbHZWUVZFZEdPM0ZKbm91NkVXNXlkWDlqenNTc1BHaFlSUThMS2hoblBLZjZDZWJYM05hM0VZeUc5Mk5UNmtQd2lFYTVEOW16SzRya1R0Q29IR19HSDlpdmc0akJxbHM2aS1pQmRtQWtpbGNHQm85bmlIM1hvLXBaaDJreGZCYk5jZTVTaVVldGhXWXBMMGozT0VaTG9YRG9Oenhfc0w2dFZETU9MM3QtZTdFZw?oc=5"
+          },
+          {
+            "source": "Eagle-Tribune",
+            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWlowaHlIeFEzai1OMG54V1VmTXlZaE5qS2xJYzNyNEx6VnJEYV9kMHJLeTdmRWdRMTZEbkVyQ3dGaDJYQXlnaWtVYXFDbHdjd0ZBVDQwMDJJY29FTXY5WWJpRmRPRi1XTEE5UUxEejF5M09rbGF3cmN0Y0JTY2dZblhna21VLXhWM3dSSzRtazdUMUlTQ2JuRGZXREc4WUd4cEJpWl9mQTNZdGtyZmVDMXRBWXhwdUt4c014QklyUERTOGpZaG1KRTR4VXV0LTV4aGJEaEgxQ1NCVE1la3lGTmlkOFRvdFY1cjVuNm1hWVFzZDJHSXZCYQ?oc=5"
+          },
+          {
+            "source": "KXAN Austin",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUTZlTlRvUUpxc19vRVl5SEJRb1R3N0piYmNlemd6VzNzb2FoMkZiamZpcFJQMm4tNElFakdreWswVVhiOTBVY2FtanNuZm1pVC1uVk9fRnBBQ3R4LS1HWnQxT3RfSkNTcm1CcTFaaTJiSWQzeXpja3V0WUNidF9IczlUYU85ODJaOHBjWGE4SERfclZ1Tm02d0hNUzdXOXVrT0FfVnNJaGo5SFdmbUc5VjlpV2poNFZsU0lMU2tNLXN1a2NUbG1seHR3ZTFhYm_SAdQBQVVfeXFMUGZGNF9LNGZLeVlnZWpCRHB6WXdkUjBySTJabVBFd0JfMHBCM29NZjRyc1lXOW1XRWd1NlMzUjJlbGhNU1NMNnZnX3gwcy0tOWVXWV84OXdQeHpuRHZMN3NsdmZRaXpaVHQ5RC01TzZOdnYydFVvZG1nNnNGb3RmZjNZcDEwQWNISG43YkJyQm9YbGIxQ25hdTh2MUhJdVNSbGZHT3hselVSMks5NE0xWkxWVHdHbFRuMmtXVDNpbjU1V2ZISGpGc3NXM1dNaVlxR0NMaG4?oc=5"
+          },
+          {
+            "source": "Daily American Republic",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmJlRmpWMVVPaVNJX2xBVmt6ZzhXMEtFM0x1TGFNSm1QalRvRWUwMV9ySkFMSlJPOFdvc1hXT2tnaU82Mi1ITWg5eGdoQk9wdlJKeC03Xy0wdzdJX2tBSVp3SlE3YlNxNm53eGgyWTVsVnJXU1lERnEyZjhGcTMtZkhITzI0dGF4d3JJOHBzcHR2NUtaUUhDcnN2WjhPNXZoWU5GaEtoMS1rejdXQUFWQ2JwS0tCdTZWdGlZdnpyejZ4RFFrSHJyZ2RB?oc=5"
+          },
+          {
+            "source": "thecanadianpressnews.ca",
+            "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU0dXeG1UNzRDdEdxeHEtZ2o5Z2lQb1ZBaWhrc1JfLUxxVWNsQW90X0xmNV8xSkpPOWVJMmItWHpRbGdwNkZhYm1obUJCYzNVVEhSeUVQR0t3a2VmM2VQclZtS0xVT1lxRGdveFF5Zzk4aEYtVHJsbEJ6Qi1CWW9rNUNhcUJUX1V4cnZBMk0xMEJrVUpTZmMwVEM5YnVyTlhHYVVzdldSZl9GdWt3enlOOTZ4WnpQTWVPa0Y3cEx4Rjg2di01WGxzSEg1ZllLUVZ4aGpMcGZiMFZGQTc4NklrWHN3cnE0M3F5QXFTQUlhc2RtbXlaTnNwNlRR?oc=5"
+          },
+          {
+            "source": "hngnews.com",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWllZbV9NTkhxblpYOWYtcTZMR1lrVzBOSEgzN2pPWG5ydU1vdElMVko4cXpYOGRaTC1oaVdxYVFRY3dEekhRb3I1TzVDT1NSR2ZGdjh4bXdBSEowcm9DRWg1VFNMbEh2LVdfNkdQTTZTd2VCNkNTb0VGcWpiLWFpRzZacTBMRXJ5MmZOYl9rSm1UdlR6d18yTHlCOTEtamF4YjIydlJ1QzN5OHc2SDhXVkhSTHdPeTVPX0pZNHVaU0FVNjI3ZFFOcXJ6RWczNnRYSjA5Q0tWcWRBMlV3b1dKaFE4cjFYWFh2cnAzeXNyZw?oc=5"
+          },
+          {
+            "source": "Daily Sitka Sentinel",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX3ZXQjhrUEJyWWh1bXFIVU12djZRR1NkS09xcnZzN1FvdEUybFhLY25UbjhYbi00UnBPWkVZLXFITElVR2lmbkcyMmgwSTcxVVQtblpoUUtDRnk2RUJBZ21zQl9hT3pDTWQ3SHZiemJIUUpQQnUySXFMaXQxY3NRVDVpR3F3ZW1Mc1ZfVW8xa1Jtdm9qTTdyanp0MXAtdDBEelRnWWhfYVhaQmtoclBnVURRSXBNTmFTdHhoOGtxTkdFU1U1dUhOT290VGRRUTQ?oc=5"
+          },
+          {
+            "source": "Bay to Bay News",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeng4eko3cjJYVFlQeTM0SWVGVmxDUTkzQkhicEgyY2E4bGNySF9xZVRiWjAyWnVERHZ5SEdvNEdWT1E3ZndUc3I3QnhNWlpTUlBhdFJPUGhXeU9iZlBKVHF5UXRxZk5MZUJrZ1cxTHNybGVvamxqdzFVZF9VMmZYRjhBVTRNWkp5Um9zclhpX0FtejFHYmhsUExpTWhlN3czTVJjVHJpUmhfVEo1TXU4T2ZYV3B2RTJ5WUQwQzNBSzhuMjFoUHV0X2xB?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "7f796ba09664",
+        "title": "Israeli strikes kill 3 in Gaza as army reinforces troops in West Bank, and other Mideast news",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUZKaUsxSno2U2t1WkJaOXFneUhCSlRUVzhGUERDZldHd3JZdHJCRkFvb1l5ZkNBc25mZUVhdEN1aWtidnZ4dF92UVQydzB3QXZUVGFIc05rc09Xb1NocGs0REMyOWNvaGZGdnl1TXp4ZklScEVZMUtBMXZuckNIT1JkNWtOTTlia2dHQUZocDUzdHk0ZkJJRHBWN2RoaHFfYWpCUld3UHVkamNPcVhDeUZBRWkzajAzejRTNE53UFh4UHpXLXgtdVpfRUxqZ2c?oc=5",
+        "source": "KSAT",
+        "type": "news",
+        "published": "2026-12-19T09:01:26.000Z",
+        "summary": "",
+        "regions": [
+          "mideast"
+        ],
+        "topics": [
+          "army",
+          "conflict"
+        ],
+        "sources": 14,
+        "also": [
+          {
+            "source": "Ottumwa Courier",
+            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVEpJc3hmRnI2bTVXeFJtc09RcW9qWkw1TndzVkF6ckVsZU1lbUxwOThPYUNpMTlscm1DOVJPOE9qeEp0b0Q1SDEwLVJZd2V4TV93eWxsdWFEMjBHU3ZDeU00MzZJaFQtYUlOZDlGeHIzZVhnQ25tLUgtWHk0SzZybV9yZmFtRDJrWmhTZW56c2M4WW1EdUtib21qMlhtNU1vVWkyMi10OThadXNuNHR2TzgxQW54RDQ5cmVaU3dkdkh6a3VlM2FDYXF1bGJ5cHZRSzVuMGFOdmJhRTJCUjNZOEZVNmVwOTByOUUxRW4ySmZOVGIwbkVFbVAzMjlMVnNLUmVGWDBnWTl2Slk?oc=5"
+          },
+          {
+            "source": "U.S. News & World Report",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ0tCRjFhU2d2U3hUcko1U1hYRFNGMGExdVN0RER2RzFUNU9Ya0VUTXY5SlIwdzRFSDAyNV93VWo4Z19WRml3XzFac1IwdC1Kc1cwWGF6QnZoLUJXZE5UeThFUDZXNVpMQmZja0hJY01WWTIxTm1ZN0JnTHJpTzJ4Tm82MEtPMjMyVTlfNmxMX3VxMk0xOEl6NFVpcS1LeENBYVQ3Zk1rd016RG9vQ3d5d2dTTXQ4ekV4cmJOMWVIS2YtTzMwcGFmd3R1WnNHSWw3TmpJLTdiRmVWdWI1?oc=5"
+          },
+          {
+            "source": "Henry Herald",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVUpyMTFYYnd4X3FIY3lxUmt5WGI3aXJyMzhpZUJDYjFISHRVOXdYMjVwdWNHVHZxcHhZclhMVk1qZjhENk1YTjJVcXB1NVdvTm9DU25TU0R6QnZBWFpnZDhtLWZWaEdZWnFIWHhsbF9MVHl5ZVAzRnBQSkg0dXltTnlOUWhuWllQdEpIRU5SaW54R29WazJFX0p2bVZDT0RZMmQtWGh2ZVBkcXgxLU9SakFXalBDd2FkSXNnSEY4cDd2Y0dKUFRrendrZnpuWkxXbEstUlkxSWh5SlZuLU5QbDBCN015YWFsb1RZZ19PbE1nckZEWnNhX0lyUQ?oc=5"
+          },
+          {
+            "source": "KFOR",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnByUzZxci1jZXJ6eVl5cWRCelRha1RqNTBKQzVBUV9aSngtcGJRY1ZNSEViZEFydmU2OW5QXzdJRkV4UkxZZmhPZzRkVzRuLXdOM0RSZTJBNGxfSlROaHplNkxnN0hDSW16NVI1YzhxMFllOG9RYWwzSkF4VUUyMGhWQkFGNUlUQ2FGRy1qV0R6TDVyZkYtMjQzdlAzbk1OemNQaWNGUU1rNjlaOC1wODNrT29qOXBYYW1fWFRxLWtueWNoTUhQQ2JB0gHPAUFVX3lxTE1CVFZydE8xd2k3MGt5UVh3dEE2ejRhT1lUUVR6eWxkWFJ1M0tkWWVyWlMzSExNNnkyMkJ1X2ZZNUszU0p6U2hmWHU4WENzem1vUHFxVzJ3ell0ZldpUU9MS0JTSEc5TWRNNUlNRndYOVlyd2tkZ2VSM0JMTmhsVDF3NHNkZWgwS0JBc0Y0RG9BQzlqSGJ5QjczOE12eWJpck9YdHJUMzN6a1dTSjNlNy1XY1g5djlRUDNXNlVOYnVOdjBpeDhDb0ItbVNhNlZPQQ?oc=5"
+          },
+          {
+            "source": "Audacy",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1V5eHJubmsyT0ViMzUzU3NtT1ZINVpJZG9wZmptaFZURHV6NFhlOHlEeGRQVjdQRjZCYjNvbER0ZGlJTkxMSTNGVm00SzRvMG9jd21kejJZNF9GX18yZFVYbXN2RGtaTUd6RFYtR3ZzbjlaTlRCNHl5QmxDTDcya3BnZw?oc=5"
+          },
+          {
+            "source": "thetimestribune.com",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWDFCVVI3emJUeDhWLWVjU1pETUs3XzNNaE9MOHdNcDBfTGhybTlDQl9QWmpISG03ZDU3RUoyaFpXM2F2Vk1tLTlualFtZy0xZTdSczNleDdHNnR0dVdLelQxdTJ1cFBIUkdrUmhYN094U25UdmxJdThKZUxZS29aLVZMaDBCQUZCVjYyamRTYUgxdUlXd3hybk5lYjdaUEltak55MW1ZUnY1eDY1ZENDdnNsRldwaW9PTjRuQUZ3YnduR2xydFZyOENsM1B2YU85bk1UUlNfeTE0RUo1S1N5VXEwcE1YTXd6am0tWTJMVHAtY09JdDFLYllFd25yUmRvY0FfUUs1dnAtelVM?oc=5"
+          },
+          {
+            "source": "Idaho State Journal",
+            "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSFJDeDhZYkRCc2xNeEliZVc4VFBsVC1yRkh0YTY2b3VhVEplUWlVQmJlYXVlQ0NaRk5POW85R3RqX1cwakN5dVlmV0VycEx2OWVSaGlGVTd4anh0Wm5SZVRFU0RtQWxoWFBMVFB5WE5ONUZBb00xTGlRMG5tbzhVUF9XOGlLbmNMVmpyUGh0Zjh4eElwT0xoV21vQlAxSVhFRExBcFN6UmlYS2VHSkhpcFV6UlM4WmUxNHV4R0xyUFp1N3lZMXFBMWdWY1lKTDdfN0NzYm5GZDdvb3d6aFNHMVpOUnNEZkptYURIV2k5RUVPZ0dyNHZidF9Jc0NlcGFNaUFUaTF0Zw?oc=5"
+          },
+          {
+            "source": "Oskaloosa Herald",
+            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWUozRi1heDl2dXk1cjRNcV9vcGpJTlBrRFJPZkRLS052OWxLVmhaMGlzVFZnWFFOQk12VjVndThNR2xsZEYzcmR5QUNyM1FNVDdpcF9qdk1LbjM0QklJa3NfNC1HajU2RlVsSEhfRWI3cjY0RUtsbU9Vd015TlFpRjFzbkFJYms5UXkzaFVwUUM3VTM1OW1CYjdwSE0wQVN2WFNMN0VxRThIdWlNN1FyN1JJNkFkNHoyNWR3Q3FWVTJhczF3S1U3Nm1xTWVzM2xWM1lCVzNncVp1NVduV2lIMGcxUmYxcHRnZ2pwZnpxOHdTbTk3ekN6ZUt2WkVmcExLMGdHeA?oc=5"
+          },
+          {
+            "source": "The Herald Journal",
+            "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbkZpMTNxUFNfNGY2OWNFZWQ4Sk9PcThneWptS294alRxZ1RPNFlQOEZ6V1VBeE5COUhRSjdlRS0tZDJwSWtCR29GUWhJdU5YaFZ0ZjdmVmZPeUEwdUtyRDVRY0VZd1NLMGZ2SWVwdWtWS1J2b1NGNHNNMnFJVzdWNXFxS1Rhb1BYeVZKempLR1FLYy0tWEFIVXNrUnhXcTZpMUl6bTJlYWdMTHJRQWNIQW5xUUQ5dTRzbExFVHZzU1FQWGZoRlVqTi1Qd0RzaGdWMVZaTTdjank3eGNQSk9FQzB2bEt2TzlzcW52cGVkY1VwZjF6Y3dDaERn?oc=5"
+          },
+          {
+            "source": "The Journal Gazette",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeV9fUnNDRzVndWFKcU1vUE1CSk9DYXdBRmJxVmNSSmtGSEJXWS00XzRBeW5hbnVIRHFobVVOeGhSb2FKRUV5Rmx6aTJhQVllRE1JZmp2blV5UnA3S1Q2TmtLQm5vb1V6c29WNGxQdHdrRG02RlJCaXhPYnVYbUduelNWb2VJd3BQd0dmWm9uTUc2NGM5OXpCWUJRN1ZfWFYwZUY4YkliWDBXS2hPSlFXUVE4UzQ5dFRsU29WMDlLUkpGT19UN0p5MnpTajZQOFRRd2VicVAyVTk1MWROVUdMWGl4VzY5dw?oc=5"
+          },
+          {
+            "source": "WPLG Local 10",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeEZnc2pZdF9jQ211R0hzY1RDbnZSczc4Qkp1dmhQYkRhNk9PdzZWNUdLWDdOY2NTZC1YX1JMbVhZYkxXRjBMZk1yckhWYnJEeUJCZ2JJN2J5ZVZPYkR3Q1JwN296SlUzWDJvcWJId0RCdTU3YzZwdjRld0V4WTR2OUVKc1l4aGllUm1JLXA4Q0QtdjZLRkVibVBhUDRvV2JEREotdmY3X0NBc3N3NWxYU2RaNVFkWm1acENGNUFlWXpmZUpYaUJxN1NFcktmb3FZUXpxN25n?oc=5"
+          },
+          {
+            "source": "thedailystar.com",
+            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYk5pNHJZOEhNdnhqZHRhMnJTVUxpcnFlZTFydk5QYVNrNk5wM0FTTDdFdmR6US1jclRVb0lEdGt5WkRtN0dEM09WU1lTUGduQS1DX1pZd3Y3UGRqUHlYTk5fdWpNZ3I3S0FxbnFRWVhKUUl1VDFwTkZrbXljeHlEaWV5QklMOHhfUWFoU2pqdXlvRTBjRDFYeE96c0xIR2kzVDNKajBwNE9KUFh3Q0pFY1ZaRXBYb2pobGFmSWx0LTN6dEJ4WXItYXVuUzlPQmUxd1ZmSGxOU1NTU3lJNnJ0eVRSVl9nT2RhSEtQTThxUGVLT0VENW1KNGlKcnV3Vkx5WlE?oc=5"
+          },
+          {
+            "source": "El Dorado News-Times",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3lfMWxIX25MSld0dUJLRXI3VlZ2M3R0TUMtNTlNXy1wNlh5TEF2Sks4UUNXYk1jdHhwOEtvNU0ybFhLanUwZWljd3RlWTgyYng2dlotclVHcGFzZkxNUFRZLWVzZDNIRFhLc2ptU2VSY1ZFdVdydmM5ZW5ZZldNSWNnLWZmMElRQ1QxQTB2eHgyVzVRcUcwaUVpQ0o?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "b29e49cba66e",
+        "title": "Houthis threaten Red Sea ports after Saudi strikes",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2FQYmpOOGtnUThvdDZxY214NDhiTS05UWNBQTJxeXZxc1NUcW92d2JmMjRETDVXN2J4WS1VeHc2bWFfdlJfakM2aTFZd0stdmFVNHpuazZsZGlNR25aelo5UndsTzVTbUw3NW83eFpCaXN5UmJINWw1TXdwQ1NMYzBZQUxWczZVV2UxMjJLU24zWjBDMFh2SGt2SnFJa0o2VGRCYw?oc=5",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "type": "news",
+        "published": "2026-12-19T19:28:03.000Z",
+        "summary": "",
+        "regions": [
+          "mideast"
+        ],
+        "topics": [
+          "conflict",
+          "missiles"
+        ],
+        "sources": 13,
+        "also": [
+          {
+            "source": "A News",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXpNM1dvY1UwbDl3MEpsVnRmdFpPS3VkN09iTXBSaVNrWVhKZFV0Umt1N2FKY3Y5Qy01LVJ2SW1ET3ZRY0R0QmlCQ1NmaG9PMko1R2RzZEhvZDRFanNtTG1JX0ozTzdFV3lpbEZBRFFpZ3BlMjVoMDZJeGdHRnNoMVRnbnN2bV9jLWRtSEFUOVJvUUxxdEt3ODJHWXQyOGYyemNyeWZmZWJpaU8xSkdCd9IBtgFBVV95cUxNc3JxVEFjblZSU042d0Q1NWh3QjZZbEdzZ1RRRjQwQWNYMjdtRU1rNGhudWxVR0NwcEdVOFRrYkJWSF9CdUl1Wnl6YmNMNkFvVnB6SjlUMjlaQ2lCOHpSOXpHVlJXZFRDZkJMdy1la3N5MDNFWVZ4aDRwZTJQS1ZxLVpRWFhJTWJNTDl3WkJfN1ROSThKNUNXWFBLRXUxNEJXQ2hvU2ZPVnlhZ2JweUx0cmdzNHAxQQ?oc=5"
+          },
+          {
+            "source": "Geo News",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMGVIaHpmanZpSXF4VGR6N2YyNllERlI4SE0yM2VlZ0p6dlkwdjdsZ1VFZjJlbkowTS13SUNtY1NpdWZuRFRkTDJyakpZNGRlTjVYU0FoQjRYT1FobVdCeXRNSE9lWldhZWFSMUVlSUVjeURqdnY1NGZKQlNNVExWQzJYaS1RTmxhRElEQTB2QUpTUThjVE1HTldkU3lyRkd1aG9rY3Rn?oc=5"
+          },
+          {
+            "source": "Middle East Eye",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ29qYmpDQklOSVhEV0JhczhsV0UwMTJjSHZuVjhCcEtGVkwxTzRHOHR6X2ktVmZoWnI5YXBEOU5KWUN4dE52VG1GM1Q4Y3hnMF91UEhEUWFiWS1jdHNCWGxTUlBTRmE2V255RXdYWGtRNDdJNTRCbzgzTTlWSzhtdGU0MGpQSXlydHEwWWs4N3JfR3Y4bmNvSEJKV0ctUjJ4LThvMks5WktFRjFQR2F3eVVYTUEtdnJyUUxHU3kwekE?oc=5"
+          },
+          {
+            "source": "CGTN",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObGM0UWJiSjJ2Y0N5MjFxZnZNYW9OU1doeGxmdk10ODBaTWdNOGYyaTRTRU9yenlPWXdVZjVvM1pCSVllcXhlV3JOSmxVdklDWTBEaEJhTEtzaGxPelJXcHotdUR0SkNLWDY2Ympjb3pjRWxYTlJGZWFiRWk4RmZEbHBJbWNZVlVTM3BPUmdQaVdaUWtidnZCaHlXZ3ZGSXV1dFR3MmNGYTdnVUtVTVl0ckFpVmR1c0lkRGdiWk5pdw?oc=5"
+          },
+          {
+            "source": "Iran International",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UaUVvejI1c1BjY2JkT2ZucUw4akJtdXU0YkpCMFBtWW94Qk50OUctV0p6R1hkQmo0ZFlBbUhGdl9STGpvUS1vc0ZDNE81NVBXcFE?oc=5"
+          },
+          {
+            "source": "US Muslims",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFp1cFFLM1h5TTZucGZYQkFuWEFqTG91WmNYT3pWZ3RUZlNxX0Z1NTdjU0w4WXdLTExqYzdQd2JRSHB6eXZYNHZycVl6X1c5aGdxeVBiMlZxdnlMb3VJT1BuX1M5VmRtTndpc2pXNkRURkFoRGhBZU43U0dlOFJrTXZvQmo5R1RRbXJpVWVJaWNxWDl6LXBFMW5oM2N3Rm5OcC1FV2FVRmhucFXSAbsBQVVfeXFMTWZZNUtsT2ZYUXJ1SWpfSVVyR1BscXZBdFpZNG9QTzBYR1RXMzM0X0VKOEtUbThVcF9BbmV0WmZGUDdkd2JOaXFIeDF6WERZZFFpN2djeVJQTGc1ajhXNlkxSFdwcWx0a1ZxMU11VUhiNDd1eUVKQXc2REdrSHR2NWtUN3pVWHJ0bzJYWVRtaEJWNzZSVFloTFNmLTRZYWtsd2RhQUE1ZnhucXZzcWxfRnRtbWZiYlFaNmRVaw?oc=5"
+          },
+          {
+            "source": "Telangana Today",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2Y3WnpMLVNSQjJBZ2ExRExEQkMyMkVKSnJOaWVRX19sZkt0bUJVYlc1U1FZUTRTOUJHdkU1Q3RtWU96WDNPNVZXWG04ZEdDZndIM09NLTNHS1E2QkJqMU1YVExYZlBYdFlCbGRxcGtYN1k0RVE1eXdVZGZmZzVjNzZLQWhjd0ttR3U1d0FOQmNlSnNaMWNHNmNYdnZKSUVJOXdpbVVuVC1BVXJ4UE5lbg?oc=5"
+          },
+          {
+            "source": "جريدة القدس",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcF9McWN4OEdSTkpFZ2pKc1NHSHFRNUUzNUgxbkdFRFRJVEpmaHlma2xlSmM3S2U3RUhSTFVOdW9GUERONGFOWFNqNGlNZWVraHdBVEVRSlF2TzgyTXZsLVBIWDB2akhra09Wb0kySDJMX0dQQUJGSGh1TlJnY0k4TXcxdDBfczhDaHEyeFUxdFliRWp6M0RudlJueW5PVEtCRVlWRDFjcm1KRG9rc1E?oc=5"
+          },
+          {
+            "source": "Yeni Safak English",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQm55QXVQT3BSQ09WRGxjT2lTMzAxVEtWWnY0QWxwMU42WWlTa3VUTkV0ZVF2a0dEUmtvSDNUQVVfZTc4b3RBSEhRNkxGSzJ2LXlja3V5YnlEdVVHb3ZyeVctNFFGbHE0MjNTbW1qaG54Xy11MENEczNaTTh6NmtyajJMbUdhMk9fdS1yek16VWphWFpBeTdZUzZUSW1ySGhiRmc?oc=5"
+          },
+          {
+            "source": "巴士的報",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONE1pcjExNDRsaGFtOTNpSWtWVmNQTUQ5cVc1MzJtc1pZb0xsYm1wWmVLS1ZzTWdEdTlibmFBX1Zzel9oVVFQS0xmemFRNjdXNF9uMFdoSzBIM29qa3U5TU05bGhNdzk4NTZ2Vm43Sk85Z2xObHF4Mng0UVROVHVBOFN0WlJMS2x0c0hLOV9XWnNNcWZPTGF3WFBtaG93X20tWGxYU2RMeThJdHZFTkpvT0hlbkJwbjc0MXkwYkhYcDR4YTVFbFRjNGRYZExndGtLeGpVZTF3?oc=5"
+          },
+          {
+            "source": "MorungExpress",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONVV5S2g2YkdCZUJtNVQxdExyZlZ2eXgxd2pHT3JTeHZmdnJzTUZGSkxZYk9HRjVJZ0tyZU9tNnhTcUJNQmM4U1c1MjJ5RjFDcmxmMlAxbGFKWnd0ZnU5b0ZMazZCZVp3cnNZT0JCM1BLT253YkRtUm80aEd3WHVJX3ptUXBQVHZPa2hYU1JKdlBCZFhVTElqekZWOEU3aThXWHJWWHEyYVB2R2I2enJqOHUyRWJyYmZF?oc=5"
+          },
+          {
+            "source": "Goa Chronicle",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWm1WZmFKd1haZk9JNFdzOFIwREtNa2VnYm02Q2ZNdHRhb2c3Q2JZdWFaNXFJWFhMSDExRV9mVnBlVktQdzBPU2tkLWd3T2s3VE5HamhJTlE2UzdRZTdHR3dOdkRVNFhWb05RdWdsSGFyZWxkVWlEcG5WZ2RyMjdINGVWUFFCMlpEWFJwYU10aWdSNlNwcVFXR25WOA?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "645c520c3da2",
+        "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQnZUYXlHdTctak12QWRSMEoyR3l1UVFjNlF3TlRpSlZMUjlTbDVMVmEtcDFLVmpqb0pkNXpTWmJaTHNCQnZLaGF4NnZWc25kN3FGSXJDMTNYUExRQkd0NG16MzJUcWJwVWk0NEdoaVRxNTZUWXctc2RJWXFWcDY5bzZ5NnNlZ2JNWmJHU05ScksxWXowOTQyRFJvTklIYklhS24wR3o5N0JXVEE?oc=5",
+        "source": "Arab News",
+        "type": "news",
+        "published": "2026-12-19T15:04:14.000Z",
+        "summary": "",
+        "regions": [
+          "mideast"
+        ],
+        "topics": [
+          "procurement",
+          "conflict"
+        ],
+        "sources": 10,
+        "also": [
+          {
+            "source": "联合早报",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlY0VGxvTzBIRTUyVzhSM2pEalBzcTVnbWxjR3NVSVVUVnZCZE9rZTVwVGF3ZzFac1RqVG1zRGVyaTBucEEzdHBTdEVXbUs3QjMyTW1NaUlIa25fcDZZWGUyQVZlcVhKWEdzcWxrSVRLWHlRaVFCbG02MmtnRTR2OHh6UzJsc2RaOU9OUUVobTRlZnVPYmlPX3dYSzM1OXB6Zy1qby1Vb005UmpUbjg0MzRjUDZvY3M?oc=5"
+          },
+          {
+            "source": "The New Arab",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNm1jb0stRThBdWFaeDRJR0x6SEdsV3M3QjRqNHJ4LVVvcG0zMTlxVU8xVE5tblJubVpDLUxkUU5LSTdFMHA3ZmNuQTEzUm03d1J4ZzB3cENtdXlCVVRYbXc5VzgyVTZtVjd0dE9TQnNQZnhyV2p1MFZxWDRzSUdTYzVfX0ZGZF9xQnBWMtIBkgFBVV95cUxOcjBWM3U0WHNLLXpFdmVJTDhJNmE4QmJVRmpYME5aWVBuVWE2S0xuY0k1TVZPVWZiODVwNmNNVDhTMjZnOVpmc2NiY2FtaXY2bjcxRGV1WXVpX19TWVZsRjBSV1JQSjVGVWQtNmpiVTZ4NWg3MWsyOGxDaUVYaU9MSGRHTE56TTlnQ3ZYQXJYLTMzdw?oc=5"
+          },
+          {
+            "source": "The Australian",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdHpDLTlUUnZfNkctTHVrMkVKXzhYWVlkRU81d2N2ZWZuTWZhRlNKWEQ1dlA4dm1GMlAycjBDSEtOY21WbDhSV0gzWDhUTHhwWmpjSWhnSFdvRWx4aDl6MFdkV1pwZUh5YlVMLTRoVDJpVWJqOEJCS0ptZmpnRTlLaXNMYmlmVEF4Wl9YT1gwcVRWU1gwX2VDOC1JVzhTcUdBZnQ1eS05OXA0RVVVX0JFN0s0VTd1OU5lS1dyYkEyZ2tCb3hwYnk0RWJ3YTJKcFA2cWprYWtVNzR5Skd6cm5XMEUxWXQ0Nm1tYVA3dg?oc=5"
+          },
+          {
+            "source": "Japan Today",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3BIME1FT0VlVkh4d3BOdW4yTklXUGhDM01tdWRfY1F2TU5wcTNzYUVkdG9wV1h6NWxoRWNLYTEtOFdlVGRyQUh5eUY2SUxSVGpraGZFNTQwVHRjMF9Qc3JUZFpyem81QXhRUG5GNFdtUHVWcWRGYW04YmRkc1F1VkVZTVNzcnR1eGtnYnFwMVhJaExESFUwUlpfbjFEQURJSV9SN1hZMTg1dw?oc=5"
+          },
+          {
+            "source": "NewsCord",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NLXdIelpFVEg1U2hlTm5DVGg3Vl9YbHZ2bHktLU5LbGFZbGExWTlSMnZ3UGdyVHJwemV0Nl9uQzREOWY5QTY2RUdKS1pnT3ppYmFabHZ5d3lxa09JdVJkQlVEWGRRRjczUmtoRV83YTlRX0QtdldrZmoxbmdyWDQ?oc=5"
+          },
+          {
+            "source": "Bangkok Post",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0VYVVBBMlBBekFLMzJ2YVVVYnFybW1iZUQ3NjZtV3RMajBlR2FjTGd5cEFMT25RZVQzU00tUTQ4eWoyVFh5azFSbWZoVmJtV2pFMDZoMzhQenloVFh6R0piMlR3Rm1xelI0X0M3UThkZ0lnTlF4aEVqaXhFS3htS0VUVEJSS0NNWTZWUUFmMk14MjhZOTNyMkN4Wl9TLVBzbjAyLThjZw?oc=5"
+          },
+          {
+            "source": "The New Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYUhUdTZqT1ZDbGFwWWNjQ0V5eUREc2Voa21aNllLaVZpSVc5UHJjR2dBRHlCZFQwOG9uc0FnNjdYMjJnWHY2dmU2Q096WGt1ZFhIZ21YT1otX3VxMkJxclg2djhJcUJDMWItWWotNXktUE9GeTFfVDI4cUYtaEtOZ3hkUVRyUGg2bHkxQ0J0MDlRRDlDd2NnUDBKWFVDblpFOERMZ3hQbDNHV3V1RU9LdUR4cUozZ29Lc0VBYzE0M0lMd25tTkh5dm9mOUU0bC1tbXEtM2NB0gHjAUFVX3lxTFAwdDd2bTNmZ1FMMkpfUWQ5eWUyTHpCdWdoMWdfbHBqNmFCMHBiT081a01sMFZQSDRQeFpQZk9iTHZ2X3BSSmd2NVVhTGwzRlJwRWs5MlZzZEpka09mdElFS0QwRXJsOG9zT0xLM2JLMjBXV18zTHBFdkFmSGNGV3VXVGdVTF9HYndkRVpDM3ByZE94ZU9ocnE1Tml3QV9Ba09zLXZsa2MwU2k3U0xINGVzRGRfZ3V1WjBpaHRpY3JjRDBmeGQwbXotc3ZvM0o2U0xwMHdlRDhvMndRQXN6SlNHRVJj?oc=5"
+          },
+          {
+            "source": "The Straits Times",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcVByVjV5X1NfQ3VlOGNtUnpLNjhUVG8tVVR3OFI4VFJDNlZwR0NfTjBObFJrMGs1UlR2MjVTVHBLYkhPSjhFaDlfbjdLbDluYnFvX2ZVemtsRnJBRVlEWjZjN284d0syMVVDaXpPcTBRN2x0eUh2UHNpZ1FMVGhiSDRJWXc1M0FqS2FSTGxtN3F6RGF1elQ1azB0Nm5XdXBrZHpLWF9sRGEyREpqMWZtZDlueklVc2tIRmtHR195Y0N5Rk1IVGFkZjVvUHhTVHM1aTF6UGtWQktXVmVhMHdpUml3TjFtdTRNV051NA?oc=5"
+          },
+          {
+            "source": "Gulf News",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZjBCdTUtWGtpZVYydWlQaTNQSzBramkxSkM5WGJDeHN4QVM3LVVUNC1TWGxhZGphMzFMRmdQVjVtd3FNbE84U1g0QWVJU09Gb2VfelZXR0U3R2dKUldtenlVaUtOV3lUMzNLLU9WRnN6NXJQTjYxV2dkUDFfYnZuX1lQZFBGMjN6Z1V1b0tIWnpuWnNnd2Y3cjRtenl5U2RZLXFRMF9sR0tHWlllaFEtekxDUVVSb1A5SFBYMUlNalZyUjk0LWo2Wk5YbGnSAd8BQVVfeXFMT1RJSzEyZzJndWRDLVgzMWlMeWdybG9XOUZPXzV2RnY4T21YNW5NRGtTbGtMTjBRamhGd3F4UUJxaV9zSFhFLWd4Q0NGOWNxbU1fcW1LdmEtUVo3NDRHY241eUV6bEw3QkFCR2dBUXdMZFBhd1l0a0RicjJIVnBuVktfOFRGd2Vnc3hlNTA4ZVFnY1ZZb2VvME11dU1PNWdFWmFneVVFbWlUM1pNcDE4a3NVZEJWcElLdVpOYVNONTVtR2NjVnlYWHJtODhIMFhYLURjZG9LTExPbDlTLXlDWQ?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "1f3a666ab744",
+        "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+        "source": "Reuters",
+        "type": "wire",
+        "published": "2026-12-19T19:52:00.000Z",
+        "summary": "",
+        "regions": [
+          "mideast"
+        ],
+        "topics": [],
+        "sources": 7,
+        "also": [
+          {
+            "source": "Latest news from Azerbaijan",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSktaRnhiczNHWWlwSFo4X3dueVhkN3VLR1c5cVJqZDhsQ0RWQVdtTGNsZjFaUFUxZkxoTERXU1VybWNWblI2bVVBRGpJRlBSanl4TGRhUXkxUzBHenpWUFVPTmhHRnIyeUdmVi1KRGZ3SnJfWjQ4V3dXcWZXWmFiVFpBT1hDZDQzY3VUYUdn?oc=5"
+          },
+          {
+            "source": "AOL.com",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWFdTZHhyaWRKQllBSEtNbmVXTEx3bkIzcXB2WXZXSVVZNlNxcG96eVRJT25OS1BwanRLTElBMzB5clg4TkNobjc3SS1OSGM3QnFkQWJ6Y2NmSElJeVNiNVQ1bDEtc0h3MFJYNjEyLW9OVVVQcTZxUmt3UEZvQXRYdXBvY0xudw?oc=5"
+          },
+          {
+            "source": "The Straits Times",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM25oRzFkMnVDTFRVOWxnNFBubTBJX2xLWXluZVl4T0RuYm4yaVRnM2dCVEVBcUtGNm4zMXYzaUVHZTVHaXZSUmdBcFlLTEZiU1ZuMm9fT25nZHBYNHFhdDhzekZNSF9oWUNhQ21wbHZnaVREYVhVR044dW1fdlMwdzBYczVQX0J5RGdxLXRaUUhZeF9hcGtzTTlQSXdMUnUyMGpNYnJUZ0lKUQ?oc=5"
+          },
+          {
+            "source": "Yahoo News Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVljSW5OYlkyRTZlWW5HdWNHUnpZYVJnalk5bGNFS3loT3VNeVBZWnpCeFFhV3ZXSXlIYTBtVTdVWUlqaW9zRXBaZnJqTDg4ZEJ4aGlteHdPMjJjU3ViV1BUeWZRazU2RmZxTUxETjBzdDRtU0JTMHNLUmhMelhnVm93?oc=5"
+          },
+          {
+            "source": "Biloxi Sun Herald",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTSlM2ei1tODl0LWVnVUtpdWRIVEttQmJ0aktYbkV6amhmS2RUaEQyaEZCdjRsVldRUC1wOWJVMk9WR3UxdjhiQngzaERQcHNpMHJQM1FkMnN1b2oxb0pHSGJ0d0pFRmRDNjFyZ2pDTXlqN3ZYMHRROWhoTQ?oc=5"
+          },
+          {
+            "source": "gCaptain",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjNxeXJseWZOM0xTLTYtNDBITGJYNU1MSmVNN3ZzZU9TYUxWN2pnYWhrR1ZjSll5OGpReEs2enlraFZXYnVLSFZHdlJ3dmtRU3FTanhSZVNoekhIYkw2a3BOajhkZEpWNEhzODZvRE9CLUNUZUI5S19fQ2R0YjJDS19FeGZTWlIw?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "3e3b1309c46e",
+        "title": "Hamas accuses Israel PM Gadi Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajhNVkZjZEh4X2xndl9IbUNNTV9ha014SHJXQjB0U01YdE1DV2RDWURkYjFoZERnRnNVelZ3NU4zck84UHBPcWNvUFE1MXg1WnY5ZmsyeDZlU0hRRVI2ZDlEQmR6dnU4UG5KYmg3aEFXU0lBZy0weUdSYTRrN3BrWkpiZHp2MUxJYUxzUnA4MElyRzZPeVU0RXdZYUFCMVdJU1ZCRjZTS24xejd5d3lreC1XV09hQkVGR2Y5b21udExUZw?oc=5",
+        "source": "The Straits Times",
+        "type": "news",
+        "published": "2026-12-19T13:29:41.000Z",
+        "summary": "",
+        "regions": [
+          "mideast"
+        ],
+        "topics": [
+          "conflict"
+        ],
+        "sources": 7,
+        "also": [
+          {
+            "source": "Free Malaysia Today",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlc4NEU4RjlwSjJJbGtxVTBfMndLMU9mMXY5Z1BqdWc5bVVmMWwwTDh1ZkZFa09CbEtqMkdSWGVCY1dfbndnZDNKT01OdUJacjdrbmNQSzNBRVctbTFJVmJPcWQ4SjdXekl5YWwxSnZnbXNtNVpQeHlFVUNndDlVT2IzeUF0eF9FZHZYRTVEemxqM2luZ2k1eFJiVjNzazd3T3hNeVc3eVQ4WlRhS1UxanQxMmxQUTJpeXprOG5ldw?oc=5"
+          },
+          {
+            "source": "RFI",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmF5YVpFOGpFY254bGs2a3JOenlFcGFXUkhWQWtsUms3VEFBRFBkTG9PWkRRUjFrVlpyRmpsNFdZbEtIZTZBTWlwcGZubWo5Nlp1NWdfQkl6V2pmS0xCTXNBVkVjbDZyRDBBRmFNOVk3eTNxek1vaXMxR3ZmNHFYSlVuRThNUGdLaWdOOXVDUGIyV0Z5MmtrVThsc0x1NmExbUsxR0RyTjhhVlNMYkFvSzZB?oc=5"
+          },
+          {
+            "source": "Al Arabiya English",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3V1UHI2dmlrX3ZvQnlDVnRiYk0zX3NWeDJiQWhnR2NWSndkRXhzaGh6QndONXhoaTVIMDIzZlBfd0dyZHdGd2RhUGw5WVV2aUtCdWtsV0NmdFVSU2dTdjdlR1hWLWJGazlNMGhGcVBmNGkwQk85bHlrYmxuSmRONnU1XzVaRUcydWZ3dnVUZms4U29yVS00UTZZUVNGaGwtRnhfLW1CYTRmbGRKNUdwRl9ETTc0SWxJYVpVZtIBwgFBVV95cUxPNVpmNmdXb2JGdkJ6bVZNaGpEazVnSHVfSFZ5V1VVSFFtMl9aNjlCd1JTYnR5N3ozLVdxc0twQ1JVSVcxcXVETG8wb1cxVFhjeDZDS0Npd0JuemZnVW8xdXRTSE5CVVlOaUxpRksyanBuWFJzZU1yeFRUaEl1SGdPMVNwMjhOdTRUNnN5eE1aanQ5c3U4aXQwNDlhUnNnalduZms5Y1JSSklTeTc4NU9zeUU0ZTV6bmZiN21FaGJPZlBSZw?oc=5"
+          },
+          {
+            "source": "France 24",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcFhxckRiSUpUcUNzWUJXRTVYWVJxREc4TDFFbFJ1U2xnZGphMDM0RUswb29LU2NqTmp4TzVUVFMxcTJ6LWtaRUlJb3lvZl9tbk0yRjJaZTl1amgwX1RvSDRIaFJLZmlIdFR4Y3JuQkxveTdZZHpwVU9HbE9tUzJmbzRyd05HUnZVSmJfb0lpOWlXYldDbldzak1GZUZQN3c3R080TkRQdU5sRDJ5VWZPdTFnUm1JU1VzMnlYTg?oc=5"
+          },
+          {
+            "source": "RTE.ie",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SdHJxQjhjRzIxaHhsOXZtT0I5bS05UDJHclZBSDlqUVcxRWRPRVJ4TGtqU3NHX2JudU4xV1MwcUZ1MjIwbnd1UFU1alo2SFVPOG1mclc2dkpwbmU3YkwyWUF3RHN1QWNCanFBMnhIaVBieG9s?oc=5"
+          },
+          {
+            "source": "New Age BD",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUMtNnd2bUZtZEtTVS1zTzZVc0lsNERPeHBIRDFGYWpQVDJUcjVacWRLTXZmUnQtWWliOGEtX2h5LTZXRG45bjFwZEljVC1vV0pONUpOWDI4SGtFOTM4a2ZtWDc3MlExblk0MHREQXB0enBseWJQenk4anJEd0t3bmd1RlhWR2dTSVpCVmxubW01NDNCTFFISlg5eHQwaGRNeElDRA?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  "procurement": [
+    {
+      "id": "645c520c3da2",
+      "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQnZUYXlHdTctak12QWRSMEoyR3l1UVFjNlF3TlRpSlZMUjlTbDVMVmEtcDFLVmpqb0pkNXpTWmJaTHNCQnZLaGF4NnZWc25kN3FGSXJDMTNYUExRQkd0NG16MzJUcWJwVWk0NEdoaVRxNTZUWXctc2RJWXFWcDY5bzZ5NnNlZ2JNWmJHU05ScksxWXowOTQyRFJvTklIYklhS24wR3o5N0JXVEE?oc=5",
+      "source": "Arab News",
+      "type": "news",
+      "published": "2026-12-19T15:04:14.000Z",
+      "summary": "",
+      "regions": [
+        "mideast"
+      ],
+      "topics": [
+        "procurement",
+        "conflict"
+      ],
+      "sources": 10,
+      "also": [
+        {
+          "source": "联合早报",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlY0VGxvTzBIRTUyVzhSM2pEalBzcTVnbWxjR3NVSVVUVnZCZE9rZTVwVGF3ZzFac1RqVG1zRGVyaTBucEEzdHBTdEVXbUs3QjMyTW1NaUlIa25fcDZZWGUyQVZlcVhKWEdzcWxrSVRLWHlRaVFCbG02MmtnRTR2OHh6UzJsc2RaOU9OUUVobTRlZnVPYmlPX3dYSzM1OXB6Zy1qby1Vb005UmpUbjg0MzRjUDZvY3M?oc=5"
+        },
+        {
+          "source": "The New Arab",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNm1jb0stRThBdWFaeDRJR0x6SEdsV3M3QjRqNHJ4LVVvcG0zMTlxVU8xVE5tblJubVpDLUxkUU5LSTdFMHA3ZmNuQTEzUm03d1J4ZzB3cENtdXlCVVRYbXc5VzgyVTZtVjd0dE9TQnNQZnhyV2p1MFZxWDRzSUdTYzVfX0ZGZF9xQnBWMtIBkgFBVV95cUxOcjBWM3U0WHNLLXpFdmVJTDhJNmE4QmJVRmpYME5aWVBuVWE2S0xuY0k1TVZPVWZiODVwNmNNVDhTMjZnOVpmc2NiY2FtaXY2bjcxRGV1WXVpX19TWVZsRjBSV1JQSjVGVWQtNmpiVTZ4NWg3MWsyOGxDaUVYaU9MSGRHTE56TTlnQ3ZYQXJYLTMzdw?oc=5"
+        },
+        {
+          "source": "The Australian",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdHpDLTlUUnZfNkctTHVrMkVKXzhYWVlkRU81d2N2ZWZuTWZhRlNKWEQ1dlA4dm1GMlAycjBDSEtOY21WbDhSV0gzWDhUTHhwWmpjSWhnSFdvRWx4aDl6MFdkV1pwZUh5YlVMLTRoVDJpVWJqOEJCS0ptZmpnRTlLaXNMYmlmVEF4Wl9YT1gwcVRWU1gwX2VDOC1JVzhTcUdBZnQ1eS05OXA0RVVVX0JFN0s0VTd1OU5lS1dyYkEyZ2tCb3hwYnk0RWJ3YTJKcFA2cWprYWtVNzR5Skd6cm5XMEUxWXQ0Nm1tYVA3dg?oc=5"
+        },
+        {
+          "source": "Japan Today",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3BIME1FT0VlVkh4d3BOdW4yTklXUGhDM01tdWRfY1F2TU5wcTNzYUVkdG9wV1h6NWxoRWNLYTEtOFdlVGRyQUh5eUY2SUxSVGpraGZFNTQwVHRjMF9Qc3JUZFpyem81QXhRUG5GNFdtUHVWcWRGYW04YmRkc1F1VkVZTVNzcnR1eGtnYnFwMVhJaExESFUwUlpfbjFEQURJSV9SN1hZMTg1dw?oc=5"
+        },
+        {
+          "source": "NewsCord",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NLXdIelpFVEg1U2hlTm5DVGg3Vl9YbHZ2bHktLU5LbGFZbGExWTlSMnZ3UGdyVHJwemV0Nl9uQzREOWY5QTY2RUdKS1pnT3ppYmFabHZ5d3lxa09JdVJkQlVEWGRRRjczUmtoRV83YTlRX0QtdldrZmoxbmdyWDQ?oc=5"
+        },
+        {
+          "source": "Bangkok Post",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0VYVVBBMlBBekFLMzJ2YVVVYnFybW1iZUQ3NjZtV3RMajBlR2FjTGd5cEFMT25RZVQzU00tUTQ4eWoyVFh5azFSbWZoVmJtV2pFMDZoMzhQenloVFh6R0piMlR3Rm1xelI0X0M3UThkZ0lnTlF4aEVqaXhFS3htS0VUVEJSS0NNWTZWUUFmMk14MjhZOTNyMkN4Wl9TLVBzbjAyLThjZw?oc=5"
+        },
+        {
+          "source": "The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYUhUdTZqT1ZDbGFwWWNjQ0V5eUREc2Voa21aNllLaVZpSVc5UHJjR2dBRHlCZFQwOG9uc0FnNjdYMjJnWHY2dmU2Q096WGt1ZFhIZ21YT1otX3VxMkJxclg2djhJcUJDMWItWWotNXktUE9GeTFfVDI4cUYtaEtOZ3hkUVRyUGg2bHkxQ0J0MDlRRDlDd2NnUDBKWFVDblpFOERMZ3hQbDNHV3V1RU9LdUR4cUozZ29Lc0VBYzE0M0lMd25tTkh5dm9mOUU0bC1tbXEtM2NB0gHjAUFVX3lxTFAwdDd2bTNmZ1FMMkpfUWQ5eWUyTHpCdWdoMWdfbHBqNmFCMHBiT081a01sMFZQSDRQeFpQZk9iTHZ2X3BSSmd2NVVhTGwzRlJwRWs5MlZzZEpka09mdElFS0QwRXJsOG9zT0xLM2JLMjBXV18zTHBFdkFmSGNGV3VXVGdVTF9HYndkRVpDM3ByZE94ZU9ocnE1Tml3QV9Ba09zLXZsa2MwU2k3U0xINGVzRGRfZ3V1WjBpaHRpY3JjRDBmeGQwbXotc3ZvM0o2U0xwMHdlRDhvMndRQXN6SlNHRVJj?oc=5"
+        },
+        {
+          "source": "The Straits Times",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcVByVjV5X1NfQ3VlOGNtUnpLNjhUVG8tVVR3OFI4VFJDNlZwR0NfTjBObFJrMGs1UlR2MjVTVHBLYkhPSjhFaDlfbjdLbDluYnFvX2ZVemtsRnJBRVlEWjZjN284d0syMVVDaXpPcTBRN2x0eUh2UHNpZ1FMVGhiSDRJWXc1M0FqS2FSTGxtN3F6RGF1elQ1azB0Nm5XdXBrZHpLWF9sRGEyREpqMWZtZDlueklVc2tIRmtHR195Y0N5Rk1IVGFkZjVvUHhTVHM1aTF6UGtWQktXVmVhMHdpUml3TjFtdTRNV051NA?oc=5"
+        },
+        {
+          "source": "Gulf News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZjBCdTUtWGtpZVYydWlQaTNQSzBramkxSkM5WGJDeHN4QVM3LVVUNC1TWGxhZGphMzFMRmdQVjVtd3FNbE84U1g0QWVJU09Gb2VfelZXR0U3R2dKUldtenlVaUtOV3lUMzNLLU9WRnN6NXJQTjYxV2dkUDFfYnZuX1lQZFBGMjN6Z1V1b0tIWnpuWnNnd2Y3cjRtenl5U2RZLXFRMF9sR0tHWlllaFEtekxDUVVSb1A5SFBYMUlNalZyUjk0LWo2Wk5YbGnSAd8BQVVfeXFMT1RJSzEyZzJndWRDLVgzMWlMeWdybG9XOUZPXzV2RnY4T21YNW5NRGtTbGtMTjBRamhGd3F4UUJxaV9zSFhFLWd4Q0NGOWNxbU1fcW1LdmEtUVo3NDRHY241eUV6bEw3QkFCR2dBUXdMZFBhd1l0a0RicjJIVnBuVktfOFRGd2Vnc3hlNTA4ZVFnY1ZZb2VvME11dU1PNWdFWmFneVVFbWlUM1pNcDE4a3NVZEJWcElLdVpOYVNONTVtR2NjVnlYWHJtODhIMFhYLURjZG9LTExPbDlTLXlDWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e675733cf7d7",
+      "title": "Indian Air Force to induct indigenous HTT-40 trainer aircraft 'Ankur' on December 22 | India News",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRTR3c2RoS0FBWW1yRURVM1hybV8xemZ3Um1SOE9lbXMzS3VrMHhza2VMTTZGMHl4ejhFUk94eUJHRWRwRlBUbW9WR1Vaek9Ia05wLXhTaWhhNzJCTWQ5QnAyNWJ2QzE5U1czY3ROczNTMVdkOTB6ZmcydkEzdjNobUNNSU5GbUltb2lpOGVjaGhtZGN0amM5eFpOVGdfTHBRaEVyUlVURXloMHUwcXJHdldlMnRYZ3lSVS1XZnNlUVNic295Q0MxUEVpRzYyMGxua2JuNkg0UDVveVdPSEHSAeMBQVVfeXFMUGlILU04a0M4ekxsN1Y4eHJMbVR6eFgyVlNqdGw4VWl5TXFSQklNMHlaYUVzYWhqWE5mXzkyamNsR2g1dkJyeWIwcjBsUzNhNFQxRjNCbVgzUTRKcnhNTkZEVkN5U3RZX1J5SWRaOXg1SE9SclZyb3ppd1QwSVVkNnlIdlo1bGh3STZRTThmTkdZOVZmbDVxdUpFSUYtRUtTTU1paFVQbzdYOGlJZ3lzcjVJYkpLN09pMXE5Y3pMLXRUaGllV25VRWRRTW1FVmx2X0xYZzZSbFFIYzJoUXRwaWZFMEE?oc=5",
+      "source": "Hindustan Times",
+      "type": "news",
+      "published": "2026-12-20T06:04:57.000Z",
+      "summary": "",
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "airforce",
+        "procurement"
+      ],
+      "sources": 7,
+      "also": [
+        {
+          "source": "ETV Bharat",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzhuOVM5SDBMaHNwOHhMcTlQMkw0anpmd19aMFR6OUNxem1rOGNkSUFYVDVXc2F3T09KY2dFbXFuVG05LTV6VkJyNjUxQ3A0TlB6QzZYOUNNWDdpTEd4T3NVVjg5TUowNE5JTGVmeDRCanhNRHhhczY3RGx2VUF1S1hWc3J3S19fV1BKNk9NRFNUVHpuYk5zMXJ6UEt6LXF6SHVzaWRDMHZUelNmVFJfVXcxaHAwTUluTWhDN1oyM3hTYnfSAcgBQVVfeXFMTVhpYV8zTllma1JMNW84QkZKNTB1ZmpRM3FYOWZzWkNSMjZEd0tkYVY4cFlsMDdjc0stSEdyZ0s1bllCOVFnd0J4ZDg4WUlvTklKbzBnOHNyekUycXJIVHpwSHFpYlppVGxNQ0NibmY3OEZ3ZC1WR0dmM2JhODZURU9rbFZvQWU3TWFnRmtLZEZtbGNaSWpkM0duOHhjaUhWczdYT2xaR2dNMlluUDJDUmNTanFzZUp5b3huNnBLZGx3d19iVERCbFg?oc=5"
+        },
+        {
+          "source": "India Sentinels",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWFENjlzWTF4MXdQdjZUWEY3ZTZUeXEwbncyeHBQM1NXREM0SDFpOGpjSXVpZXJ5M3NBVjF1V3NQNTYxc2N5eDVsaDViQk5KbjhSYUEwamJFNlR0TTJFci1DOGh6S2FSNV96em5kVjVOM1VTbDdTQVBvNFpxNmtEYU9NeWNTc2FRY0ptOFBhSE5VQTQxVU8tbkZ0WF96ZEJhckpXNmZDX2UtLU5sdE5ndUhRMUd0LWRRMFNESmNFUGlpSUhrZVlGNUJjczlNUFB2?oc=5"
+        },
+        {
+          "source": "DD News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0h3RzI1b1V3ZHVFMFRyMF9XazBNb00tQnpzR0tFV2g1NnAySWxrUURwSkRIWVVkeWZiTjN3cEMzQ0xCTlFRdERaWXlwS2hveVV3WGdfb1lROUdDUG5VQ1M1aEhONi1MdWNmTTVuNUNUcVZVM3ZRNHRZM1VQUDlON1dhNkdEdlhJMXh2amFpSkh1a1JzdTFiTWU5WTVwcE9KaTE0NXBGTzhDbkpG?oc=5"
+        },
+        {
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYTVvX1lBNEU0UE1Pc2lUSElMV2doNlRVdUZrYzNIWTd5aHdzREhBclRHZnY5cmdzVFZQRmczQmRmM0FXbnZ2eHYzeFZ0ZEtsNDdoWWJQMkhCb0pJSWhYWi1ERFpjd0NDTUpsNW10SDRxRFZRMVM0cmdtODNHS0tNMmxKWXBVMk5RU1NhcDdYX0ZOSTQ2REdmSUNwbmVMUjl1Wll4ZXBKZ051MkRWQTFwY29qNE0wVW5PdTA5TkNZVUdseVV5R3A1MDljMlowWjdsc0VlXzJYdmJYRkFhdWFYNE9tSmt4YXFBcXhhUWJqb2hiN3hRcXhXd9IB_gFBVV95cUxOdERQb3ZUUUN1RjMxX2dzNU5wSjRYSlV5NHNveFE3dVlCY3I0SzQyUWhsNzdjWUU0ZjJCcUpaNmQ0OTBZRlZObXNYTF92RHI0Y2NZRUhVdUg4UTBsOHd5SFNQQTFGYm9DVDdEZTFlc0cxSVRrTWlILW1vZ2phWmVxY2lOczJUaGJqQzZjUkpPWVNackYtVlRLZXFzNGV6UmlMU0hWT3o4Y1pHZ05XRVN6cDBfXzNwdURWNTV1eFQwRHRmMk5mUnBIS202SS1HOXhXWDdaQmVRZTNyUUdIcFR3ajlLZTFLcXJXQnY4WlBkMVUzb01CWUNPVlZ4NU90QQ?oc=5"
+        },
+        {
+          "source": "Dynamite News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWwxbWx4WkhwZG0wS1FfY3Z6dDZJWmgxTGVJUHVQTEpFTkxqanhMR1l4NDlDaXJVeXJyWWJQRDRxVjE5dlZUVTM2TmpSRDBhUERVV3lUSUtPS2lJM3lBOUNidDhtNThlOERBMnJuTkNxNkthX29HSGlZOGRLblNoUl9ldUZRN2dOZlZKZDlZSmdhTmJhWFJkakZqUmFvUDVEQWdieGNaempxZVZR0gGyAUFVX3lxTE1jV1haLWJaMk03d0c4REJwdkljeGx6bDBJZVlNb1p5SXg3dnNtdnkya3B2ZXN4SGlqYTA0Ty1IaUwyU05fWWFsdWR4VU52ZGhXQ1NqWmpPNzFCQ1VHV01aRzFiREk5Nmp5c3dQSHJnREpIamVOU1I4UE9VSlM2T2MzWEdfTU1iSW96emxndEN3ZzdiU1pzaERVaUpYSzFYYXRjMFJpckh6YVJCLXhBOXJKQWc?oc=5"
+        },
+        {
+          "source": "DD India",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSWJSck92QW5fc1lKSFhRelhGR2xYbWdZV0QwZlRTU3Frd1g3Wk03SVI1UE5QRkZQS0VVU21LTktCNGM1RWhyYUpTV3ZlTjY2S21Qc3ZvdHlTc2FXalUzekh2RnlQNzNYblF2ZXFjS1Y4d3lTS1Q5eVVyUEJ0aXluWVYzUDU1WEhSU2Z0Sm9OTDF6a09lVG93N2lsQkt2Nndrb0xPWkJFODdKcmRLaHFXQ1ZkYw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9b4013d43e79",
+      "title": "Indian Navy To Commission Indigenous Anti-Submarine Warfare Ship Amini And Diving Support Craft DSC A22 At Visakhapatnam Today",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTGlRM0Y2MjBvOHpGZDNKaVAtdFkyWjZiRUpmZEo0YWYwSFVXYUhyejB5OXV5UEZCV1NZSy1TMFJIQUxmYTdXYkoyalgya1dQRmoxc2NaV1BLaDA1NGVWcWktQzBQNUotanNSbUhodjc1QndNQm1USlV3eUtNMHpDVmdDLS03Q3hQdUxvMlI5NW51MUNjMTNmdVRFMXBBTUJEM0xpRTVyNDFxaVlhcWN5U2NiZmdWRDBHRWZic0ZFTHBZSTFBNlVXZmRKcFpoRzNaZ09zbEVPMFItM3FWbHhnLUowakY5a3Y2SWNONDdrRdIB_wFBVV95cUxNQXpjLUlQelI1TUl2U1gwM01HamVxcHZ2UzVBckRfME55SUF1OVpDRmlzeldub2VHeWdsazBEbFFGMWNRRnM0ZTBkcjF2YUFVQS1CX0Jzcko3Q2E1UWRMNVNiQ1V2RG1TaDZDdnNlUU0wc2k5ZkhLYU9Ic1RVTW0zSnM2TW1nel9lT2JWYVN1R2FWWDRQcjBZYW1oMnU1blh3UWotblNnbGtlNEFoZlNiR28wOGNVUkQ5Y3V4TTJBY3pVWHhWZmZKY1BLZDlFNFhKNWZKOWhvT1c4OEptVmw0TF9yR0RmNWNJQU9ZMlU3d3VicEtHTEdqelZjM3JIaHc?oc=5",
+      "source": "Swarajya",
+      "type": "news",
+      "published": "2026-12-18T03:59:37.000Z",
+      "summary": "",
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "navy",
+        "procurement"
+      ],
+      "sources": 5,
+      "also": [
+        {
+          "source": "ETV Bharat",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTG9uMkQ1Y1haUGhNeVZ3WjUtZ0Z1OEVRRjNqemNLVG8xRTFIQS1oajJaVkhzZkpjUlFDYzE5VHRvdzJtRnFaYkhnNG1jRjViUlVuWHZBRFVPcWFRZTlSQlN3Tjd5V3dPc1BBSkplcGI3UC1GbVZqSUZxOU9kVjNEQkhSRGotSDhDRWlRajg1T09Da05GS01ZN2psU0JFUWh6N0ppR3VwZFhKcHBqMTd2dNIBtgFBVV95cUxQVDJfYXJFeFNHYXFXb0FtbG9oYlBhOHZ4V05xVmtoN2NnVk5wRndxTGJPNWVDUW1LcnpEcVhsWjEyekIyX2NyVE8zWTd6S0luZVJJeXBySEtPT2ZjMkg5cnNfU1hkNmhsTmpYN1FZOTZ2Z3hEZWxMRFZDZEw1MTdvUmhvRnV2SmlMQjUtNEZ0a21TaDFhU25WOHoxWGM3YVRfN3pTNlloRE5YSXVkT1hMRkhFeTFxdw?oc=5"
+        },
+        {
+          "source": "ET Government",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNnNPZ0lsM2d6U2NYaE05SzROWlB0NlNoMWxoQXJJZGNKdWVMV3NKUG1feEhCcEJaNzA1M3JGU0g0SzFSQnA1VXBWeElLUEh0ZjJUak9RNDItUE8yWVNWVE5FUXBlSXNIMWw1aXZhUThteVJMVFdXNDZDRnZydG1adWdhMzhBN3NnZnlrY1RQMTEzN3dmN3RvbzQwdjhDRjNHeHhkM21oSnZMY1VmXzcxNk8ybUxCeUlqUjIyREsxOGx6NjI1M2g0eFNkd9IB0AFBVV95cUxPR1lSZTJHejVkS1Nnd1ZOc0J0X2dhbVZfNGg4MTFSWlVDd1Y4NTBZT3VVMG94bWMxQXRET1BzOVRYVEFaU093UGp5aEFmalVUd2hiXzQ4TnBmNnpNaUFkUTRPZVQ3WmF0VVJQekI4TWVmWVV1Nk5KaGpaekhnMzdqUTMyR25aZnhuSWJhWW9yaW5GS3FXR3FPZzljWjFudmlkUFpnWTJYc1otQnhTRzJTRzdJRmJDejBRQ1ZoamhTbHlhUGhjWWo4RDV2SHUyTGdC?oc=5"
+        },
+        {
+          "source": "ET Manufacturing",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcVhGTzc0ZGVTTGNwV3Q0T2JrelFaeDJqZkhQLXE1N25KRlhNa3A4VWh6Sk9pX2tlbHMyLUN4RnNvOFZRZ184ZzgxZUgwdGJrUGVYemhic1NqUS1TTjdZLThuYWdRR20wc2JISUU2RE00VHN1X05Kemwyc3RGc2cydzdra3FjYjFhb0JlNm5FcVF5LWY0a3p4Mzl3cG1PTUNlbVhQcUZyVEVveWhqZ0gwd1Q3bWJ6c1d5NGZwcmJuOEUwdWpDc3V1UjNDTnFWUmMzaHhNR1FyNVYyMjJp0gHiAUFVX3lxTE8xMmM2WU9SclQ0dzBTOFlIbkdMWGkyNk0xWXFPZnRRQmNTd3JHTjItdjN3Q3hwRzIwZU5TdUR2SXViT2FnU25YeHc5eEdPYzN3XzFsTGc2Z0MyM0E2WVNWX2FYRGZQd2EtQld4NVpRZDZmN1d3TkxIQmtCLTM4bjlIMm5RTGJLVVpHWTFPV3Y1OTA4NDFWZVdTaTE3dWlBZktlelRkTjlKb1hwcFJDVFFhRFdJb0wzb0NuTWtPMjdJQnE4WU9rVUt0Z19zaHEtQ0dBbnU1d2tjRjVYS0J3aWlOVlE?oc=5"
+        },
+        {
+          "source": "Defence Watch",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDlsN2NmNGowUHpiZnhaQnRQUVpmcGliSmNkMENDWkxCZWx0dHBaQUJmTmN2QXc5N2huckJkUGNyOHlLd24wczF4dXVUckVoTWJPVzVpdGhfblp5SW90YW5sb3BHeFAtUkU3M3MxUGFuZVdfN2s1VG9zaGZKQjV5RWJRRU9fRTJ0cnpEbk50TG16a0FsMkhLY1dzcnpuUzF2WGdZWkkxTjBEQWE4SzQ3UFhtMGhNTVhw0gHGAUFVX3lxTE0xejhtenZhSVZHX0NXc1p5NFd1eHRzazQwNE9WR1JQMEU0UU5DUll6amRfNkZpd3NINEt4ZllIcWpOOVJyMndrZ3p6cFNiY3VRdk9ZX1ZaM09HRlBZVlhZdnpOZkVpaU16WnRRZVlQME8yem1UMGxFY1hYbWFBUmdneTlmQTlCZTFiaWh5WDluUUNiSlZrVnNBUm1VT3FTMW9kbGNBMmY0cHNlVkoyLUdYUFpEZnZyMDMwVzVMcGtRclJsdFRydw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "009bef5771ae",
+      "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "source": "Reuters",
+      "type": "wire",
+      "published": "2026-12-20T08:14:52.000Z",
+      "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+      "regions": [
+        "mideast"
+      ],
+      "topics": [
+        "industry"
+      ],
+      "sources": 3,
+      "also": [
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
+        },
+        {
+          "source": "The Jerusalem Post",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xeU9nUWFBc052VGxWaXlualZHOFRjSEJ1TmVwbzZtWWZhaTJNSGxGVlJjd190R1dXVDVwMDJjQlRLSUZHUEZxbWRpbzZiLWxvMTBuTHA3N1g0NlRt?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "78d282d0a925",
+      "title": "IAF to induct indigenous HTT-40 'Ankur' trainer aircraft at Tambaram on December 22",
+      "link": "https://economictimes.indiatimes.com/news/defence/iaf-to-induct-indigenous-htt-40-ankur-trainer-aircraft-at-tambaram-on-december-22/articleshow/136889671.cms",
+      "source": "Economic Times",
+      "type": "news",
+      "published": "2026-12-20T04:54:57.000Z",
+      "summary": "The IAF is scheduled to induct indigenous HTT-40 Ankur trainer at Tambaram on December 22. Air Chief Marshal Ashutosh Dixit and Air Marshal S Shrinivas will attend the induction ceremony. The event will include displays by trainer aircraft and helicopters, featuring the Ankur trainer aircraft. Both officers will pilot…",
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "airforce",
+        "procurement",
+        "industry"
+      ],
+      "sources": 3,
+      "also": [
+        {
+          "source": "Swarajya",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMElQQlpoeTFRTFQ4REtRZnp2Q0U2U21zYm1VS3R5S0tMcFE1YVNGZHVLQWtZVzRvWnZNWTZRM1EzS25QOFBpM3ZNR3RLREdYVXVOTVhSY1oxdjdGOElVbnZpcG5wSlpST2doZm1scER3c21uM1pqb1Ixems0d2lzQy1IaXdsVGxPd1NTTEY5NE5vMzF0U2pIWFBTckh1OGU0YVFPRlRKdERieUhuZWRFamtlQXJETEJaSWJOTm5kdDFRZUnSAdMBQVVfeXFMTWdiMGl1czVENTBCUGozc1VaSHdqRFE3M0U2Y0FOOE9hT3M2STRaN2dVdlpxOENNYnVZWE1FbTdzWktHLWJibi1pQ01OREJXLUUwa1ZGVGhnV21rQ1VuZVIzeDlTV05LODA1S2paaWFmOEpxNmRURHoyS0FnSi03azc3dDJXVUFaX1RybEdrcXZWYVV0Z3U2aThveHhLNFFTQk15NUlMVDNyb3JzNEg5Yi1ybGkzS0pyMlNXRUZDNjZNSi11Y2pFMDZVa2NibEZSb3hITQ?oc=5"
+        },
+        {
+          "source": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYWF2Nk1OYm9LdFRmZXY0M2hjRWJUU2FQQ0lISkJaRERWXzUzOURnYmlxdTRVWHlYTXJteVdSbEF3eGtSUGMydHZ6VjRlWTVkSHBrZnRrcDNjVVhjSVI2OXRNbTl6X0VVOS1Sa3h4Zm42Y3BoQzhGSWVKdlpOUXd1XzFWeV9WVnhBRHBKZ2dTOUItQnNGcW9GOVJSUG0xNnk0ZHZvTmhaZENxRTlIcy1Pbkw0clJzWXVvVFZESllTbVV0aGJ5bWpreWRzY2JpanhrZ3cxLQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b44e6accc149",
+      "title": "US blacklists firm over Pakistan military ties",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMklPTnRoVHJVdEtqVzVXOGhIZnhIVjFpSGE0bVVPa21tMFZrREp6VzNHd2JDUHVGeTFUbVZDeFotbV95dHBsZTNneXBlUzh6VUluWkZZVFF5LWVPZWIxTmZGNHdBX0JSQ3dCNlo4b0ZiM21xTzNPLWtxT1JnMmREdmtKZXo4WEJzNzh3eW5IeFl6eDE0T1pV?oc=5",
+      "source": "The Hawk",
+      "type": "news",
+      "published": "2026-12-19T05:15:29.000Z",
+      "summary": "",
+      "regions": [
+        "pakafg"
+      ],
+      "topics": [
+        "industry"
+      ],
+      "sources": 3,
+      "also": [
+        {
+          "source": "Telangana Today",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LeG5mYzc5OXNmbTlXRl9nTjBVdlJ5RXNucF95TmRZSEc2LWNXa0xvUnJpRms1Zkd6R3NMbUZ4NkE3eUNkMnpTUDB5dTh4QWZrekVjYkZId2htVUpmM3hTWmlhdTVuOTk2RkllQ0pHMkRsUE9xNEFoY0IzYnVndw?oc=5"
+        },
+        {
+          "source": "Social News XYZ",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1VGVmNFSklKOVJ5emt1b0h4UEVTSEhVTE5pR2tnUmowZkc2MGUyNHBlMHVTTlg5ZGlwYms4VVh6N0tCbzd2endYNDFiWUpFUmFSay16RDRHM0ZRMWU4U2N2bGUxSEVEWThCb283bGM5V25DUWh5a2JpVWdObW9HMTVQUWV2YmVtSjlTS0pPcjZ1ajjSAZMBQVVfeXFMTm9VRlZjRUpJSjlSeXprdW9IeFBFU0hIVUxOaUdrZ1JqMGZHNjBlMjRwZTB1U05YOWRpcGJrOFVYejdLQm83dnp3WDQxYllKRVJhUmstekQ0RzNGUTFlOFNjdmxlMUhFRFk4Qm9vN2xjOVduQ1FoeWtiaVVnTm1vRzE1UFFldmJlbUo5U0tKT3I2dWo4?oc=5"
+        }
+      ]
+    }
+  ],
+  "newCompanies": [
+    {
+      "name": "Drogo Aerospace",
+      "firstStory": {
+        "title": "Indian Startup Drogo Aerospace Unveils Jet-Powered Astra FJ400",
+        "link": "https://idrw.org/drogo-aerospace-astra-fj400-jet-powered-uav/",
+        "source": "IDRW",
+        "published": "2026-12-20T06:00:49.000Z"
+      }
+    },
+    {
+      "name": "Mercor",
+      "firstStory": {
+        "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUGgydUtuSzBLbmpKRFlHbnNJelVfZVF6V0thRmNqX1lnNmpnS1dkN1h4WWtETW9UdUpNTU82YURzQ1NYRW5YU0pBbmZLM0cxaVotcEtTaEMtWnVRc1lqVk0xeTRSRE8xSmZmMWdITzBKV0FNRFVZc05VdHlwTlRiXzhxQUw4b3d1RE53cm1ZZWdYcFdydldfclN5QW4xOC1CdnlTc1Nvd095aWJzVG9RbnBYZXJ6ZkFoak5rNjVrN3p6RXRZbk50N3lGNXFFN3ZvN1BBc2I0cW5SMFpIS3FfRzRRX1RCS04zdlliMzByaDVfWTJpdjJB0gH3AUFVX3lxTE9QaDJ1S25LMEtuakpEWUduc0l6VV9lUXpXS2FGY2pfWWc2amdLV2Q3WHhZa0RNb1R1Sk1NTzZhRHNDU1hFblhTSkFuZkszRzFpWi1wS1NoQy1adVFzWWpWTTF5NFJETzFKZmYxZ0hPMEpXQU1EVVlzTlV0eXBOVGJfOHFBTDhvd3VETndybVllZ1hwV3J2V19yU3lBbjE4LUJ2eVNzU293T3lpYnNUb1FucFhlcnpmQWhqTms2NWs3enpFdFluTnQ3eUY1cUU3dm83UEFzYjRxblIwWkhLcV9HNFFfVEJLTjN2WWIzMHJoNV9ZMml2MkE?oc=5",
+        "source": "Economic Times",
+        "published": "2026-12-18T02:21:00.000Z"
+      }
+    }
+  ]
+}

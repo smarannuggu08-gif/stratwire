@@ -1,0 +1,651 @@
+{
+  "updated": "2026-12-26T19:36:03.624Z",
+  "companies": [
+    {
+      "id": "raphe-mphibr",
+      "mentions": 6,
+      "firstSeen": "2026-12-11T10:25:59.000Z",
+      "lastSeen": "2026-12-26T14:35:00.000Z",
+      "recent": [
+        {
+          "title": "Raphe mPhibr Studies Indigenous Fighter Ejection Seat Technology",
+          "link": "https://idrw.org/raphe-mphibr-indigenous-fighter-ejection-seat-technology/",
+          "source": "IDRW",
+          "published": "2026-12-26T14:35:00.000Z"
+        },
+        {
+          "title": "Raphe mPhibr Emerges as India’s First Defence-Tech Unicorn, Reaches $2.25 Billion Valuation.",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEVKTFBoWFlaRUpkY3VMM2lUb3JMcHZ0WUcxR2puU1BJWFRhUTJOVVRqOFR0bnZjWkUxX19KMTFaUURfSkdoNFlJZ2E5QnNrTU5WVk4wdDkxM1BycEtHS0J2Z0NqSG82NWoyMXN2YkdUNlduRE1pd3psc0ZtNVljdUE2MF9kYUQ1aTNmSFVMcDE1aEhNQXNsNjdVcm9mVTN5Q1c5SXZ0N3EwMFZ4ZlI5bG9Ma2R3dC1TeGxWUXhn?oc=5",
+          "source": "CXO Digitalpulse",
+          "published": "2026-12-14T07:49:15.000Z"
+        },
+        {
+          "title": "Raphe mPhibr Targets Early 2027 First Flight for MALE UAV",
+          "link": "https://idrw.org/raphe-mphibr-male-uav-first-flight-early-2027/",
+          "source": "IDRW",
+          "published": "2026-12-19T07:12:00.000Z"
+        },
+        {
+          "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5",
+          "source": "Instagram",
+          "published": "2026-12-12T11:27:02.000Z"
+        },
+        {
+          "title": "Raphe mPhibr Raises Rs 200 Cr At $2.25 Bn Valuation, Becomes India's First Defence Tech Unicorn",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeDlvM0dteFI5TGlZTWRqUVp3QTU0TmhEbG56SF9WWmY1Qm96UFktdHliZ1FyOTF1QnAwUjJ3ZDN6UXgySF9MX3NOSmM5VEpjeTFTcWFRRmhDTHNXTVBSaUJrakFCdjAxRTIzUG5fRHFVNGl2aEdVaVNpYm5wbkVPWlpHd2txSE14YjQtZFNaQXdaYWF1NmhwWHVHVU5kM3F1a2FUaVZIbzhqcmVOTThqNWJoS1FvS0FWQzR5VTc1cE1KWk4tQ1JkS3JQWkdCRlU?oc=5",
+          "source": "BW Disrupt",
+          "published": "2026-12-12T04:32:02.000Z"
+        }
+      ],
+      "name": "Raphe mPhibr",
+      "city": "Noida",
+      "category": "drones",
+      "desc": "Drones and unmanned aerial systems.",
+      "listed": false,
+      "known": true,
+      "startupHits": 2,
+      "india": true,
+      "firstStory": {
+        "title": "Indian startup Raphe mPhibr raises Rs 175 crore to invest in R&D, develop new products",
+        "link": "https://economictimes.indiatimes.com/news/defence/indian-startup-raphe-mphibr-raises-rs-175-crore-to-invest-in-rd-develop-new-products/articleshow/136651439.cms",
+        "source": "Economic Times",
+        "published": "2026-12-11T10:25:59.000Z"
+      }
+    },
+    {
+      "id": "data-patterns",
+      "mentions": 3,
+      "firstSeen": "2026-12-22T09:06:00.000Z",
+      "lastSeen": "2026-12-25T11:28:51.000Z",
+      "recent": [
+        {
+          "title": "Bharat Forge-led consortium selected as L1 bidder for India's AMCA fighter programme",
+          "link": "https://economictimes.indiatimes.com/news/defence/bharat-forge-led-consortium-selected-as-l1-bidder-for-indias-amca-fifth-generation-fighter-programme/articleshow/137039395.cms",
+          "source": "Economic Times",
+          "published": "2026-12-25T11:28:51.000Z"
+        },
+        {
+          "title": "Sagar Defence vs MTAR vs Data Patterns: Which defence stock leads on revenue, profit and growth ahead of Sagar Defence IPO?",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOYmRLdnJ0MEFsUVpMX0N3eEhaZXpESDkxREoxT1NXbWJkVkRTRl9ZaXVaT1VkdXZNbTdDREpnVWNCeThSQ0xTRFg1akFsNTJ0QTIyUTNjR3paUjE0V1dVa01xcUp6VHpZUnhrcDFhN2hybkpJeHVRZkJXX2ZwZjBOT25FTk5GZ0szUmtITmlZeUtyUzlIcXNDczdpcXlIVUVfZG16SWtfeWJUN0owS0VHQ2UxY0dVQUpfSU85UDU3WXFFTlRuR1J0eHAwYVhvaGlZRUpwU0RTNmtpd1dtNzlZVzF4MC04Q3RwalVISGFpOGl0Vk9ldExPNUdQbXRzb3ExcFdIOTNhZkd2VVBUQTc1dUNLekhETHpiUGI4QUV5RHFhMEJJQ1V2SQ?oc=5",
+          "source": "Dailyhunt",
+          "published": "2026-12-21T15:10:26.000Z"
+        },
+        {
+          "title": "Data Patterns Highlights Advanced Defence Electronics at Prajnana",
+          "link": "https://idrw.org/data-patterns-prajnana-2026-electronic-warfare-seminar/",
+          "source": "IDRW",
+          "published": "2026-12-22T09:06:00.000Z"
+        }
+      ],
+      "name": "Data Patterns",
+      "city": "Chennai",
+      "category": "electronics",
+      "desc": "Defence electronics and radars.",
+      "listed": true,
+      "known": true,
+      "india": true,
+      "firstStory": {
+        "title": "Data Patterns Highlights Advanced Defence Electronics at Prajnana",
+        "link": "https://idrw.org/data-patterns-prajnana-2026-electronic-warfare-seminar/",
+        "source": "IDRW",
+        "published": "2026-12-22T09:06:00.000Z"
+      }
+    },
+    {
+      "id": "sagar-defence-engineering",
+      "mentions": 4,
+      "firstSeen": "2026-12-20T06:47:44.000Z",
+      "lastSeen": "2026-12-25T03:05:00.000Z",
+      "recent": [
+        {
+          "title": "Sagar Defence-Boeing Deal Advances India’s Wave Glider Programme",
+          "link": "https://idrw.org/sagar-defence-boeing-liquid-robotics-wave-glider-india/",
+          "source": "IDRW",
+          "published": "2026-12-25T03:05:00.000Z"
+        },
+        {
+          "title": "Sagar Defence vs MTAR vs Data Patterns: Which defence stock leads on revenue, profit and growth ahead of Sagar Defence IPO?",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOYmRLdnJ0MEFsUVpMX0N3eEhaZXpESDkxREoxT1NXbWJkVkRTRl9ZaXVaT1VkdXZNbTdDREpnVWNCeThSQ0xTRFg1akFsNTJ0QTIyUTNjR3paUjE0V1dVa01xcUp6VHpZUnhrcDFhN2hybkpJeHVRZkJXX2ZwZjBOT25FTk5GZ0szUmtITmlZeUtyUzlIcXNDczdpcXlIVUVfZG16SWtfeWJUN0owS0VHQ2UxY0dVQUpfSU85UDU3WXFFTlRuR1J0eHAwYVhvaGlZRUpwU0RTNmtpd1dtNzlZVzF4MC04Q3RwalVISGFpOGl0Vk9ldExPNUdQbXRzb3ExcFdIOTNhZkd2VVBUQTc1dUNLekhETHpiUGI4QUV5RHFhMEJJQ1V2SQ?oc=5",
+          "source": "Dailyhunt",
+          "published": "2026-12-21T15:10:26.000Z"
+        },
+        {
+          "title": "Sagar Defence at 85x Sales, C2C Advanced at 2.4x",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOallzdWJhS3hyMXVySjZ3UURvcFZxOThiTHJkQ2pxcmFmdWhFRDUtWEZza2pHTXR0NUxha3F2Zl82cDA1ZkhqbDhWNUQ5dUhUN3ZrRTFrVG43ZXBjMzJSQWZHRzlDZ1F4WFpIamtYWVQ3c1BjdWdmdDdpdTFFNEx3bndQWGdtdlhqTUdiY3R5UGY5RDFBZzFz?oc=5",
+          "source": "Ahmedabad Mirror",
+          "published": "2026-12-21T08:25:49.000Z"
+        },
+        {
+          "title": "Indian Navy set to buy unmanned survey vessels worth ₹290 crore; Sagar Defence among winners",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMDhsLUE4NkswTE1meHJ2RFlnY0VweEJsanZJazBvTGlFcFg2VUVFZVpLcUFsWFAzZlhHSm5nZWRRZXdRY1FwMXh1QXRFb3VoVGstOFNoUFpkQjIySHIwR25BekhuaTlxT2FzRU1NOXg5VjRpUnZSSlVsc2ZkeFI4T1RoRk4zV1FLbnFNSWhyeEQ3cW9yNEh6ZlQ0OTRiX2dFV1MxbVEzRW9EOTRfa1djUDhQSDI5aGowbjlIUkU5YVF2Vy05dzlCelk2NS1xUjFhVHJlanl3RGVwYWhyN3VGNVJseXpKUQ?oc=5",
+          "source": "India Sentinels",
+          "published": "2026-12-20T06:47:44.000Z"
+        }
+      ],
+      "name": "Sagar Defence Engineering",
+      "city": "Pune",
+      "category": "maritime",
+      "desc": "Unmanned surface vessels and maritime autonomy.",
+      "listed": false,
+      "known": true,
+      "india": true,
+      "firstStory": {
+        "title": "Indian Navy set to buy unmanned survey vessels worth ₹290 crore; Sagar Defence among winners",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMDhsLUE4NkswTE1meHJ2RFlnY0VweEJsanZJazBvTGlFcFg2VUVFZVpLcUFsWFAzZlhHSm5nZWRRZXdRY1FwMXh1QXRFb3VoVGstOFNoUFpkQjIySHIwR25BekhuaTlxT2FzRU1NOXg5VjRpUnZSSlVsc2ZkeFI4T1RoRk4zV1FLbnFNSWhyeEQ3cW9yNEh6ZlQ0OTRiX2dFV1MxbVEzRW9EOTRfa1djUDhQSDI5aGowbjlIUkU5YVF2Vy05dzlCelk2NS1xUjFhVHJlanl3RGVwYWhyN3VGNVJseXpKUQ?oc=5",
+        "source": "India Sentinels",
+        "published": "2026-12-20T06:47:44.000Z"
+      }
+    },
+    {
+      "id": "tonbo-imaging",
+      "mentions": 3,
+      "firstSeen": "2026-12-12T15:05:13.000Z",
+      "lastSeen": "2026-12-24T22:57:14.000Z",
+      "recent": [
+        {
+          "title": "Tonbo Imaging Cofounders Rake In ₹137 Cr From IPO",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEpCdVc3YzRHRkJROUk1VWFNVTlfa1lST3pybmtyS01DRGtwQUlabEhDRmQ5WEc2Z3JmOHZKV1A1WF9wRlFNclQ4NEhseDBrZ1FaYUoxZGlMa1JSZG1HdEtCemFPTnJGc2tHUDlTRzl3SUJfQ3FtYVlDeWVzSFNuWjc5b3hxUzRpR2FtTUlSWmVEYThPMi1vWkppYmhrWkoyNEdoNk45ZlBMc0JVX1pvVTRaRmFMdmRGM0tmTTEwb1lnVEk?oc=5",
+          "source": "Dailyhunt",
+          "published": "2026-12-24T22:57:14.000Z"
+        },
+        {
+          "title": "Why Tonbo Imaging Share Price Is Rising",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVjN4Sm1lTTMwN2EtUmhlS1piLTdyRXdYVWFnRXZLV1JXTUlYaG9pMDFXOHY3TS12UVlYMUFzTUFjY1BTczlnMkZIVVJVRGlYelJJLVBOZzBNNlk2ckNkbzVDRkZvSU9XMUhoQ2E1Nm5MMDlIdC1pSDBBTVhGLVNXQkJfMUx3cHVydFVrS1JQenRJZUJHNkNwU190djhJUkg2cUNCT3NCXzdxX1Bhd2c?oc=5",
+          "source": "Equitymaster",
+          "published": "2026-12-22T06:45:51.000Z"
+        },
+        {
+          "title": "Tonbo Imaging - 2026 Funding Rounds & List of Investors",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjQ5YzFfWGVSUmozVjhGUUVEYUllWkNVRHA0RTZZYzVpM0h3ZE9HMW9VMmlLalpGYWNzV19uMzJEbGVCd0JXVmNTUmpsaldtbGcwTHZ4dDBETTVfV0ozYmpROWcwelpMMmFySUstbU16MC00bGJMWGRxYVdRT3FBTFdBUjJIOTZ4TExSdnRzQTE1bjVqc1lmdkF3QnYxZ0JELVNoNWh6bnpEaW1uTC04SWVR?oc=5",
+          "source": "Tracxn",
+          "published": "2026-12-12T15:05:13.000Z"
+        }
+      ],
+      "name": "Tonbo Imaging",
+      "city": "Bengaluru",
+      "category": "optronics",
+      "desc": "Thermal imaging and night-vision sights.",
+      "listed": false,
+      "known": true,
+      "india": true,
+      "firstStory": {
+        "title": "Tonbo Imaging - 2026 Funding Rounds & List of Investors",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjQ5YzFfWGVSUmozVjhGUUVEYUllWkNVRHA0RTZZYzVpM0h3ZE9HMW9VMmlLalpGYWNzV19uMzJEbGVCd0JXVmNTUmpsaldtbGcwTHZ4dDBETTVfV0ozYmpROWcwelpMMmFySUstbU16MC00bGJMWGRxYVdRT3FBTFdBUjJIOTZ4TExSdnRzQTE1bjVqc1lmdkF3QnYxZ0JELVNoNWh6bnpEaW1uTC04SWVR?oc=5",
+        "source": "Tracxn",
+        "published": "2026-12-12T15:05:13.000Z"
+      }
+    },
+    {
+      "id": "paras-defence-and-space-technologies",
+      "mentions": 1,
+      "firstSeen": "2026-12-24T15:37:00.000Z",
+      "lastSeen": "2026-12-24T15:37:00.000Z",
+      "recent": [
+        {
+          "title": "‘It’s a completely homegrown technology’: Paras Defence says submarine periscope it developed with DRDO is being inducted",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXBwbG4td2dGU3VEM0dzaWJzaDM2WTNfM21jbTVGcFBPcHNNWklZUnNGc2ZxSWItbmN0SmJxT3RMSnlCbExoRXhTZjViamVlNW1rTEY0TWt0WHB1SzNPZHYzTGlHdGtnUk40ZWtHNXM5dThITG9FMlRSR0xDLTVJdEJjWXZxYXNMamFQTDEyY2Rid3FudjEzRGFSTFdEWUxJSjNFSXU5OWtqUHR2MTgyTDFsWnhNdmsxS0NJNFNMVTZVWDlaS2dHZjRCQ00tMi1uakJGdUdoc1lGa3g4TnJ5OXFpREh6R3JEUWlZRGNNcDBRaGZJbDhwZVhLVFpyNjDSAYQCQVVfeXFMTVBFQkdHSFlNMWFqUUdXVUNkU1p6bzZPa3VqRGE0UTllMFZwd2RIUG1MenpiVmRVcVdjUGx4Ym1JU2hOTmVTVkdoQVE1ZTBGTU16QzgyX1ZfODRxQkw3VzkwbEFGSDZ0OHpaeXl6cHBQanVyVmhRQUUzMzdRVkRqNXpEZVhRVGVzQk9TT0ZyaDJXa0w4b0h4Vjdwb2tnVVNjUVhWNWlZTGUycWlCTFRMUEFVMG8xVHR5VnJvM1NVVEZESHFzaUlSXzZCRHpUMkFKMVZ4b0JlQVpvQXhjTVIyM0ExVExvXzgyamM2RUQ4MzYxcFpicFRJMGhieDF3WkRsOXFBOFI?oc=5",
+          "source": "WION",
+          "published": "2026-12-24T15:37:00.000Z"
+        }
+      ],
+      "name": "Paras Defence and Space Technologies",
+      "city": "Navi Mumbai",
+      "category": "optronics",
+      "desc": "Defence optics, electronics and anti-drone systems.",
+      "listed": true,
+      "known": true,
+      "india": true,
+      "firstStory": {
+        "title": "‘It’s a completely homegrown technology’: Paras Defence says submarine periscope it developed with DRDO is being inducted",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXBwbG4td2dGU3VEM0dzaWJzaDM2WTNfM21jbTVGcFBPcHNNWklZUnNGc2ZxSWItbmN0SmJxT3RMSnlCbExoRXhTZjViamVlNW1rTEY0TWt0WHB1SzNPZHYzTGlHdGtnUk40ZWtHNXM5dThITG9FMlRSR0xDLTVJdEJjWXZxYXNMamFQTDEyY2Rid3FudjEzRGFSTFdEWUxJSjNFSXU5OWtqUHR2MTgyTDFsWnhNdmsxS0NJNFNMVTZVWDlaS2dHZjRCQ00tMi1uakJGdUdoc1lGa3g4TnJ5OXFpREh6R3JEUWlZRGNNcDBRaGZJbDhwZVhLVFpyNjDSAYQCQVVfeXFMTVBFQkdHSFlNMWFqUUdXVUNkU1p6bzZPa3VqRGE0UTllMFZwd2RIUG1MenpiVmRVcVdjUGx4Ym1JU2hOTmVTVkdoQVE1ZTBGTU16QzgyX1ZfODRxQkw3VzkwbEFGSDZ0OHpaeXl6cHBQanVyVmhRQUUzMzdRVkRqNXpEZVhRVGVzQk9TT0ZyaDJXa0w4b0h4Vjdwb2tnVVNjUVhWNWlZTGUycWlCTFRMUEFVMG8xVHR5VnJvM1NVVEZESHFzaUlSXzZCRHpUMkFKMVZ4b0JlQVpvQXhjTVIyM0ExVExvXzgyamM2RUQ4MzYxcFpicFRJMGhieDF3WkRsOXFBOFI?oc=5",
+        "source": "WION",
+        "published": "2026-12-24T15:37:00.000Z"
+      }
+    },
+    {
+      "id": "dhruva-space",
+      "mentions": 1,
+      "firstSeen": "2026-12-23T07:55:00.000Z",
+      "lastSeen": "2026-12-23T07:55:00.000Z",
+      "recent": [
+        {
+          "title": "Maryland Lieutenant Governor Visits Dhruva Space in Hyderabad",
+          "link": "https://idrw.org/maryland-lieutenant-governor-aruna-miller-dhruva-space-visit/",
+          "source": "IDRW",
+          "published": "2026-12-23T07:55:00.000Z"
+        }
+      ],
+      "name": "Dhruva Space",
+      "city": "Hyderabad",
+      "category": "space",
+      "desc": "Small satellites and ground stations.",
+      "listed": false,
+      "known": true,
+      "india": true,
+      "firstStory": {
+        "title": "Maryland Lieutenant Governor Visits Dhruva Space in Hyderabad",
+        "link": "https://idrw.org/maryland-lieutenant-governor-aruna-miller-dhruva-space-visit/",
+        "source": "IDRW",
+        "published": "2026-12-23T07:55:00.000Z"
+      }
+    },
+    {
+      "id": "apollyon-dynamics",
+      "name": "Apollyon Dynamics",
+      "city": "",
+      "category": "",
+      "desc": "",
+      "known": false,
+      "mentions": 1,
+      "startupHits": 1,
+      "firstSeen": "2026-12-23T07:04:18.000Z",
+      "lastSeen": "2026-12-23T07:04:18.000Z",
+      "recent": [
+        {
+          "title": "Hyderabad defence startup Apollyon Dynamics raises Rs. 3 crore from Tonbo, HBL",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS2FjZ3E1eG1OMU5pdll0dHc0UGx6OW9jLVhaU2tVYlBvdy14UWF1RDFNUU5UZjlKRUFlT1pEeEpGSFowaHNhU1hqM0d3OW5DRzJuYlV2WlZJS1hfUWhCbVJjalBqMlEtaVc0cDVOT1AweC1HMnR5Q1l3M3RfX0FNS2c0UWYyNFJ3SS1sbWJGbGpQbmVjdzh2UU4wcnlVWGRYLXptLXZxX2hRSUFjRDhrSU1yT3Vib1kzdW43RHQyM0VJUUpfZlhHQktHSk9NSUVmY1JWVzR1ZkVVamJoSTBHZ3F1d2U4WHMwcHIzeHR2bEZXVWVadnB0YWRzcktUaVVBX3F4VTYzcw?oc=5",
+          "source": "Dailyhunt",
+          "published": "2026-12-23T07:04:18.000Z"
+        }
+      ],
+      "india": true,
+      "firstStory": {
+        "title": "Hyderabad defence startup Apollyon Dynamics raises Rs. 3 crore from Tonbo, HBL",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS2FjZ3E1eG1OMU5pdll0dHc0UGx6OW9jLVhaU2tVYlBvdy14UWF1RDFNUU5UZjlKRUFlT1pEeEpGSFowaHNhU1hqM0d3OW5DRzJuYlV2WlZJS1hfUWhCbVJjalBqMlEtaVc0cDVOT1AweC1HMnR5Q1l3M3RfX0FNS2c0UWYyNFJ3SS1sbWJGbGpQbmVjdzh2UU4wcnlVWGRYLXptLXZxX2hRSUFjRDhrSU1yT3Vib1kzdW43RHQyM0VJUUpfZlhHQktHSk9NSUVmY1JWVzR1ZkVVamJoSTBHZ3F1d2U4WHMwcHIzeHR2bEZXVWVadnB0YWRzcktUaVVBX3F4VTYzcw?oc=5",
+        "source": "Dailyhunt",
+        "published": "2026-12-23T07:04:18.000Z"
+      }
+    },
+    {
+      "id": "pigment",
+      "name": "Pigment",
+      "city": "",
+      "category": "",
+      "desc": "",
+      "known": false,
+      "mentions": 1,
+      "startupHits": 1,
+      "firstSeen": "2026-12-22T14:39:00.000Z",
+      "lastSeen": "2026-12-22T14:39:00.000Z",
+      "recent": [
+        {
+          "title": "SAP in talks to acquire AI planning startup Pigment",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0QyWTJNdjJuSVQzUTFDWEh2cVJYOGtHOWdsNUNzSHJfSWVZVk43VlE0dzctNEI1M2h3Vk0tbWgwMTJWb1F1Z0tDdFZXM2lyUHE5Z0h1Rm4tU2NZSnBqNG5zc0tMaXZ0aWw5VWwzNUpzRFVfdUFQV1FVMnhyS3lBb1duZHpHM2JuS1dMQ3BsWVJ4ZnpyUGRnbFF4OEZ6MEg0Wm1fLTZIMHc4SUFsNHhXay0yN3VwcmYwNUZ5VkoxYlrSAcABQVVfeXFMTm9EMlkyTXYybklUM1ExQ1hIdnFSWDhrRzlnbDVDc0hyX0llWVZON1ZRNHc3LTRCNTNod1ZNLW1oMDEyVm9RdWdLQ3RWVzNpclBxOWdIdUZuLVNjWUpwajRuc3NLTGl2dGlsOVVsMzVKc0RVX3VBUFdRVTJ4ckt5QW9XbmR6RzNibktXTENwbFlSeGZ6clBkZ2xReDhGejBINFptXy02SDB3OElBbDR4V2stMjd1cHJmMDVGeVZKMWJa?oc=5",
+          "source": "Economic Times",
+          "published": "2026-12-22T14:39:00.000Z"
+        }
+      ],
+      "india": true,
+      "firstStory": {
+        "title": "SAP in talks to acquire AI planning startup Pigment",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0QyWTJNdjJuSVQzUTFDWEh2cVJYOGtHOWdsNUNzSHJfSWVZVk43VlE0dzctNEI1M2h3Vk0tbWgwMTJWb1F1Z0tDdFZXM2lyUHE5Z0h1Rm4tU2NZSnBqNG5zc0tMaXZ0aWw5VWwzNUpzRFVfdUFQV1FVMnhyS3lBb1duZHpHM2JuS1dMQ3BsWVJ4ZnpyUGRnbFF4OEZ6MEg0Wm1fLTZIMHc4SUFsNHhXay0yN3VwcmYwNUZ5VkoxYlrSAcABQVVfeXFMTm9EMlkyTXYybklUM1ExQ1hIdnFSWDhrRzlnbDVDc0hyX0llWVZON1ZRNHc3LTRCNTNod1ZNLW1oMDEyVm9RdWdLQ3RWVzNpclBxOWdIdUZuLVNjWUpwajRuc3NLTGl2dGlsOVVsMzVKc0RVX3VBUFdRVTJ4ckt5QW9XbmR6RzNibktXTENwbFlSeGZ6clBkZ2xReDhGejBINFptXy02SDB3OElBbDR4V2stMjd1cHJmMDVGeVZKMWJa?oc=5",
+        "source": "Economic Times",
+        "published": "2026-12-22T14:39:00.000Z"
+      }
+    },
+    {
+      "id": "shield-ai",
+      "name": "Shield AI",
+      "city": "",
+      "category": "",
+      "desc": "",
+      "known": false,
+      "mentions": 1,
+      "startupHits": 0,
+      "firstSeen": "2026-12-22T04:52:00.000Z",
+      "lastSeen": "2026-12-22T04:52:00.000Z",
+      "recent": [
+        {
+          "title": "Shield AI to Showcase X-BAT at Aero India 2027",
+          "link": "https://idrw.org/shield-ai-x-bat-aero-india-2027-indian-air-force/",
+          "source": "IDRW",
+          "published": "2026-12-22T04:52:00.000Z"
+        }
+      ],
+      "india": true,
+      "firstStory": {
+        "title": "Shield AI to Showcase X-BAT at Aero India 2027",
+        "link": "https://idrw.org/shield-ai-x-bat-aero-india-2027-indian-air-force/",
+        "source": "IDRW",
+        "published": "2026-12-22T04:52:00.000Z"
+      }
+    },
+    {
+      "id": "garuda-aerospace",
+      "mentions": 1,
+      "firstSeen": "2026-12-22T04:31:47.000Z",
+      "lastSeen": "2026-12-22T04:31:47.000Z",
+      "recent": [
+        {
+          "title": "Garuda Aerospace To Train 40 Indian Coast Guard Personnel In Drone Ops",
+          "link": "https://www.ndtv.com/india-news/garuda-aerospace-to-train-40-indian-coast-guard-personnel-in-drone-ops-12497240#publisher=newsstand",
+          "source": "NDTV",
+          "published": "2026-12-22T04:31:47.000Z"
+        }
+      ],
+      "name": "Garuda Aerospace",
+      "city": "Chennai",
+      "category": "drones",
+      "desc": "Drones for agriculture, surveillance and defence.",
+      "listed": false,
+      "known": true,
+      "india": true,
+      "firstStory": {
+        "title": "Garuda Aerospace To Train 40 Indian Coast Guard Personnel In Drone Ops",
+        "link": "https://www.ndtv.com/india-news/garuda-aerospace-to-train-40-indian-coast-guard-personnel-in-drone-ops-12497240#publisher=newsstand",
+        "source": "NDTV",
+        "published": "2026-12-22T04:31:47.000Z"
+      }
+    },
+    {
+      "id": "zen-technologies",
+      "mentions": 2,
+      "firstSeen": "2026-12-10T01:00:08.000Z",
+      "lastSeen": "2026-12-21T08:20:27.000Z",
+      "recent": [
+        {
+          "title": "Zen Technologies Approves ₹70.29 Crore Five-Company Acquisitions",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHRrZEl0MW5TcFJYM3F0SkNyREgwZ3lpWXZHRV96Rk5Ib0NjeXNFeV9zNE54QkMydV85QmxlNFdyVlZfWlRnWUFwRFV6YnlWQ3FWd0swRkZ6QWJfN2dIODM5N1RGYzYyT1drSXlNdVpjallQc25XNE92a1Q5UVFmZXpKc2dwQlNjOGNmQzhpaDg0Yzg?oc=5",
+          "source": "Multibagg AI",
+          "published": "2026-12-21T08:20:27.000Z"
+        },
+        {
+          "title": "Hyderabad firm unveils ‘autonomous drone-killer that can take on swarms’, claims a 1st for India",
+          "link": "https://theprint.in/defence/hyderabad-firm-unveils-autonomous-drone-killer-that-can-take-on-swarms-claims-a-1st-for-india/3122458/",
+          "source": "ThePrint",
+          "published": "2026-12-10T01:00:08.000Z"
+        }
+      ],
+      "name": "Zen Technologies",
+      "city": "Hyderabad",
+      "category": "simulation",
+      "desc": "Training simulators and anti-drone systems. Founded 1993.",
+      "listed": true,
+      "known": true,
+      "india": true,
+      "firstStory": {
+        "title": "Hyderabad firm unveils ‘autonomous drone-killer that can take on swarms’, claims a 1st for India",
+        "link": "https://theprint.in/defence/hyderabad-firm-unveils-autonomous-drone-killer-that-can-take-on-swarms-claims-a-1st-for-india/3122458/",
+        "source": "ThePrint",
+        "published": "2026-12-10T01:00:08.000Z"
+      }
+    },
+    {
+      "id": "drogo-aerospace",
+      "name": "Drogo Aerospace",
+      "city": "",
+      "category": "",
+      "desc": "",
+      "known": false,
+      "mentions": 1,
+      "startupHits": 1,
+      "firstSeen": "2026-12-20T06:00:49.000Z",
+      "lastSeen": "2026-12-20T06:00:49.000Z",
+      "recent": [
+        {
+          "title": "Indian Startup Drogo Aerospace Unveils Jet-Powered Astra FJ400",
+          "link": "https://idrw.org/drogo-aerospace-astra-fj400-jet-powered-uav/",
+          "source": "IDRW",
+          "published": "2026-12-20T06:00:49.000Z"
+        }
+      ],
+      "india": true,
+      "firstStory": {
+        "title": "Indian Startup Drogo Aerospace Unveils Jet-Powered Astra FJ400",
+        "link": "https://idrw.org/drogo-aerospace-astra-fj400-jet-powered-uav/",
+        "source": "IDRW",
+        "published": "2026-12-20T06:00:49.000Z"
+      }
+    },
+    {
+      "id": "mercor",
+      "name": "Mercor",
+      "city": "",
+      "category": "",
+      "desc": "",
+      "known": false,
+      "mentions": 1,
+      "startupHits": 1,
+      "firstSeen": "2026-12-18T02:21:00.000Z",
+      "lastSeen": "2026-12-18T02:21:00.000Z",
+      "recent": [
+        {
+          "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUGgydUtuSzBLbmpKRFlHbnNJelVfZVF6V0thRmNqX1lnNmpnS1dkN1h4WWtETW9UdUpNTU82YURzQ1NYRW5YU0pBbmZLM0cxaVotcEtTaEMtWnVRc1lqVk0xeTRSRE8xSmZmMWdITzBKV0FNRFVZc05VdHlwTlRiXzhxQUw4b3d1RE53cm1ZZWdYcFdydldfclN5QW4xOC1CdnlTc1Nvd095aWJzVG9RbnBYZXJ6ZkFoak5rNjVrN3p6RXRZbk50N3lGNXFFN3ZvN1BBc2I0cW5SMFpIS3FfRzRRX1RCS04zdlliMzByaDVfWTJpdjJB0gH3AUFVX3lxTE9QaDJ1S25LMEtuakpEWUduc0l6VV9lUXpXS2FGY2pfWWc2amdLV2Q3WHhZa0RNb1R1Sk1NTzZhRHNDU1hFblhTSkFuZkszRzFpWi1wS1NoQy1adVFzWWpWTTF5NFJETzFKZmYxZ0hPMEpXQU1EVVlzTlV0eXBOVGJfOHFBTDhvd3VETndybVllZ1hwV3J2V19yU3lBbjE4LUJ2eVNzU293T3lpYnNUb1FucFhlcnpmQWhqTms2NWs3enpFdFluTnQ3eUY1cUU3dm83UEFzYjRxblIwWkhLcV9HNFFfVEJLTjN2WWIzMHJoNV9ZMml2MkE?oc=5",
+          "source": "Economic Times",
+          "published": "2026-12-18T02:21:00.000Z"
+        }
+      ],
+      "india": true,
+      "firstStory": {
+        "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUGgydUtuSzBLbmpKRFlHbnNJelVfZVF6V0thRmNqX1lnNmpnS1dkN1h4WWtETW9UdUpNTU82YURzQ1NYRW5YU0pBbmZLM0cxaVotcEtTaEMtWnVRc1lqVk0xeTRSRE8xSmZmMWdITzBKV0FNRFVZc05VdHlwTlRiXzhxQUw4b3d1RE53cm1ZZWdYcFdydldfclN5QW4xOC1CdnlTc1Nvd095aWJzVG9RbnBYZXJ6ZkFoak5rNjVrN3p6RXRZbk50N3lGNXFFN3ZvN1BBc2I0cW5SMFpIS3FfRzRRX1RCS04zdlliMzByaDVfWTJpdjJB0gH3AUFVX3lxTE9QaDJ1S25LMEtuakpEWUduc0l6VV9lUXpXS2FGY2pfWWc2amdLV2Q3WHhZa0RNb1R1Sk1NTzZhRHNDU1hFblhTSkFuZkszRzFpWi1wS1NoQy1adVFzWWpWTTF5NFJETzFKZmYxZ0hPMEpXQU1EVVlzTlV0eXBOVGJfOHFBTDhvd3VETndybVllZ1hwV3J2V19yU3lBbjE4LUJ2eVNzU293T3lpYnNUb1FucFhlcnpmQWhqTms2NWs3enpFdFluTnQ3eUY1cUU3dm83UEFzYjRxblIwWkhLcV9HNFFfVEJLTjN2WWIzMHJoNV9ZMml2MkE?oc=5",
+        "source": "Economic Times",
+        "published": "2026-12-18T02:21:00.000Z"
+      }
+    },
+    {
+      "id": "ideaforge",
+      "mentions": 1,
+      "firstSeen": "2026-12-16T10:32:00.000Z",
+      "lastSeen": "2026-12-16T10:32:00.000Z",
+      "recent": [
+        {
+          "title": "ideaForge Technology (NSE:IDEAFORGE) Announces ESOP Share Allotment of 24,818 Shares on 16 December 2026",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOckc0b1RieHZpN1lXZ3RMTU42Y1VvYWZTZi1YdHRPNzBHaGF4UGM4RzdIdjNGWTdJVllMcUg5dTd1SndNdWJSZUo2eDFiMm5kcF91QVkzSDZDZ1dEMUg3aXNic2QwNzRReFluY29zQW50WXBnMEdINnRjV3UyU2VWazZNLWUxQVBHTnNyWk5ra2hfSUZhOWk4WmdGbEFReHRqd0xBaUw5c1lDeHhqTlBsUmdwMlVYZDRrZ3cwdy1TZ3dlTU1JbXBBZTYxLVpRS3N1MGVrVEpqOHFBRDgyWlBEUw?oc=5",
+          "source": "Kalkine Media",
+          "published": "2026-12-16T10:32:00.000Z"
+        }
+      ],
+      "name": "ideaForge",
+      "city": "Mumbai",
+      "category": "drones",
+      "desc": "Surveillance and mapping drones used by the armed forces and police.",
+      "listed": true,
+      "known": true,
+      "india": true,
+      "firstStory": {
+        "title": "ideaForge Technology (NSE:IDEAFORGE) Announces ESOP Share Allotment of 24,818 Shares on 16 December 2026",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOckc0b1RieHZpN1lXZ3RMTU42Y1VvYWZTZi1YdHRPNzBHaGF4UGM4RzdIdjNGWTdJVllMcUg5dTd1SndNdWJSZUo2eDFiMm5kcF91QVkzSDZDZ1dEMUg3aXNic2QwNzRReFluY29zQW50WXBnMEdINnRjV3UyU2VWazZNLWUxQVBHTnNyWk5ra2hfSUZhOWk4WmdGbEFReHRqd0xBaUw5c1lDeHhqTlBsUmdwMlVYZDRrZ3cwdy1TZ3dlTU1JbXBBZTYxLVpRS3N1MGVrVEpqOHFBRDgyWlBEUw?oc=5",
+        "source": "Kalkine Media",
+        "published": "2026-12-16T10:32:00.000Z"
+      }
+    },
+    {
+      "id": "sss-defence",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "SSS Defence",
+      "city": "Bengaluru",
+      "category": "small-arms",
+      "desc": "Small arms, ammunition and weapon upgrades.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "newspace-research-technologies",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "NewSpace Research & Technologies",
+      "city": "Bengaluru",
+      "category": "drones",
+      "desc": "High-altitude UAVs and swarm drones.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "big-bang-boom-solutions",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Big Bang Boom Solutions",
+      "city": "Chennai",
+      "category": "counter-drone",
+      "desc": "Counter-drone and battlefield technology.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "dhaksha-unmanned-systems",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Dhaksha Unmanned Systems",
+      "city": "Chennai",
+      "category": "drones",
+      "desc": "Drones for defence, agriculture and logistics.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "throttle-aerospace-systems",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Throttle Aerospace Systems",
+      "city": "Bengaluru",
+      "category": "drones",
+      "desc": "Unmanned aircraft and drone systems.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "johnnette-technologies",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Johnnette Technologies",
+      "city": "Bengaluru",
+      "category": "drones",
+      "desc": "Military UAVs.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "grene-robotics",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Grene Robotics",
+      "city": "Hyderabad",
+      "category": "autonomy",
+      "desc": "Autonomous air-defence and counter-drone systems (Indrajaal).",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "optimized-electrotech",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Optimized Electrotech",
+      "city": "Ahmedabad",
+      "category": "optronics",
+      "desc": "Electro-optical surveillance and border security systems.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "aerostrovilos-energy",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Aerostrovilos Energy",
+      "city": "Chennai",
+      "category": "propulsion",
+      "desc": "Small gas-turbine engines for drones.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "vehant-technologies",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Vehant Technologies",
+      "city": "Noida",
+      "category": "electronics",
+      "desc": "Security screening and surveillance systems.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "mku",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "MKU",
+      "city": "Kanpur",
+      "category": "armour",
+      "desc": "Body armour and helmets.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "skyroot-aerospace",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Skyroot Aerospace",
+      "city": "Hyderabad",
+      "category": "space",
+      "desc": "Small satellite launch vehicles (Vikram).",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "agnikul-cosmos",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Agnikul Cosmos",
+      "city": "Chennai",
+      "category": "space",
+      "desc": "Small launch vehicles with 3D-printed engines.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "pixxel",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Pixxel",
+      "city": "Bengaluru",
+      "category": "space",
+      "desc": "Hyperspectral earth-imaging satellites.",
+      "listed": false,
+      "known": true
+    },
+    {
+      "id": "digantara",
+      "mentions": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "recent": [],
+      "name": "Digantara",
+      "city": "Bengaluru",
+      "category": "space",
+      "desc": "Space surveillance and tracking.",
+      "listed": false,
+      "known": true
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "updated": "2026-12-26T19:36:03.624Z",
+  "feeds": {
+    "total": 36,
+    "ok": 31,
+    "health": {
+      "theprint": {
+        "name": "ThePrint",
+        "ok": true,
+        "items": 20,
+        "ms": 65
+      },
+      "thehindu": {
+        "name": "The Hindu",
+        "ok": true,
+        "items": 60,
+        "ms": 107
+      },
+      "indianexpress": {
+        "name": "The Indian Express",
+        "ok": true,
+        "items": 200,
+        "ms": 114
+      },
+      "hindustantimes": {
+        "name": "Hindustan Times",
+        "ok": true,
+        "items": 100,
+        "ms": 148
+      },
+      "toi": {
+        "name": "Times of India",
+        "ok": true,
+        "items": 20,
+        "ms": 161
+      },
+      "dawn": {
+        "name": "Dawn",
+        "ok": true,
+        "items": 28,
+        "ms": 198
+      },
+      "amutv": {
+        "name": "Amu TV",
+        "ok": true,
+        "items": 10,
+        "ms": 209
+      },
+      "tribunepk": {
+        "name": "The Express Tribune",
+        "ok": true,
+        "items": 73,
+        "ms": 214
+      },
+      "guardianworld": {
+        "name": "The Guardian",
+        "ok": true,
+        "items": 45,
+        "ms": 258
+      },
+      "bbcworld": {
+        "name": "BBC News",
+        "ok": true,
+        "items": 30,
+        "ms": 325
+      },
+      "aljazeera": {
+        "name": "Al Jazeera",
+        "ok": true,
+        "items": 25,
+        "ms": 342
+      },
+      "gn-isw": {
+        "name": "ISW",
+        "ok": true,
+        "items": 8,
+        "ms": 381
+      },
+      "breakingdefense": {
+        "name": "Breaking Defense",
+        "ok": true,
+        "items": 15,
+        "ms": 380
+      },
+      "dw": {
+        "name": "DW",
+        "ok": true,
+        "items": 13,
+        "ms": 385
+      },
+      "twz": {
+        "name": "The War Zone",
+        "ok": true,
+        "items": 28,
+        "ms": 415
+      },
+      "gn-startups": {
+        "name": "Google News: defence startups",
+        "ok": true,
+        "items": 42,
+        "ms": 426
+      },
+      "ndtv": {
+        "name": "NDTV",
+        "ok": true,
+        "items": 20,
+        "ms": 453
+      },
+      "defensenews": {
+        "name": "Defense News",
+        "ok": true,
+        "items": 10,
+        "ms": 457
+      },
+      "thediplomat": {
+        "name": "The Diplomat",
+        "ok": true,
+        "items": 96,
+        "ms": 468
+      },
+      "gn-china": {
+        "name": "Google News: PLA",
+        "ok": true,
+        "items": 32,
+        "ms": 508
+      },
+      "etdefence": {
+        "name": "Economic Times",
+        "ok": true,
+        "items": 50,
+        "ms": 525
+      },
+      "gn-reuters": {
+        "name": "Reuters",
+        "ok": true,
+        "items": 100,
+        "ms": 523
+      },
+      "bbcasia": {
+        "name": "BBC News",
+        "ok": true,
+        "items": 19,
+        "ms": 526
+      },
+      "gn-budgets": {
+        "name": "Google News: defence budgets",
+        "ok": true,
+        "items": 68,
+        "ms": 533
+      },
+      "gn-india": {
+        "name": "Google News: India defence",
+        "ok": true,
+        "items": 100,
+        "ms": 552
+      },
+      "gn-pib": {
+        "name": "PIB",
+        "ok": true,
+        "items": 100,
+        "ms": 558
+      },
+      "defenseone": {
+        "name": "Defense One",
+        "ok": true,
+        "items": 23,
+        "ms": 569
+      },
+      "gn-pakistan": {
+        "name": "Google News: Pakistan military",
+        "ok": false,
+        "error": "HTTP 429",
+        "ms": 621
+      },
+      "gn-afghanistan": {
+        "name": "Google News: Afghanistan security",
+        "ok": true,
+        "items": 55,
+        "ms": 627
+      },
+      "gn-ukraine": {
+        "name": "Google News: Russia-Ukraine war",
+        "ok": true,
+        "items": 100,
+        "ms": 632
+      },
+      "gn-mideast": {
+        "name": "Google News: Middle East conflict",
+        "ok": false,
+        "error": "HTTP 429",
+        "ms": 671
+      },
+      "idrw": {
+        "name": "IDRW",
+        "ok": false,
+        "error": "HTTP 415",
+        "ms": 811
+      },
+      "scmp": {
+        "name": "South China Morning Post",
+        "ok": true,
+        "items": 50,
+        "ms": 817
+      },
+      "livefist": {
+        "name": "Livefist",
+        "ok": true,
+        "items": 10,
+        "ms": 953
+      },
+      "navalnews": {
+        "name": "Naval News",
+        "ok": false,
+        "error": "HTTP 503",
+        "ms": 940
+      },
+      "idsa": {
+        "name": "MP-IDSA",
+        "ok": false,
+        "error": "fetch failed",
+        "ms": 10483
+      }
+    }
+  },
+  "regions": {
+    "india": "India",
+    "pakafg": "Pakistan & Afghanistan",
+    "ukraine": "Russia–Ukraine",
+    "china": "China & Indo-Pacific",
+    "mideast": "Middle East"
+  },
+  "topics": {
+    "army": "Army",
+    "navy": "Navy",
+    "airforce": "Air Force",
+    "procurement": "Procurement",
+    "missiles": "Space & missiles",
+    "policy": "Policy & diplomacy",
+    "industry": "Industry & startups",
+    "budgets": "Budgets",
+    "conflict": "Conflict & security"
+  },
+  "months": {
+    "2026-12": 5653
+  },
+  "totalStories": 5653,
+  "newThisRun": 31,
+  "trending": [
+    {
+      "term": "ceasefire",
+      "count": 49,
+      "prev": 42
+    },
+    {
+      "term": "Iran",
+      "count": 44,
+      "prev": 95
+    },
+    {
+      "term": "Hezbollah",
+      "count": 39,
+      "prev": 30
+    },
+    {
+      "term": "Gaza",
+      "count": 31,
+      "prev": 35
+    },
+    {
+      "term": "drone",
+      "count": 23,
+      "prev": 39
+    },
+    {
+      "term": "Taliban",
+      "count": 18,
+      "prev": 16
+    },
+    {
+      "term": "DRDO",
+      "count": 9,
+      "prev": 49
+    },
+    {
+      "term": "S-400",
+      "count": 6,
+      "prev": 0
+    },
+    {
+      "term": "Houthis",
+      "count": 4,
+      "prev": 3
+    },
+    {
+      "term": "Operation Sindoor",
+      "count": 3,
+      "prev": 7
+    }
+  ],
+  "daily": {
+    "2026-11-27": {
+      "india": 0,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 0
+    },
+    "2026-11-28": {
+      "india": 0,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 0
+    },
+    "2026-11-29": {
+      "india": 0,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 0
+    },
+    "2026-11-30": {
+      "india": 0,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 0
+    },
+    "2026-12-01": {
+      "india": 0,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 0
+    },
+    "2026-12-02": {
+      "india": 0,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 0
+    },
+    "2026-12-03": {
+      "india": 1,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 1
+    },
+    "2026-12-04": {
+      "india": 0,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 0
+    },
+    "2026-12-05": {
+      "india": 1,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 1
+    },
+    "2026-12-06": {
+      "india": 0,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 0
+    },
+    "2026-12-07": {
+      "india": 2,
+      "pakafg": 1,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 3
+    },
+    "2026-12-08": {
+      "india": 3,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 3
+    },
+    "2026-12-09": {
+      "india": 0,
+      "pakafg": 0,
+      "ukraine": 0,
+      "china": 0,
+      "mideast": 0,
+      "all": 5
+    },
+    "2026-12-10": {
+      "india": 1,
+      "pakafg": 0,
+      "ukraine": 1,
+      "china": 3,
+      "mideast": 0,
+      "all": 13
+    },
+    "2026-12-11": {
+      "india": 4,
+      "pakafg": 1,
+      "ukraine": 2,
+      "china": 1,
+      "mideast": 1,
+      "all": 14
+    },
+    "2026-12-12": {
+      "india": 15,
+      "pakafg": 1,
+      "ukraine": 1,
+      "china": 3,
+      "mideast": 0,
+      "all": 16
+    },
+    "2026-12-13": {
+      "india": 11,
+      "pakafg": 0,
+      "ukraine": 1,
+      "china": 0,
+      "mideast": 0,
+      "all": 12
+    },
+    "2026-12-14": {
+      "india": 17,
+      "pakafg": 1,
+      "ukraine": 1,
+      "china": 1,
+      "mideast": 0,
+      "all": 26
+    },
+    "2026-12-15": {
+      "india": 22,
+      "pakafg": 1,
+      "ukraine": 2,
+      "china": 1,
+      "mideast": 2,
+      "all": 29
+    },
+    "2026-12-16": {
+      "india": 19,
+      "pakafg": 0,
+      "ukraine": 5,
+      "china": 4,
+      "mideast": 5,
+      "all": 40
+    },
+    "2026-12-17": {
+      "india": 59,
+      "pakafg": 70,
+      "ukraine": 10,
+      "china": 51,
+      "mideast": 9,
+      "all": 202
+    },
+    "2026-12-18": {
+      "india": 149,
+      "pakafg": 92,
+      "ukraine": 102,
+      "china": 72,
+      "mideast": 119,
+      "all": 528
+    },
+    "2026-12-19": {
+      "india": 116,
+      "pakafg": 103,
+      "ukraine": 162,
+      "china": 63,
+      "mideast": 197,
+      "all": 594
+    },
+    "2026-12-20": {
+      "india": 96,
+      "pakafg": 78,
+      "ukraine": 155,
+      "china": 37,
+      "mideast": 174,
+      "all": 522
+    },
+    "2026-12-21": {
+      "india": 170,
+      "pakafg": 128,
+      "ukraine": 195,
+      "china": 63,
+      "mideast": 276,
+      "all": 799
+    },
+    "2026-12-22": {
+      "india": 137,
+      "pakafg": 77,
+      "ukraine": 179,
+      "china": 44,
+      "mideast": 199,
+      "all": 621
+    },
+    "2026-12-23": {
+      "india": 111,
+      "pakafg": 155,
+      "ukraine": 192,
+      "china": 44,
+      "mideast": 203,
+      "all": 696
+    },
+    "2026-12-24": {
+      "india": 96,
+      "pakafg": 143,
+      "ukraine": 136,
+      "china": 68,
+      "mideast": 174,
+      "all": 598
+    },
+    "2026-12-25": {
+      "india": 102,
+      "pakafg": 89,
+      "ukraine": 150,
+      "china": 46,
+      "mideast": 155,
+      "all": 524
+    },
+    "2026-12-26": {
+      "india": 68,
+      "pakafg": 57,
+      "ukraine": 136,
+      "china": 27,
+      "mideast": 130,
+      "all": 406
+    }
+  },
+  "topSources": {
+    "ukraine": [
+      [
+        "UNITED24 Media",
+        108
+      ],
+      [
+        "The Kyiv Independent",
+        74
+      ],
+      [
+        "Kyiv Post",
+        60
+      ],
+      [
+        "Al Jazeera",
+        40
+      ],
+      [
+        "Anadolu Ajansı",
+        39
+      ],
+      [
+        "Українська правда",
+        34
+      ],
+      [
+        "NewsCord",
+        34
+      ],
+      [
+        "The Guardian",
+        33
+      ]
+    ],
+    "mideast": [
+      [
+        "Iran International",
+        104
+      ],
+      [
+        "Al Jazeera",
+        76
+      ],
+      [
+        "NewsCord",
+        74
+      ],
+      [
+        "The Jerusalem Post",
+        59
+      ],
+      [
+        "Anadolu Ajansı",
+        47
+      ],
+      [
+        "The Times of Israel",
+        46
+      ],
+      [
+        "Ynetnews",
+        38
+      ],
+      [
+        "Reuters",
+        32
+      ]
+    ],
+    "china": [
+      [
+        "South China Morning Post",
+        37
+      ],
+      [
+        "Economic Times",
+        24
+      ],
+      [
+        "IDRW",
+        14
+      ],
+      [
+        "Global Times",
+        12
+      ],
+      [
+        "Military Watch Magazine",
+        10
+      ],
+      [
+        "NewsBreak: Local News & Alerts",
+        10
+      ],
+      [
+        "巴士的報",
+        9
+      ],
+      [
+        "Al Jazeera",
+        8
+      ]
+    ],
+    "india": [
+      [
+        "IDRW",
+        223
+      ],
+      [
+        "Economic Times",
+        136
+      ],
+      [
+        "PIB",
+        56
+      ],
+      [
+        "DD News",
+        44
+      ],
+      [
+        "Times of India",
+        38
+      ],
+      [
+        "The Hindu",
+        37
+      ],
+      [
+        "ThePrint",
+        33
+      ],
+      [
+        "NDTV",
+        28
+      ]
+    ],
+    "pakafg": [
+      [
+        "Times of Islamabad",
+        77
+      ],
+      [
+        "The Express Tribune",
+        46
+      ],
+      [
+        "UrduPoint",
+        34
+      ],
+      [
+        "Afghanistan International",
+        33
+      ],
+      [
+        "Yeni Safak English",
+        31
+      ],
+      [
+        "8AM Media",
+        27
+      ],
+      [
+        "Dawn",
+        26
+      ],
+      [
+        "Daily Times",
+        26
+      ]
+    ],
+    "world": [
+      [
+        "The War Zone",
+        37
+      ],
+      [
+        "Breaking Defense",
+        27
+      ],
+      [
+        "Defense One",
+        27
+      ],
+      [
+        "Defense News",
+        24
+      ],
+      [
+        "Naval News",
+        23
+      ],
+      [
+        "Al Jazeera",
+        19
+      ],
+      [
+        "Reuters",
+        16
+      ],
+      [
+        "The Guardian",
+        10
+      ]
+    ]
+  }
+}
